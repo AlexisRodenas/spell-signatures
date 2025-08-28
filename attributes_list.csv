@@ -1,0 +1,42 @@
+id;level;school;range;area;attack;type;tag;concentration;duration
+1;0;Abjuration;Self;none;none;acid;additional;False;Instantaneous
+2;1;Conjuration;Self (5 ft);2,500 ft;Melee;bludgeoning;banishment;True;1 Round
+3;2;Divination;Self (15 ft);40,000 ft;Ranged;cold;blinded;;6 Rounds
+4;3;Enchantment;Self (30 ft);line 30 ft;CHA Save;earth;buff;;1 Minute
+5;4;Evocation;Self (60 ft );line 60 ft;CON Save;fire;charmed;;10 Minutes
+6;5;Illusion;Touch;line 100 ft;DEX Save;force;combat;;1 Hour
+7;6;Necromancy;Touch (60 ft );square 5 ft;INT Save;lightning;communication;;2 Hours
+8;7;Transmutation;5 ft;square 10 ft;STR Save;necrotic;control;;8 Hours
+9;8;;10 ft;square 20 ft;WIS Save;none;creation;;24 Hours
+10;9;;20 ft;square 1 mile;;piercing;damage;;1 Day
+11;;;30 ft;cube *;;poison;deafened;;7 Days
+12;;;60 ft;cube 1 ft;;psychic;debuff;;10 Days
+13;;;90 ft;cube 5 ft;;radiant;deception;;30 Days
+14;;;100 ft;cube 10 ft;;slashing;detection;;Special
+15;;;120 ft;cube 15 ft;;thunder;dunamancy;;Until Dispelled
+16;;;120 ft (20 ft );cube 20 ft;;;environment;;Until Dispelled or Triggered
+17;;;150 ft;cube 30 ft;;;exploration;;
+18;;;150 ft (60 ft );cube 40 ft;;;foreknowledge;;
+19;;;300 ft;cube 60 ft;;;frightened;;
+20;;;500 ft;cube 100 ft;;;healing;;
+21;;;1,000 ft;cube 150 ft;;;invisible;;
+22;;;1 mile;cube 200 ft;;;movement;;
+23;;;500 miles;cone 15 ft;;;negation;;
+24;;;Sight;cone 30 ft;;;paralyzed;;
+25;;;Unlimited;cone 60 ft;;;petrified;;
+26;;;;cylinder 5 ft;;;prone;;
+27;;;;cylinder 10 ft;;;restrained;;
+28;;;;cylinder 20 ft;;;shapechanging;;
+29;;;;cylinder 30 ft;;;social;;
+30;;;;cylinder 40 ft;;;stunned;;
+31;;;;cylinder 50 ft;;;summoning;;
+32;;;;cylinder 60 ft;;;teleportation;;
+33;;;;sphere 5 ft;;;unconscious;;
+34;;;;sphere 10 ft;;;utility;;
+35;;;;sphere 15 ft;;;warding;;
+36;;;;sphere 20 ft;;;wis, save;;
+37;;;;sphere 30 ft;;;;;
+38;;;;sphere 40 ft;;;;;
+39;;;;sphere 60 ft;;;;;
+40;;;;sphere 5 miles;;;;;
+41;;;;;;;;;
