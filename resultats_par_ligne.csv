@@ -1,0 +1,317 @@
+Name;liste
+Acid Splash ;5 ft, DEX Save, acid, damage
+Chill Touch ;Ranged, necrotic, damage
+Dancing Lights ;20 ft, 60 ft
+Druidcraft ;Instantaneous, 1 Round, 24 Hours
+Eldritch Blast ;Ranged, force, damage
+Fire Bolt ;Ranged, fire, damage
+Guidance ;Touch
+Light ;Touch, 10 ft, 20 ft, DEX Save, additional
+Mage Hand ;30 ft, control
+Mending ;Touch, damage
+Message ;
+Minor Illusion ;Illusion
+Poison Spray ;CON Save, poison, damage
+Prestidigitation ;Instantaneous, 1 Hour
+Produce Flame ;10 ft, 30 ft, Ranged, fire, additional, damage
+Ray of Frost ;10 ft, Ranged, cold, damage
+Resistance ;Touch
+Sacred Flame ;DEX Save, radiant, damage
+Shillelagh ;Melee, damage
+Shocking Grasp ;Touch, Melee, lightning, damage
+Spare the Dying ;Touch
+Thaumaturgy ;thunder, Instantaneous, 1 Minute
+True Strike ;
+Vicious Mockery ;WIS Save, psychic, damage
+Alarm ;60 ft, 1 mile
+Animal Friendship ;WIS Save, additional, charmed
+Bane ;additional
+Bless ;additional
+Burning Hands ;DEX Save, fire, damage
+Charm Person ;30 ft, WIS Save, additional, charmed
+Color Spray ;additional, blinded, unconscious
+Command ;5 ft, 30 ft, WIS Save, additional, prone
+Comprehend Languages ;1 Minute
+Create or Destroy Water ;5 ft, additional
+Cure Wounds ;Touch, healing
+Detect Evil and Good ;30 ft
+Detect Magic ;30 ft
+Detect Poison and Disease ;30 ft, poison
+Disguise Self ;Illusion, Touch
+Divine Favor ;radiant, damage
+Entangle ;STR Save, restrained
+Expeditious Retreat ;
+Faerie Fire ;DEX Save, invisible
+False Life ;additional
+Feather Fall ;60 ft, damage
+Find Familiar ;Touch, 30 ft, 100 ft, combat, Special
+Floating Disk;10 ft, 20 ft, 100 ft, force
+Fog Cloud ;20 ft
+Goodberry ;24 Hours
+Grease ;DEX Save, prone
+Guiding Bolt ;Ranged, radiant, damage
+Healing Word ;healing
+Hellish Rebuke ;DEX Save, fire, damage
+Heroism ;Touch, additional, frightened
+Hideous Laughter;WIS Save, damage, prone
+Hunter's Mark ;damage, 8 Hours, 24 Hours
+Identify ;Touch
+Illusory Script ;Illusion
+Inflict Wounds ;Melee, necrotic, damage
+Jump ;Touch
+Longstrider ;Touch, 10 ft, additional
+Mage Armor ;Touch, force
+Magic Missile ;force, damage
+Protection from Evil and Good ;Touch, charmed, frightened
+Purify Food and Drink ;poison
+Sanctuary ;WIS Save, damage
+Shield ;force, damage, invisible
+Shield of Faith ;
+Silent Image ;Illusion
+Sleep ;20 ft, additional, charmed, damage, unconscious
+Speak with Animals ;
+Thunderwave ;10 ft, 300 ft, CON Save, force, thunder, damage
+Unseen Servant ;60 ft, force, invisible
+Acid Arrow;Ranged, acid, damage
+Aid ;additional
+Alter Self ;none, bludgeoning, piercing, slashing, damage, environment
+Animal Messenger ;24 Hours
+Arcane Lock ;Touch, 5 ft, force, 1 Minute, 10 Minutes
+Arcanist's Magic Aura;Divination, Illusion, Touch, False, 30 Days
+Augury ;additional
+Barkskin ;Touch
+Blindness/Deafness ;CON Save, additional, blinded, deafened
+Blur ;Sight
+Branding Smite ;radiant, damage, invisible
+Calm Emotions ;CHA Save, charmed, frightened
+Continual Flame ;Touch
+Darkness ;
+Darkvision ;Touch, 60 ft
+Detect Thoughts ;30 ft, WIS Save
+Enhance Ability ;Touch, 20 ft, additional, damage
+Enlarge/Reduce ;CON Save, damage
+Enthrall ;WIS Save, charmed
+Find Steed ;1 mile, combat
+Find Traps ;Sight, warding
+Flame Blade ;10 ft, Melee, fire, additional, damage
+Flaming Sphere ;5 ft, 10 ft, 20 ft, 30 ft, DEX Save, fire, additional, damage
+Gentle Repose ;Touch
+Gust of Wind ;10 ft, 60 ft, STR Save, movement
+Heat Metal ;CON Save, fire, damage
+Hold Person ;30 ft, WIS Save, additional, paralyzed
+Invisibility ;Touch, additional, invisible
+Knock ;300 ft, 10 Minutes
+Lesser Restoration ;Touch, blinded, deafened, paralyzed
+Levitate ;20 ft, CON Save
+Locate Animals or Plants ;
+Locate Object ;30 ft, 1,000 ft, movement
+Magic Mouth ;30 ft, 10 Minutes
+Magic Weapon ;Touch, damage
+Mirror Image ;Sight, damage, False
+Misty Step ;30 ft
+Moonbeam ;60 ft, CON Save, radiant, damage
+Pass Without Trace ;30 ft, detection
+Prayer of Healing ;healing
+Protection from Poison ;Touch, poison, damage
+Ray of Enfeeblement ;Ranged, CON Save, damage
+Rope Trick ;Touch, 60 ft, invisible
+Scorching Ray ;Ranged, fire, additional, damage
+See invisibility ;invisible
+Shatter ;CON Save, thunder, damage
+Silence ;thunder, damage, deafened
+Spider Climb ;Touch
+Spike Growth ;5 ft, piercing, damage
+Spiritual Weapon ;5 ft, 20 ft, Melee, force, damage
+Suggestion ;WIS Save, charmed, damage, Special
+Warding Bond ;Touch, 60 ft, damage
+Web ;5 ft, DEX Save, fire, damage, restrained, 1 Round
+Zone of Truth ;CHA Save, deception
+Animate Dead ;60 ft, additional, control, 24 Hours
+Beacon of Hope ;healing
+Bestow Curse ;Touch, WIS Save, necrotic, damage, 10 Minutes, 8 Hours, 24 Hours
+Blink ;10 ft, 60 ft
+Call Lightning ;5 ft, 10 ft, DEX Save, lightning, control, damage
+Clairvoyance ;invisible
+Conjure Animals ;fire, summoning
+Counterspell ;
+Create Food and Water ;24 Hours
+Daylight ;60 ft, additional
+Dispel Magic ;
+Fear ;Sight, WIS Save, frightened
+Fireball ;DEX Save, fire, damage
+Fly ;Touch, 60 ft, additional
+Gaseous Form ;Touch, 10 ft, damage, movement, stunned
+Glyph of Warding ;10 ft, DEX Save, acid, cold, fire, lightning, thunder, damage, invisible, warding
+Haste ;additional
+Hypnotic Pattern ;WIS Save, charmed, damage
+Lightning Bolt ;5 ft, 100 ft, line 100 ft, DEX Save, lightning, damage
+Magic Circle ;CHA Save, charmed, frightened, teleportation, 1 Hour
+Major Image ;Illusion, cold, thunder, damage, Until Dispelled
+Mass Healing Word ;healing
+Meld into Stone ;Transmutation, Touch, bludgeoning, damage, movement, prone
+Nondetection ;Divination, Touch, 10 ft
+Phantom Steed ;10 ft, 100 ft, damage, 1 Minute
+Plant Growth ;movement, 8 Hours
+Protection from Energy ;Touch, acid, cold, fire, lightning, thunder, damage
+Remove Curse ;Touch
+Revivify ;Touch
+Sending ;
+Sleet Storm ;CON Save, DEX Save, prone
+Slow ;Melee, Ranged, WIS Save
+Speak with Dead ;10 Days
+Speak with Plants ;30 ft, restrained
+Spirit Guardians ;WIS Save, necrotic, radiant, damage
+Stinking Cloud ;CON Save, poison, 1 Round
+Tiny Hut;force
+Tongues ;Touch
+Vampiric Touch ;Touch, Melee, force, necrotic, damage
+Water Breathing ;
+Water Walk ;60 ft, acid, damage
+Wind Wall ;STR Save, bludgeoning, damage
+Arcane Eye ;30 ft, invisible, movement
+Banishment ;CHA Save, additional, 1 Minute
+Black Tentacles;DEX Save, bludgeoning, damage, restrained
+Blight ;CON Save, necrotic, damage
+Compulsion ;WIS Save, fire, charmed, movement
+Confusion ;5 ft, Melee, WIS Save, movement
+Conjure Minor Elementals ;summoning
+Conjure Woodland Beings ;summoning
+Control Water ;5 ft, 10 ft, 20 ft, 100 ft, STR Save, bludgeoning, control, damage
+Death Ward ;Touch, damage
+Dimension Door ;5 ft, 300 ft, force, damage
+Divination ;additional, 7 Days
+Dominate Beast ;WIS Save, charmed, control, damage, 10 Minutes, 1 Hour, 8 Hours
+Fabricate ;
+Faithful Hound;5 ft, 30 ft, 100 ft, piercing, damage, invisible
+Fire Shield ;5 ft, 10 ft, Melee, cold, fire, additional, damage
+Freedom of Movement ;Touch, 5 ft, movement, paralyzed, restrained
+Giant Insect ;combat, movement
+Greater Invisibility ;Touch, invisible
+Guardian of Faith ;10 ft, DEX Save, radiant, damage
+Hallucinatory Terrain ;Illusion, Touch
+Ice Storm ;DEX Save, bludgeoning, cold, damage
+Locate Creature ;10 ft, 30 ft, 1,000 ft, movement
+Phantasmal Killer ;WIS Save, psychic, damage, frightened
+Polymorph ;WIS Save, damage, unconscious
+Private Sanctum;Divination, 5 ft, 100 ft
+Secret Chest;Touch, 5 ft
+Stone Shape ;Touch, 5 ft
+Stoneskin ;Touch, bludgeoning, piercing, slashing, damage
+Wall of Fire ;10 ft, 20 ft, 60 ft, DEX Save, fire, damage
+Animate Objects ;5 ft, 30 ft, 500 ft, Melee, bludgeoning, piercing, slashing, additional, control, damage
+Antilife Shell ;Ranged
+Arcane Hand;5 ft, 60 ft, Melee, bludgeoning, force, damage
+Awaken ;Touch, charmed, 30 Days
+Cloudkill ;10 ft, CON Save, poison, damage
+Commune ;
+Commune with Nature ;300 ft
+Cone of Cold ;CON Save, cold, damage
+Conjure Elemental ;10 ft, earth, fire, control, invisible, 1 Hour
+Contact Other Plane ;INT Save, psychic, damage
+Contagion ;Touch, Melee, CON Save, blinded, combat, damage, stunned
+Creation ;5 ft, 1 Minute, 10 Minutes, 1 Hour, 1 Day
+Dispel Evil and Good ;Enchantment, Touch, Melee, CHA Save, charmed, frightened, Special
+Dominate Person ;WIS Save, charmed, control, damage, 10 Minutes, 1 Hour, 8 Hours
+Dream ;Touch, WIS Save, psychic, damage, environment
+Flame Strike ;DEX Save, fire, radiant, damage
+Geas ;WIS Save, psychic, charmed, damage
+Greater Restoration ;Touch, charmed, petrified
+Hallow ;Touch, 60 ft, CHA Save, bludgeoning, piercing, slashing, charmed, damage, frightened, teleportation
+Hold Monster ;30 ft, WIS Save, additional, paralyzed
+Insect Plague ;CON Save, piercing, damage
+Legend Lore ;True
+Mass Cure Wounds ;healing
+Mislead ;blinded, deafened, invisible
+Modify Memory ;none, WIS Save, acid, charmed, damage, True, 10 Minutes, 24 Hours, 7 Days, 30 Days
+Passwall ;5 ft, 20 ft
+Planar Binding ;CHA Save, 10 Days, 30 Days
+Raise Dead ;Touch, 10 Days
+Reincarnate ;Touch, 10 Days
+Scrying ;10 ft, WIS Save, invisible, 24 Hours
+Seeming ;Illusion, Touch, CHA Save
+Telekinesis ;30 ft, control, restrained
+Telepathic Bond;communication
+Teleportation Circle ;5 ft, additional, teleportation, 1 Minute
+Tree Stride ;5 ft, 500 ft, movement
+Wall of Force ;10 ft, force, damage, invisible
+Wall of Stone ;20 ft, DEX Save
+Blade Barrier ;5 ft, 20 ft, 60 ft, 100 ft, DEX Save, slashing, damage
+Chain Lightning ;30 ft, DEX Save, lightning, additional, damage
+Circle of Death ;CON Save, necrotic, damage
+Conjure Fey ;fire, control, 1 Hour
+Contingency ;
+Create Undead ;120 ft, control, 24 Hours
+Disintegrate ;DEX Save, force, creation, damage, True
+Eyebite ;60 ft, WIS Save, damage, frightened, unconscious
+Find the Path ;
+Flesh to Stone ;CON Save, petrified, restrained
+Forbiddance ;30 ft, necrotic, radiant, damage, 30 Days
+Freezing Sphere;Touch, 30 ft, CON Save, cold, damage, 1 Minute
+Globe of Invulnerability ;
+Guards and Wards ;Illusion, 5 ft, 20 ft, 10 Minutes
+Harm ;CON Save, necrotic, damage, 1 Hour
+Heal ;healing
+Heroes' Feast ;poison, frightened, 1 Hour, 24 Hours
+Instant Summons;Touch, invisible
+Magic Jar ;100 ft, CHA Save, control, 24 Hours
+Mass Suggestion ;WIS Save, charmed, damage, 10 Days, 30 Days, Special
+Move Earth ;20 ft, earth, movement, 10 Minutes
+Planar Ally ;10 Days
+Programmed Illusion ;Illusion, 30 ft, 10 Minutes
+Sunbeam ;30 ft, CON Save, radiant, additional, blinded, damage
+Transport via Plants ;5 ft, movement
+True Seeing ;Touch, 120 ft
+Wall of Ice ;10 ft, CON Save, DEX Save, cold, fire, damage
+Wall of Thorns ;5 ft, 10 ft, 20 ft, 60 ft, Sight, DEX Save, piercing, slashing, damage, movement
+Wind Walk ;60 ft, 300 ft, damage, 1 Minute
+Word of Recall ;5 ft
+Conjure Celestial ;
+Delayed Blast Fireball ;DEX Save, fire, damage
+Divine Word ;CHA Save, blinded, creation, deafened, stunned, 1 Minute, 10 Minutes, 1 Hour, 24 Hours
+Etherealness ;10 ft, 60 ft, force, damage, movement, Special
+Finger of Death ;CON Save, necrotic, damage
+Fire Storm ;DEX Save, fire, damage
+Forcecage ;10 ft, 20 ft, CHA Save, force, invisible, teleportation
+Magnificent Mansion;5 ft, 10 ft, 30 ft, invisible
+Mirage Arcane ;Illusion, 1 mile, none, movement, True
+Plane Shift ;Melee, CHA Save, fire, teleportation
+Prismatic Spray ;CON Save, DEX Save, WIS Save, acid, cold, fire, lightning, poison, blinded, damage, petrified, restrained, Special
+Project Image ;Illusion, blinded, damage, deafened
+Regenerate ;Touch, healing
+Resurrection ;Touch
+Reverse Gravity ;DEX Save
+Sequester ;Divination, Touch, 1 mile, damage, detection, invisible
+Simulacrum ;Illusion, combat
+Symbol ;10 ft, 30 ft, CHA Save, CON Save, INT Save, WIS Save, necrotic, communication, damage, frightened, invisible, movement, stunned, unconscious, 1 Minute, 10 Minutes
+Teleport ;Illusion, force, damage, teleportation, False
+Animal Shapes ;damage, unconscious
+Antimagic Field ;fire, invisible, teleportation
+Antipathy/Sympathy ;Enchantment, 60 ft, Sight, WIS Save, frightened, movement, 1 Minute, 24 Hours
+Clone ;none
+Control Weather ;cold, control, 10 Minutes
+Demiplane ;30 ft
+Dominate Monster ;WIS Save, charmed, control, damage, 8 Hours
+Earthquake ;10 ft, CON Save, DEX Save, bludgeoning, additional, damage, prone
+Feeblemind ;INT Save, psychic, damage, 30 Days
+Glibness ;
+Holy Aura ;Melee, CON Save, blinded
+Incendiary Cloud ;10 ft, DEX Save, fire, damage
+Maze ;
+Mind Blank ;Divination, Touch, psychic, charmed, damage
+Power Word Stun ;CON Save, stunned
+Sunburst ;CON Save, radiant, blinded, damage, 1 Minute
+Astral Projection ;damage, unconscious
+Foresight ;Touch
+Gate ;20 ft, Special
+Imprisonment ;Divination, WIS Save, earth, force, restrained, teleportation, Special
+Mass Heal ;blinded, deafened, healing
+Meteor Swarm ;DEX Save, bludgeoning, fire, damage
+Power Word Kill ;
+Prismatic Wall ;20 ft, 30 ft, 90 ft, 100 ft, Ranged, CON Save, DEX Save, WIS Save, acid, cold, fire, force, lightning, poison, additional, blinded, damage, petrified, restrained, 1 Minute
+Shapechange ;damage, unconscious, Special
+Storm of Vengeance ;Ranged, CON Save, DEX Save, acid, bludgeoning, cold, lightning, thunder, damage, deafened
+Time Stop ;1,000 ft
+True Polymorph ;WIS Save, control, damage, movement, unconscious
+True Resurrection ;Touch, 10 ft, poison
+Weird ;Illusion, WIS Save, psychic, damage, frightened
+Wish ;300 ft, force, necrotic, damage, 8 Hours

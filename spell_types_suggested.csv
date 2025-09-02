@@ -1,0 +1,317 @@
+﻿name;type1;type2;type3;type4;type5;type6;type7;type8;type9;type10;type11;type12;type;justification
+Acid Splash;;;;;;;;;;;;;acid;acid: 'acid'
+Chill Touch;necrotic;;;;;;;;;;;;cold;"cold: 'chill'; necrotic: 'necrotic'"
+Dancing Lights;piercing;;;;;;;;;;;;radiant;"radiant: 'light'; piercing: 'wind-like keyword'"
+Druidcraft;thunder;radiant;bludgeoning;piercing;;;;;;;;;cold;"cold: 'snow'; thunder: 'sound'; radiant: 'light'; bludgeoning: 'water-like keyword'; piercing: 'wind-like keyword'"
+Eldritch Blast;;;;;;;;;;;;;force;force: 'eldritch blast'
+Fire Bolt;piercing;;;;;;;;;;;;fire;"fire: 'fire'; piercing: 'bolt'"
+Guidance;;;;;;;;;;;;;;
+Light;;;;;;;;;;;;;radiant;radiant: 'light'
+Mage Hand;;;;;;;;;;;;;;
+Mending;;;;;;;;;;;;;;
+Message;;;;;;;;;;;;;slashing;slashing: 'metal-like keyword'
+Minor Illusion;radiant;;;;;;;;;;;;thunder;"thunder: 'sound'; radiant: 'light'"
+Poison Spray;bludgeoning;;;;;;;;;;;;poison;"poison: 'poison'; bludgeoning: 'water-like keyword'"
+Prestidigitation;radiant;piercing;;;;;;;;;;;cold;"cold: 'chill'; radiant: 'light'; piercing: 'wind-like keyword'"
+Produce Flame;radiant;;;;;;;;;;;;fire;"fire: 'flame'; radiant: 'light'"
+Ray of Frost;radiant;;;;;;;;;;;;cold;"cold: 'frost'; radiant: 'light'"
+Resistance;;;;;;;;;;;;;;
+Sacred Flame;radiant;;;;;;;;;;;;fire;"fire: 'flame'; radiant: 'sacred'"
+Shillelagh;;;;;;;;;;;;;bludgeoning;bludgeoning: 'bludgeoning'
+Shocking Grasp;slashing;;;;;;;;;;;;lightning;"lightning: 'lightning'; slashing: 'metal-like keyword'"
+Spare the Dying;;;;;;;;;;;;;necrotic;necrotic: 'undead'
+Thaumaturgy;bludgeoning;;;;;;;;;;;;thunder;"thunder: 'sound'; bludgeoning: 'slam'"
+True Strike;;;;;;;;;;;;;;
+Vicious Mockery;;;;;;;;;;;;;psychic;psychic: 'psychic'
+Alarm;psychic;;;;;;;;;;;;thunder;"thunder: 'sound'; psychic: 'mental'"
+Animal Friendship;;;;;;;;;;;;;psychic;psychic: 'charmed'
+Bane;;;;;;;;;;;;;necrotic;necrotic: 'bane'
+Bless;bludgeoning;;;;;;;;;;;;radiant;"radiant: 'bless'; bludgeoning: 'water-like keyword'"
+Burning Hands;;;;;;;;;;;;;fire;fire: 'fire'
+Charm Person;;;;;;;;;;;;;psychic;psychic: 'charm'
+Color Spray;bludgeoning;;;;;;;;;;;;radiant;"radiant: 'light'; bludgeoning: 'water-like keyword'"
+Command;piercing;;;;;;;;;;;;necrotic;"necrotic: 'undead'; piercing: 'wind-like keyword'"
+Comprehend Languages;;;;;;;;;;;;;;
+Create or Destroy Water;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Cure Wounds;;;;;;;;;;;;;necrotic;necrotic: 'undead'
+Detect Evil and Good;radiant;slashing;;;;;;;;;;;necrotic;"necrotic: 'undead'; radiant: 'celestial'; slashing: 'metal-like keyword'"
+Detect Magic;;;;;;;;;;;;;slashing;slashing: 'metal-like keyword'
+Detect Poison and Disease;slashing;;;;;;;;;;;;poison;"poison: 'poison'; slashing: 'metal-like keyword'"
+Disguise Self;;;;;;;;;;;;;;
+Divine Favor;;;;;;;;;;;;;radiant;radiant: 'divine'
+Entangle;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Expeditious Retreat;;;;;;;;;;;;;;
+Faerie Fire;radiant;;;;;;;;;;;;fire;"fire: 'fire'; radiant: 'light'"
+False Life;;;;;;;;;;;;;;
+Feather Fall;;;;;;;;;;;;;;
+Find Familiar;radiant;;;;;;;;;;;;fire;"fire: 'fire'; radiant: 'celestial'"
+Floating Disk;bludgeoning;;;;;;;;;;;;force;"force: 'force'; bludgeoning: 'water-like keyword'"
+Fog Cloud;;;;;;;;;;;;;piercing;piercing: 'wind-like keyword'
+Goodberry;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Grease;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Guiding Bolt;piercing;;;;;;;;;;;;radiant;"radiant: 'radiant'; piercing: 'bolt'"
+Healing Word;;;;;;;;;;;;;necrotic;necrotic: 'undead'
+Hellish Rebuke;;;;;;;;;;;;;fire;fire: 'fire'
+Heroism;;;;;;;;;;;;;;
+Hideous Laughter;piercing;;;;;;;;;;;;bludgeoning;"bludgeoning: 'water-like keyword'; piercing: 'wind-like keyword'"
+Hunter's Mark;;;;;;;;;;;;;bludgeoning;bludgeoning: 'bludgeoning'
+Identify;;;;;;;;;;;;;;
+Illusory Script;;;;;;;;;;;;;;
+Inflict Wounds;;;;;;;;;;;;;necrotic;necrotic: 'necrotic'
+Jump;;;;;;;;;;;;;;
+Longstrider;;;;;;;;;;;;;;
+Mage Armor;;;;;;;;;;;;;force;force: 'force'
+Magic Missile;;;;;;;;;;;;;force;force: 'magic missile'
+Protection from Evil and Good;radiant;psychic;bludgeoning;slashing;;;;;;;;;necrotic;"necrotic: 'undead'; radiant: 'holy'; psychic: 'charmed'; bludgeoning: 'water-like keyword'; slashing: 'metal-like keyword'"
+Purify Food and Drink;;;;;;;;;;;;;poison;poison: 'poison'
+Sanctuary;;;;;;;;;;;;;;
+Shield;;;;;;;;;;;;;force;force: 'force'
+Shield of Faith;;;;;;;;;;;;;radiant;radiant: 'holy'
+Silent Image;;;;;;;;;;;;;thunder;thunder: 'sound'
+Sleep;psychic;;;;;;;;;;;;necrotic;"necrotic: 'undead'; psychic: 'charmed'"
+Speak with Animals;;;;;;;;;;;;;;
+Thunderwave;force;bludgeoning;;;;;;;;;;;thunder;"thunder: 'thunder'; force: 'force'; bludgeoning: 'water-like keyword'"
+Unseen Servant;;;;;;;;;;;;;force;force: 'force'
+Acid Arrow;bludgeoning;piercing;;;;;;;;;;;acid;"acid: 'acid'; piercing: 'arrow'; bludgeoning: 'water-like keyword'"
+Aid;;;;;;;;;;;;;;
+Alter Self;bludgeoning;slashing;;;;;;;;;;;thunder;"thunder: 'sound'; bludgeoning: 'bludgeoning'; slashing: 'slashing'"
+Animal Messenger;;;;;;;;;;;;;thunder;thunder: 'sound'
+Arcane Lock;;;;;;;;;;;;;force;force: 'force'
+Arcanist's Magic Aura;;;;;;;;;;;;;radiant;radiant: 'divine'
+Augury;;;;;;;;;;;;;;
+Barkskin;;;;;;;;;;;;;;
+Blindness/Deafness;;;;;;;;;;;;;;
+Blur;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Branding Smite;;;;;;;;;;;;;radiant;radiant: 'radiant'
+Calm Emotions;;;;;;;;;;;;;psychic;psychic: 'charmed'
+Continual Flame;;;;;;;;;;;;;fire;fire: 'flame'
+Darkness;radiant;;;;;;;;;;;;necrotic;"necrotic: 'darkness'; radiant: 'light'"
+Darkvision;;;;;;;;;;;;;;
+Detect Thoughts;slashing;;;;;;;;;;;;psychic;"psychic: 'mind'; slashing: 'metal-like keyword'"
+Enhance Ability;;;;;;;;;;;;;;
+Enlarge/Reduce;;;;;;;;;;;;;slashing;slashing: 'metal-like keyword'
+Enthrall;;;;;;;;;;;;;psychic;psychic: 'charmed'
+Find Steed;;;;;;;;;;;;;radiant;radiant: 'celestial'
+Find Traps;;;;;;;;;;;;;;
+Flame Blade;radiant;slashing;;;;;;;;;;;fire;"fire: 'flame'; radiant: 'light'; slashing: 'blade'; fire: 'flame blade'; slashing: 'flame blade'"
+Flaming Sphere;radiant;slashing;;;;;;;;;;;fire;"fire: 'flaming'; radiant: 'light'; slashing: 'metal-like keyword'"
+Gentle Repose;;;;;;;;;;;;;necrotic;necrotic: 'decay'
+Gust of Wind;;;;;;;;;;;;;piercing;piercing: 'wind-like keyword'
+Heat Metal;slashing;;;;;;;;;;;;fire;"fire: 'heat'; slashing: 'metal-like keyword'"
+Hold Person;;;;;;;;;;;;;slashing;slashing: 'metal-like keyword'
+Invisibility;;;;;;;;;;;;;;
+Knock;;;;;;;;;;;;;;
+Lesser Restoration;;;;;;;;;;;;;;
+Levitate;;;;;;;;;;;;;;
+Locate Animals or Plants;;;;;;;;;;;;;;
+Locate Object;;;;;;;;;;;;;;
+Magic Mouth;;;;;;;;;;;;;;
+Magic Weapon;;;;;;;;;;;;;bludgeoning;bludgeoning: 'bludgeoning'
+Mirror Image;;;;;;;;;;;;;;
+Misty Step;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Moonbeam;;;;;;;;;;;;;radiant;"radiant: 'radiant'; radiant: 'moonbeam'"
+Pass Without Trace;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Prayer of Healing;;;;;;;;;;;;;necrotic;necrotic: 'undead'
+Protection from Poison;;;;;;;;;;;;;poison;poison: 'poison'
+Ray of Enfeeblement;;;;;;;;;;;;;;
+Rope Trick;;;;;;;;;;;;;piercing;piercing: 'wind-like keyword'
+Scorching Ray;;;;;;;;;;;;;fire;fire: 'fire'
+See invisibility;;;;;;;;;;;;;;
+Shatter;slashing;;;;;;;;;;;;thunder;"thunder: 'thunder'; slashing: 'metal-like keyword'"
+Silence;;;;;;;;;;;;;thunder;thunder: 'sound'
+Spider Climb;;;;;;;;;;;;;;
+Spike Growth;piercing;;;;;;;;;;;;bludgeoning;"piercing: 'spike'; bludgeoning: 'water-like keyword'"
+Spiritual Weapon;bludgeoning;;;;;;;;;;;;force;"force: 'force'; bludgeoning: 'mace'"
+Suggestion;psychic;piercing;;;;;;;;;;;thunder;"thunder: 'sound'; psychic: 'charmed'; piercing: 'stab'"
+Warding Bond;;;;;;;;;;;;;;
+Web;bludgeoning;;;;;;;;;;;;fire;"fire: 'fire'; bludgeoning: 'water-like keyword'"
+Zone of Truth;;;;;;;;;;;;;;
+Animate Dead;;;;;;;;;;;;;necrotic;necrotic: 'animate dead'
+Beacon of Hope;;;;;;;;;;;;;;
+Bestow Curse;;;;;;;;;;;;;necrotic;necrotic: 'curse'
+Blink;;;;;;;;;;;;;;
+Call Lightning;piercing;;;;;;;;;;;;lightning;"lightning: 'lightning'; piercing: 'bolt'"
+Clairvoyance;;;;;;;;;;;;;;
+Conjure Animals;slashing;;;;;;;;;;;;fire;"fire: 'fire'; slashing: 'axe'"
+Counterspell;;;;;;;;;;;;;;
+Create Food and Water;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Daylight;radiant;;;;;;;;;;;;necrotic;"necrotic: 'darkness'; radiant: 'daylight'"
+Dispel Magic;;;;;;;;;;;;;;
+Fear;;;;;;;;;;;;;psychic;psychic: 'phantasmal'
+Fireball;thunder;;;;;;;;;;;;fire;"fire: 'fire'; thunder: 'roar'"
+Fly;;;;;;;;;;;;;;
+Gaseous Form;piercing;;;;;;;;;;;;bludgeoning;"bludgeoning: 'water-like keyword'; piercing: 'wind-like keyword'"
+Glyph of Warding;cold;fire;lightning;thunder;;;;;;;;;acid;"acid: 'acid'; cold: 'cold'; fire: 'fire'; lightning: 'lightning'; thunder: 'thunder'"
+Haste;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Hypnotic Pattern;piercing;;;;;;;;;;;;psychic;"psychic: 'charmed'; piercing: 'wind-like keyword'"
+Lightning Bolt;piercing;;;;;;;;;;;;lightning;"lightning: 'lightning'; piercing: 'bolt'"
+Magic Circle;radiant;psychic;bludgeoning;slashing;;;;;;;;;necrotic;"necrotic: 'undead'; radiant: 'holy'; psychic: 'charmed'; bludgeoning: 'water-like keyword'; slashing: 'metal-like keyword'"
+Major Image;fire;thunder;;;;;;;;;;;cold;"cold: 'cold'; fire: 'heat'; thunder: 'sound'"
+Mass Healing Word;;;;;;;;;;;;;necrotic;necrotic: 'undead'
+Meld into Stone;;;;;;;;;;;;;bludgeoning;bludgeoning: 'bludgeoning'
+Nondetection;;;;;;;;;;;;;;
+Phantom Steed;;;;;;;;;;;;;;
+Plant Growth;;;;;;;;;;;;;;
+Protection from Energy;cold;fire;lightning;thunder;;;;;;;;;acid;"acid: 'acid'; cold: 'cold'; fire: 'fire'; lightning: 'lightning'; thunder: 'thunder'"
+Remove Curse;;;;;;;;;;;;;necrotic;necrotic: 'curse'
+Revivify;;;;;;;;;;;;;;
+Sending;;;;;;;;;;;;;psychic;psychic: 'mind'
+Sleet Storm;lightning;bludgeoning;;;;;;;;;;;cold;"cold: 'freezing'; lightning: 'storm'; bludgeoning: 'water-like keyword'"
+Slow;;;;;;;;;;;;;;
+Speak with Dead;;;;;;;;;;;;;necrotic;necrotic: 'undead'
+Speak with Plants;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Spirit Guardians;radiant;;;;;;;;;;;;necrotic;"necrotic: 'necrotic'; radiant: 'radiant'"
+Stinking Cloud;piercing;;;;;;;;;;;;poison;"poison: 'poison'; piercing: 'wind-like keyword'"
+Tiny Hut;;;;;;;;;;;;;force;force: 'force'
+Tongues;;;;;;;;;;;;;;
+Vampiric Touch;force;;;;;;;;;;;;necrotic;"necrotic: 'necrotic'; force: 'force'"
+Water Breathing;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Water Walk;cold;fire;bludgeoning;;;;;;;;;;acid;"acid: 'acid'; cold: 'snow'; fire: 'lava'; bludgeoning: 'water-like keyword'"
+Wind Wall;piercing;;;;;;;;;;;;bludgeoning;"bludgeoning: 'bludgeoning'; piercing: 'wind-like keyword'"
+Arcane Eye;;;;;;;;;;;;;piercing;piercing: 'wind-like keyword'
+Banishment;;;;;;;;;;;;;;
+Black Tentacles;;;;;;;;;;;;;bludgeoning;bludgeoning: 'bludgeoning'
+Blight;bludgeoning;;;;;;;;;;;;necrotic;"necrotic: 'blight'; bludgeoning: 'water-like keyword'"
+Compulsion;psychic;;;;;;;;;;;;fire;"fire: 'fire'; psychic: 'charmed'"
+Confusion;;;;;;;;;;;;;psychic;psychic: 'confusion'
+Conjure Minor Elementals;fire;bludgeoning;;;;;;;;;;;cold;"cold: 'ice'; fire: 'magma'; bludgeoning: 'water-like keyword'"
+Conjure Woodland Beings;;;;;;;;;;;;;;
+Control Water;;;;;;;;;;;;;bludgeoning;bludgeoning: 'bludgeoning'
+Death Ward;;;;;;;;;;;;;;
+Dimension Door;;;;;;;;;;;;;force;force: 'force'
+Divination;;;;;;;;;;;;;;
+Dominate Beast;;;;;;;;;;;;;psychic;psychic: 'charmed'
+Fabricate;;;;;;;;;;;;;slashing;slashing: 'metal-like keyword'
+Faithful Hound;;;;;;;;;;;;;;
+Fire Shield;fire;radiant;;;;;;;;;;;cold;"cold: 'chill'; fire: 'fire'; radiant: 'light'"
+Freedom of Movement;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Giant Insect;;;;;;;;;;;;;;
+Greater Invisibility;;;;;;;;;;;;;;
+Guardian of Faith;slashing;;;;;;;;;;;;radiant;"radiant: 'radiant'; slashing: 'sword'"
+Hallucinatory Terrain;bludgeoning;;;;;;;;;;;;thunder;"thunder: 'sound'; bludgeoning: 'water-like keyword'"
+Ice Storm;lightning;bludgeoning;;;;;;;;;;;cold;"cold: 'ice'; lightning: 'storm'; bludgeoning: 'bludgeoning'"
+Locate Creature;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Phantasmal Killer;;;;;;;;;;;;;psychic;psychic: 'phantasmal'
+Polymorph;;;;;;;;;;;;;psychic;psychic: 'mental'
+Private Sanctum;;;;;;;;;;;;;thunder;thunder: 'sound'
+Secret Chest;;;;;;;;;;;;;;
+Stone Shape;;;;;;;;;;;;;;
+Stoneskin;slashing;;;;;;;;;;;;bludgeoning;"bludgeoning: 'bludgeoning'; slashing: 'slashing'"
+Wall of Fire;;;;;;;;;;;;;fire;fire: 'fire'
+Animate Objects;slashing;;;;;;;;;;;;bludgeoning;"bludgeoning: 'slam'; slashing: 'slashing'"
+Antilife Shell;;;;;;;;;;;;;necrotic;necrotic: 'undead'
+Arcane Hand;bludgeoning;;;;;;;;;;;;force;"force: 'force'; bludgeoning: 'crush'"
+Awaken;;;;;;;;;;;;;psychic;psychic: 'charmed'
+Cloudkill;piercing;;;;;;;;;;;;poison;"poison: 'poison'; piercing: 'wind-like keyword'"
+Commune;bludgeoning;;;;;;;;;;;;radiant;"radiant: 'holy'; bludgeoning: 'water-like keyword'"
+Commune with Nature;bludgeoning;;;;;;;;;;;;necrotic;"necrotic: 'undead'; bludgeoning: 'water-like keyword'"
+Cone of Cold;piercing;;;;;;;;;;;;cold;"cold: 'cold'; cold: 'cone of cold'; piercing: 'wind-like keyword'"
+Conjure Elemental;fire;bludgeoning;piercing;;;;;;;;;;cold;"cold: 'ice'; fire: 'fire'; bludgeoning: 'water-like keyword'; piercing: 'wind-like keyword'"
+Contact Other Plane;bludgeoning;;;;;;;;;;;;psychic;"psychic: 'mind'; bludgeoning: 'water-like keyword'"
+Contagion;psychic;;;;;;;;;;;;necrotic;"necrotic: 'rot'; psychic: 'mind'"
+Creation;slashing;;;;;;;;;;;;necrotic;"necrotic: 'shadow'; slashing: 'metal-like keyword'"
+Dispel Evil and Good;radiant;psychic;bludgeoning;slashing;;;;;;;;;necrotic;"necrotic: 'undead'; radiant: 'holy'; psychic: 'charmed'; bludgeoning: 'water-like keyword'; slashing: 'metal-like keyword'"
+Dominate Person;;;;;;;;;;;;;psychic;psychic: 'charmed'
+Dream;piercing;;;;;;;;;;;;psychic;"psychic: 'dream'; piercing: 'quill'"
+Flame Strike;radiant;;;;;;;;;;;;fire;"fire: 'flame'; radiant: 'divine'; fire: 'flame strike'"
+Geas;psychic;bludgeoning;;;;;;;;;;;necrotic;"necrotic: 'curse'; psychic: 'charmed'; bludgeoning: 'water-like keyword'"
+Greater Restoration;psychic;;;;;;;;;;;;necrotic;"necrotic: 'curse'; psychic: 'charmed'"
+Hallow;necrotic;radiant;psychic;bludgeoning;slashing;;;;;;;;thunder;"thunder: 'sound'; necrotic: 'undead'; radiant: 'hallow'; psychic: 'charm'; bludgeoning: 'bludgeoning'; slashing: 'slashing'"
+Hold Monster;slashing;;;;;;;;;;;;necrotic;"necrotic: 'undead'; slashing: 'metal-like keyword'"
+Insect Plague;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Legend Lore;psychic;slashing;;;;;;;;;;;radiant;"radiant: 'sacred'; psychic: 'mind'; slashing: 'axe'"
+Mass Cure Wounds;bludgeoning;;;;;;;;;;;;necrotic;"necrotic: 'undead'; bludgeoning: 'water-like keyword'"
+Mislead;;;;;;;;;;;;;;
+Modify Memory;necrotic;psychic;;;;;;;;;;;acid;"acid: 'acid'; necrotic: 'curse'; psychic: 'charmed'"
+Passwall;;;;;;;;;;;;;;
+Planar Binding;;;;;;;;;;;;;radiant;radiant: 'celestial'
+Raise Dead;;;;;;;;;;;;;necrotic;necrotic: 'undead'
+Reincarnate;;;;;;;;;;;;;;
+Scrying;bludgeoning;;;;;;;;;;;;radiant;"radiant: 'holy'; bludgeoning: 'water-like keyword'"
+Seeming;;;;;;;;;;;;;;
+Telekinesis;bludgeoning;piercing;;;;;;;;;;;force;"force: 'telekinetic'; bludgeoning: 'water-like keyword'; piercing: 'wind-like keyword'"
+Telepathic Bond;;;;;;;;;;;;;psychic;psychic: 'telepathic'
+Teleportation Circle;;;;;;;;;;;;;;
+Tree Stride;;;;;;;;;;;;;;
+Wall of Force;;;;;;;;;;;;;force;force: 'wall of force'
+Wall of Stone;;;;;;;;;;;;;;
+Blade Barrier;slashing;;;;;;;;;;;;bludgeoning;"slashing: 'blade'; bludgeoning: 'water-like keyword'"
+Chain Lightning;piercing;;;;;;;;;;;;lightning;"lightning: 'lightning'; piercing: 'bolt'"
+Circle of Death;;;;;;;;;;;;;necrotic;necrotic: 'necrotic'
+Conjure Fey;slashing;;;;;;;;;;;;fire;"fire: 'fire'; slashing: 'axe'"
+Contingency;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Create Undead;bludgeoning;;;;;;;;;;;;necrotic;"necrotic: 'undead'; bludgeoning: 'water-like keyword'"
+Disintegrate;;;;;;;;;;;;;force;force: 'force'
+Eyebite;;;;;;;;;;;;;;
+Find the Path;;;;;;;;;;;;;;
+Flesh to Stone;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Forbiddance;radiant;bludgeoning;;;;;;;;;;;necrotic;"necrotic: 'undead'; radiant: 'radiant'; bludgeoning: 'water-like keyword'"
+Freezing Sphere;force;bludgeoning;;;;;;;;;;;cold;"cold: 'freezing'; force: 'impact'; bludgeoning: 'impact'"
+Globe of Invulnerability;;;;;;;;;;;;;;
+Guards and Wards;;;;;;;;;;;;;piercing;piercing: 'wind-like keyword'
+Harm;;;;;;;;;;;;;necrotic;necrotic: 'necrotic'
+Heal;;;;;;;;;;;;;necrotic;necrotic: 'undead'
+Heroes' Feast;;;;;;;;;;;;;poison;poison: 'poison'
+Instant Summons;;;;;;;;;;;;;bludgeoning;bludgeoning: 'crush'
+Magic Jar;;;;;;;;;;;;;;
+Mass Suggestion;psychic;piercing;;;;;;;;;;;thunder;"thunder: 'sound'; psychic: 'charmed'; piercing: 'stab'"
+Move Earth;slashing;;;;;;;;;;;;bludgeoning;"slashing: 'blade'; bludgeoning: 'water-like keyword'"
+Planar Ally;;;;;;;;;;;;;radiant;radiant: 'celestial'
+Programmed Illusion;;;;;;;;;;;;;;
+Sunbeam;radiant;;;;;;;;;;;;necrotic;"necrotic: 'undead'; radiant: 'sunbeam'; radiant: 'sunbeam'"
+Transport via Plants;;;;;;;;;;;;;;
+True Seeing;;;;;;;;;;;;;;
+Wall of Ice;fire;piercing;;;;;;;;;;;cold;"cold: 'ice'; fire: 'fire'; piercing: 'wind-like keyword'"
+Wall of Thorns;piercing;;;;;;;;;;;;slashing;"slashing: 'slashing'; piercing: 'needle'"
+Wind Walk;radiant;bludgeoning;piercing;;;;;;;;;;fire;"fire: 'fire'; radiant: 'holy'; bludgeoning: 'water-like keyword'; piercing: 'wind-like keyword'"
+Word of Recall;;;;;;;;;;;;;;
+Conjure Celestial;;;;;;;;;;;;;radiant;radiant: 'celestial'
+Delayed Blast Fireball;thunder;radiant;;;;;;;;;;;fire;"fire: 'fire'; thunder: 'roar'; radiant: 'light'"
+Divine Word;;;;;;;;;;;;;radiant;radiant: 'divine'
+Etherealness;;;;;;;;;;;;;force;force: 'force'
+Finger of Death;;;;;;;;;;;;;necrotic;necrotic: 'necrotic'
+Fire Storm;lightning;;;;;;;;;;;;fire;"fire: 'fire'; lightning: 'storm'"
+Forcecage;;;;;;;;;;;;;force;force: 'force'
+Magnificent Mansion;;;;;;;;;;;;;radiant;radiant: 'light'
+Mirage Arcane;bludgeoning;;;;;;;;;;;;thunder;"thunder: 'sound'; bludgeoning: 'water-like keyword'"
+Plane Shift;slashing;;;;;;;;;;;;fire;"fire: 'fire'; slashing: 'metal-like keyword'"
+Prismatic Spray;cold;fire;lightning;poison;radiant;bludgeoning;;;;;;;acid;"acid: 'acid'; cold: 'cold'; fire: 'fire'; lightning: 'lightning'; poison: 'poison'; radiant: 'light'; bludgeoning: 'water-like keyword'"
+Project Image;;;;;;;;;;;;;;
+Regenerate;bludgeoning;;;;;;;;;;;;radiant;"radiant: 'holy'; bludgeoning: 'water-like keyword'"
+Resurrection;;;;;;;;;;;;;necrotic;necrotic: 'undead'
+Reverse Gravity;;;;;;;;;;;;;slashing;slashing: 'metal-like keyword'
+Sequester;;;;;;;;;;;;;;
+Simulacrum;;;;;;;;;;;;;cold;cold: 'snow'
+Symbol;radiant;psychic;;;;;;;;;;;necrotic;"necrotic: 'necrotic'; radiant: 'light'; psychic: 'insanity'"
+Teleport;piercing;;;;;;;;;;;;force;"force: 'force'; piercing: 'wind-like keyword'"
+Animal Shapes;;;;;;;;;;;;;;
+Antimagic Field;psychic;force;slashing;piercing;;;;;;;;;fire;"fire: 'fire'; psychic: 'charm'; force: 'magic missile'; piercing: 'arrow'; slashing: 'metal-like keyword'"
+Antipathy/Sympathy;;;;;;;;;;;;;;
+Clone;;;;;;;;;;;;;bludgeoning;bludgeoning: 'water-like keyword'
+Control Weather;fire;lightning;radiant;bludgeoning;piercing;;;;;;;;cold;"cold: 'cold'; fire: 'heat'; lightning: 'storm'; radiant: 'light'; bludgeoning: 'water-like keyword'; piercing: 'wind-like keyword'"
+Demiplane;;;;;;;;;;;;;;
+Dominate Monster;;;;;;;;;;;;;psychic;psychic: 'charmed'
+Earthquake;;;;;;;;;;;;;bludgeoning;bludgeoning: 'bludgeoning'
+Feeblemind;;;;;;;;;;;;;psychic;psychic: 'feeblemind'
+Glibness;;;;;;;;;;;;;;
+Holy Aura;radiant;;;;;;;;;;;;necrotic;"necrotic: 'undead'; radiant: 'holy'"
+Incendiary Cloud;piercing;;;;;;;;;;;;fire;"fire: 'fire'; piercing: 'wind-like keyword'"
+Maze;;;;;;;;;;;;;;
+Mind Blank;;;;;;;;;;;;;psychic;psychic: 'mind'
+Power Word Stun;;;;;;;;;;;;;psychic;psychic: 'mind'
+Sunburst;necrotic;radiant;;;;;;;;;;;fire;"fire: 'fire'; necrotic: 'undead'; radiant: 'sunburst'; radiant: 'sunburst'"
+Astral Projection;piercing;;;;;;;;;;;;slashing;"slashing: 'cut'; piercing: 'wind-like keyword'"
+Foresight;;;;;;;;;;;;;;
+Gate;;;;;;;;;;;;;;
+Imprisonment;force;bludgeoning;slashing;;;;;;;;;;radiant;"radiant: 'light'; force: 'force'; slashing: 'cut'; bludgeoning: 'water-like keyword'"
+Mass Heal;bludgeoning;;;;;;;;;;;;necrotic;"necrotic: 'undead'; bludgeoning: 'water-like keyword'"
+Meteor Swarm;bludgeoning;;;;;;;;;;;;fire;"fire: 'fire'; bludgeoning: 'bludgeoning'"
+Power Word Kill;;;;;;;;;;;;;;
+Prismatic Wall;cold;fire;lightning;poison;radiant;force;bludgeoning;piercing;;;;;acid;"acid: 'acid'; cold: 'cold'; fire: 'fire'; lightning: 'lightning'; poison: 'poison'; radiant: 'light'; force: 'force'; bludgeoning: 'water-like keyword'; piercing: 'wind-like keyword'"
+Shapechange;;;;;;;;;;;;;necrotic;necrotic: 'undead'
+Storm of Vengeance;cold;lightning;thunder;bludgeoning;piercing;;;;;;;;acid;"acid: 'acidic'; cold: 'freezing'; lightning: 'storm'; thunder: 'thunder'; bludgeoning: 'bludgeoning'; piercing: 'bolt'"
+Time Stop;;;;;;;;;;;;;;
+True Polymorph;;;;;;;;;;;;;psychic;psychic: 'mental'
+True Resurrection;necrotic;radiant;bludgeoning;;;;;;;;;;poison;"poison: 'poison'; necrotic: 'undead'; radiant: 'holy'; bludgeoning: 'water-like keyword'"
+Weird;;;;;;;;;;;;;psychic;psychic: 'psychic'
+Wish;radiant;force;bludgeoning;;;;;;;;;;necrotic;"necrotic: 'life drain'; radiant: 'light'; force: 'force'; bludgeoning: 'water-like keyword'"

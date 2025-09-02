@@ -1,0 +1,317 @@
+﻿spell_name;level;school;casting time;duration;range;area;attack;ritual;concentration;vsm;verbal;somatic;material;Material*;source;type;type1;type2;type3;type4;type5;type6;type7;type8;type9;type10;type11;tag;tag2;tag3;tag4;multiple
+acid arrow;2;Evocation;1 Action ;Instantaneous;90 ft;none;Ranged;False;False;none;True;True;True;(powdered rhubarb leaf and an adder's stomach);Basic Rules;acid;earth;bludgeoning;piercing;;;;;;;;;war;;;;True
+acid splash;0;Conjuration;1 Action ;Instantaneous;60 ft;none;DEX Save;False;False;none;True;True;False;none;Players Handbook;acid;;;;;;;;;;;;war;espace;;;False
+aid;2;Abjuration;1 Action ;8 Hours;30 ft;none;none;False;False;none;True;True;True;(a tiny strip of white cloth);Players Handbook;none;;;;;;;;;;;;justice;vie;;;True
+alarm;1;Abjuration;1 Minute ;8 Hours;30 ft;none;none;True;False;none;True;True;True;(a tiny bell and a piece of fine silver wire);Players Handbook;thunder;psychic;none;;;;;;;;;;justice;;;;False
+alter self;2;Transmutation;1 Action ;1 Hour;Self;none;none;False;True;none;True;True;False;none;Players Handbook;thunder;earth;bludgeoning;slashing;none;;;;;;;;war;reality;;;False
+animal friendship;1;Enchantment;1 Action ;24 Hours;30 ft;none;WIS Save;False;False;none;True;True;True;a morsel of food);Players Handbook;psychic;earth;none;;;;;;;;;;Love;nature;;;False
+animal messenger;2;Enchantment;1 Action ;24 Hours;30 ft;none;none;True;False;none;True;True;True;a morsel of food);Players Handbook;thunder;earth;none;;;;;;;;;;Love;nature;;;True
+animal shapes;8;Transmutation;1 Action ;24 Hours;30 ft;none;none;False;True;none;True;True;False;none;Players Handbook;earth;none;;;;;;;;;;;nature;reality;;;False
+animate dead;3;Necromancy;1 Minute ;Instantaneous;10 ft;none;none;False;False;none;True;True;True;(a drop of blood, a piece of flesh, and a pinch of bone dust);Players Handbook;necrotic;earth;none;;;;;;;;;;Love;mort;;;False
+animate objects;5;Transmutation;1 Action ;1 Minute;120 ft;none;none;False;True;none;True;True;False;none;Players Handbook;bludgeoning;slashing;none;;;;;;;;;;Love;reality;;;True
+antilife shell;5;Abjuration;1 Action ;1 Hour;Self;sphere 10 ft;none;False;True;none;True;True;False;none;Players Handbook;necrotic;none;;;;;;;;;;;justice;;;;True
+antimagic field;8;Abjuration;1 Action ;1 Hour;Self;sphere 10 ft;none;False;True;none;True;True;True;(a pinch of powdered iron or iron filings);Players Handbook;fire;psychic;force;slashing;piercing;none;;;;;;;war;Love;justice;forge;True
+antipathy/sympathy;8;Enchantment;1 Hour ;10 Days;60 ft;cube 200 ft;WIS Save;False;False;none;True;True;True;either a lump of alum soaked in vinegar for the antipathy effect or a drop of honey for the sympathy effect);Players Handbook;psychic;none;;;;;;;;;;;Love;;;;False
+arcane eye;4;Divination;1 Action ;1 Hour;30 ft;none;none;False;True;none;True;True;True;(a bit of bat fur);Players Handbook;piercing;none;;;;;;;;;;;connaissance;;;;False
+arcane hand;5;Evocation;1 Action ;1 Minute;120 ft;none;none;False;True;none;True;True;True;(an eggshell and a snakeskin glove);Basic Rules;force;earth;bludgeoning;;;;;;;;;;war;Love;;;True
+arcane lock;2;Abjuration;1 Action ;Until Dispelled;Touch;none;none;False;False;none;True;True;True;gold dust worth at least 25 gp, which the spell consumes);Players Handbook;force;earth;none;;;;;;;;;;justice;;;;True
+arcanist's magic aura;2;Illusion;1 Action ;24 Hours;Touch;none;none;False;False;none;True;True;True;a small square of silk);Basic Rules;radiant;none;;;;;;;;;;;mensonge/fourberie;connaissance;;;False
+astral projection;9;Necromancy;1 Hour ;Special;10 ft;none;none;False;False;none;True;True;True;(for each creature you affect with this spell, you must provide one jacinth worth at least 1,000 gp and one ornately carved bar of silver worth at least 100 gp, all of which the spell consumes) ;Players Handbook;slashing;piercing;none;;;;;;;;;;mensonge/fourberie;mort;;;False
+augury;2;Divination;1 Minute ;Instantaneous;Self;none;none;True;False;none;True;True;True;(specially marked sticks, bones, or similar tokens worth at least 25 gp);Players Handbook;none;;;;;;;;;;;;connaissance;;;;False
+awaken;5;Transmutation;8 Hours ;Instantaneous;Touch;none;none;False;False;none;True;True;True;(an agate worth at least 1,000 gp, which the spell consumes);Players Handbook;psychic;earth;none;;;;;;;;;;Love;nature;reality;;False
+bane;1;Enchantment;1 Action ;1 Minute;30 ft;none;CHA Save;False;True;none;True;True;True;(a drop of blood);Players Handbook;necrotic;none;;;;;;;;;;;Love;;;;False
+banishment;4;Abjuration;1 Action ;1 Minute;60 ft;none;CHA Save;False;True;none;True;True;True;(an item distasteful to the target);Players Handbook;none;;;;;;;;;;;;justice;espace;;;True
+barkskin;2;Transmutation;1 Action ;1 Hour;Touch;none;none;False;True;none;True;True;True;(a handful of oak bark);Players Handbook;earth;;;;;;;;;;;;nature;reality;;;True
+beacon of hope;3;Abjuration;1 Action ;1 Minute;30 ft;none;none;False;True;none;True;True;False;none;Players Handbook;none;;;;;;;;;;;;justice;vie;;;False
+bestow curse;3;Necromancy;1 Action ;1 Minute;Touch;none;WIS Save;False;True;none;True;True;False;none;Players Handbook;necrotic;earth;none;;;;;;;;;;mort;;;;False
+black tentacles;4;Conjuration;1 Action ;1 Minute;90 ft;square 20 ft;DEX Save;False;True;none;True;True;True;(a piece of tentacle from a giant octopus or a giant squid);Basic Rules;bludgeoning;earth;;;;;;;;;;;war;ténèbres;espace;;False
+blade barrier;6;Evocation;1 Action ;10 Minutes;90 ft;none;DEX Save;False;True;none;True;True;False;none;Players Handbook;slashing;earth;bludgeoning;;;;;;;;;;war;;;;False
+bless;1;Enchantment;1 Action ;1 Minute;30 ft;none;none;False;True;none;True;True;True;a sprinkling of holy water);Players Handbook;radiant;bludgeoning;none;;;;;;;;;;Love;;;;False
+blight;4;Necromancy;1 Action ;Instantaneous;30 ft;none;CON Save;False;False;none;True;True;False;none;Players Handbook;necrotic;earth;bludgeoning;;;;;;;;;;war;nature;mort;;False
+blindness/deafness;2;Necromancy;1 Action ;1 Minute;30 ft;none;CON Save;False;False;none;True;False;False;none;Players Handbook;none;;;;;;;;;;;;mort;;;;True
+blink;3;Transmutation;1 Action ;1 Minute;Self;none;none;False;False;none;True;True;False;none;Players Handbook;none;;;;;;;;;;;;espace;reality;;;False
+blur;2;Illusion;1 Action ;1 Minute;Self;none;none;False;True;none;True;False;False;none;Players Handbook;bludgeoning;none;;;;;;;;;;;mensonge/fourberie;;;;True
+branding smite;2;Evocation;1 Bonus Action ;1 Minute;Self;none;none;False;True;none;True;False;False;none;Players Handbook;radiant;;;;;;;;;;;;war;lumière;;;False
+burning hands;1;Evocation;1 Action ;Instantaneous;Self;cone 15 ft;DEX Save;False;False;none;True;True;False;none;Players Handbook;fire;;;;;;;;;;;;war;;;;False
+call lightning;3;Conjuration;1 Action ;10 Minutes;120 ft;cylinder 60 ft;DEX Save;False;True;none;True;True;False;none;Players Handbook;lightning;piercing;;;;;;;;;;;war;tempête;espace;;True
+calm emotions;2;Enchantment;1 Action ;1 Minute;60 ft;sphere 20 ft;CHA Save;False;True;none;True;True;False;none;Players Handbook;psychic;none;;;;;;;;;;;Love;;;;True
+chain lightning;6;Evocation;1 Action ;Instantaneous;150 ft;none;DEX Save;False;False;none;True;True;True;"a bit of fur; a piece of amber, glass, or a crystal rod; and three silver pins)";Players Handbook;lightning;piercing;;;;;;;;;;;war;tempête;;;False
+charm person;1;Enchantment;1 Action ;1 Hour;30 ft;none;WIS Save;False;False;none;True;True;False;none;Players Handbook;psychic;none;;;;;;;;;;;Love;;;;False
+chill touch;0;Necromancy;1 Action ;1 Round;120 ft;none;Ranged;False;False;none;True;True;False;none;Players Handbook;necrotic;cold;;;;;;;;;;;war;mort;;;False
+circle of death;6;Necromancy;1 Action ;Instantaneous;150 ft;sphere 60 ft;CON Save;False;False;none;True;True;True;the powder of a crushed black pearl worth at least 500 gp);Players Handbook;necrotic;;;;;;;;;;;;war;mort;;;False
+clairvoyance;3;Divination;10 Minutes ;10 Minutes;1 mile;none;none;False;True;none;True;True;True;a focus worth at least 100 gp, either a jeweled horn for hearing or a glass eye for seeing);Players Handbook;none;;;;;;;;;;;;mensonge/fourberie;connaissance;;;True
+clone;8;Necromancy;1 Hour ;Instantaneous;Touch;none;none;False;False;none;True;True;True;a diamond worth at least 1,000 gp and at least 1 cubic inch of flesh of the creature that is to be cloned, which the spell consumes, and a vessel worth at least 2,000 gp that has a sealable lid and is large enough to hold a Medium creature, such as a huge urn, coffin, mud- filled cyst in the ground, or crystal container filled with salt water);Players Handbook;earth;bludgeoning;none;;;;;;;;;;mort;;;;False
+cloudkill;5;Conjuration;1 Action ;10 Minutes;120 ft;sphere 20 ft;CON Save;False;True;none;True;True;False;none;Players Handbook;poison;earth;piercing;;;;;;;;;;war;tempête;espace;;False
+color spray;1;Illusion;1 Action ;1 Round;Self;cone 15 ft;none;False;False;none;True;True;True;(a pinch of powder or sand that is colored red, yellow, and blue);Players Handbook;radiant;earth;bludgeoning;none;;;;;;;;;mensonge/fourberie;lumière;;;False
+command;1;Enchantment;1 Action ;1 Round;60 ft;none;WIS Save;False;False;none;True;False;False;none;Players Handbook;necrotic;piercing;none;;;;;;;;;;Love;;;;False
+commune;5;Divination;1 Minute ;1 Minute;Self;none;none;True;False;none;True;True;True;(incense and a vial of holy or unholy water);Players Handbook;radiant;bludgeoning;none;;;;;;;;;;connaissance;;;;False
+commune with nature;5;Divination;1 Minute ;Instantaneous;Self;none;none;True;False;none;True;True;False;none;Players Handbook;necrotic;earth;bludgeoning;none;;;;;;;;;connaissance;;;;True
+comprehend languages;1;Divination;1 Action ;1 Hour;Self;none;none;True;False;none;True;True;True;a pinch of soot and salt);Players Handbook;none;;;;;;;;;;;;connaissance;;;;False
+compulsion;4;Enchantment;1 Action ;1 Minute;30 ft;none;WIS Save;False;True;none;True;True;False;none;Players Handbook;fire;psychic;none;;;;;;;;;;Love;;;;False
+cone of cold;5;Evocation;1 Action ;Instantaneous;Self;cone 60 ft;CON Save;False;False;none;True;True;True;a small crystal or glass cone);Players Handbook;cold;piercing;;;;;;;;;;;war;;;;False
+confusion;4;Enchantment;1 Action ;1 Minute;90 ft;sphere 10 ft;WIS Save;False;True;none;True;True;True;three nut shells);Players Handbook;psychic;none;;;;;;;;;;;Love;;;;False
+conjure animals;3;Conjuration;1 Action ;1 Hour;60 ft;none;none;False;True;none;True;True;False;none;Players Handbook;fire;earth;slashing;none;;;;;;;;;nature;espace;;;False
+conjure celestial;7;Conjuration;1 Minute ;1 Hour;90 ft;none;none;False;True;none;True;True;False;none;Players Handbook;radiant;none;;;;;;;;;;;espace;;;;False
+conjure elemental;5;Conjuration;1 Minute ;1 Hour;90 ft;none;none;False;True;none;True;True;True;burning incense for air, soft clay for earth, sulfur and phosphorus for fire, or water and sand for water);Players Handbook;cold;fire;earth;bludgeoning;piercing;none;;;;;;;espace;;;;False
+conjure fey;6;Conjuration;1 Minute ;1 Hour;90 ft;none;none;False;True;none;True;True;False;none;Players Handbook;fire;earth;slashing;none;;;;;;;;;nature;espace;;;False
+conjure minor elementals;4;Conjuration;1 Minute ;1 Hour;90 ft;none;none;False;True;none;True;True;False;none;Players Handbook;cold;fire;earth;bludgeoning;none;;;;;;;;espace;;;;False
+conjure woodland beings;4;Conjuration;1 Action ;1 Hour;60 ft;none;none;False;True;none;True;True;True;(one holly berry per creature summoned);Players Handbook;none;;;;;;;;;;;;espace;;;;False
+contact other plane;5;Divination;1 Minute ;1 Minute;Self;none;none;True;False;none;True;False;False;none;Players Handbook;psychic;bludgeoning;none;;;;;;;;;;connaissance;vie;;;True
+contagion;5;Necromancy;1 Action ;7 Days;Touch;none;CON Save;False;False;none;True;True;False;none;Players Handbook;necrotic;psychic;earth;none;;;;;;;;;mort;;;;True
+contingency;6;Evocation;10 Minutes ;10 Days;Self;none;none;False;False;none;True;True;True;a statuette of yourself carved from ivory and decorated with gems worth at least 1,500 gp);Players Handbook;bludgeoning;none;;;;;;;;;;;war;;;;False
+continual flame;2;Evocation;1 Action ;Until Dispelled;Touch;none;none;False;False;none;True;True;True; (ruby dust worth 50 gp, which the spell consumes);Players Handbook;fire;earth;none;;;;;;;;;;war;;;;False
+control water;4;Transmutation;1 Action ;10 Minutes;300 ft;none;STR Save;False;True;none;True;True;True;a drop of water and a pinch of dust);Players Handbook;bludgeoning;earth;;;;;;;;;;;war;reality;;;False
+control weather;8;Transmutation;10 Minutes ;8 Hours;Self;sphere 5 miles;none;False;True;none;True;True;True;(burning incense and bits of earth and wood mixed in water);Players Handbook;cold;fire;lightning;radiant;earth;bludgeoning;piercing;none;;;;;tempête;lumière;reality;;True
+counterspell;3;Abjuration;1 Reaction *;Instantaneous;60 ft;none;none;False;False;none;False;True;False;which you take when you see a creature within 60 feet of you casting a spell ;Players Handbook;none;;;;;;;;;;;;justice;;;;False
+create food and water;3;Conjuration;1 Action ;Instantaneous;30 ft;none;none;False;False;none;True;True;False;none;Players Handbook;earth;bludgeoning;none;;;;;;;;;;espace;;;;False
+create or destroy water;1;Transmutation;1 Action ;Instantaneous;30 ft;cube 30 ft;none;False;False;none;True;True;True;a drop of water if creating water or a few grains of sand if destroying it);Players Handbook;earth;bludgeoning;none;;;;;;;;;;reality;;;;False
+create undead;6;Necromancy;1 Minute ;Instantaneous;10 ft;none;none;False;False;none;True;True;True;(one clay pot filled with grave dirt, one clay pot filled with brackish water, and one 150 gp black onyx stone for each corpse);Players Handbook;necrotic;earth;bludgeoning;none;;;;;;;;;Love;mort;;;True
+creation;5;Illusion;1 Minute ;Special;30 ft;cube 5 ft;none;False;False;none;True;True;True;(a tiny piece of matter of the same type of the item you plan to create);Players Handbook;necrotic;earth;none;;;;;;;;;;mensonge/fourberie;ténèbres;forge;;False
+cure wounds;1;Evocation;1 Action ;Instantaneous;Touch;none;none;False;False;none;True;True;False;none;Players Handbook;necrotic;none;;;;;;;;;;;war;vie;;;False
+dancing lights;0;Evocation;1 Action ;1 Minute;120 ft;none;none;False;True;none;True;True;True;a bit of phosphorus or wychwood, or a glowworm);Players Handbook;radiant;piercing;none;;;;;;;;;;war;lumière;;;False
+darkness;2;Evocation;1 Action ;10 Minutes;60 ft;sphere 15 ft;none;False;True;none;True;False;True;(bat fur and a drop of pitch or piece of coal);Players Handbook;necrotic;radiant;none;;;;;;;;;;war;lumière;ténèbres;;False
+darkvision;2;Transmutation;1 Action ;8 Hours;Touch;none;none;False;False;none;True;True;True;(either a pinch of dried carrot or an agate);Players Handbook;none;;;;;;;;;;;;reality;;;;False
+daylight;3;Evocation;1 Action ;1 Hour;60 ft;sphere 60 ft;none;False;False;none;True;True;False;none;Players Handbook;necrotic;radiant;none;;;;;;;;;;war;lumière;ténèbres;;False
+death ward;4;Abjuration;1 Action ;8 Hours;Touch;none;none;False;False;none;True;True;False;none;Players Handbook;none;;;;;;;;;;;;justice;;;;True
+delayed blast fireball;7;Evocation;1 Action ;1 Minute;150 ft;sphere 20 ft;DEX Save;False;True;none;True;True;True;(a tiny ball of bat guano and sulfur);Players Handbook;fire;thunder;radiant;;;;;;;;;;war;lumière;;;True
+demiplane;8;Conjuration;1 Action ;1 Hour;60 ft;none;none;False;False;none;False;True;False;none;Players Handbook;earth;none;;;;;;;;;;;espace;;;;False
+detect evil and good;1;Divination;1 Action ;10 Minutes;Self;sphere 30 ft;none;False;True;none;True;True;False;none;Players Handbook;radiant;necrotic;earth;;;;;;;;;;connaissance;forge;;;False
+detect magic;1;Divination;1 Action ;10 Minutes;Self;sphere 30 ft;none;True;True;none;True;True;False;none;Players Handbook;thunder;earth;;;;;;;;;;;connaissance;tempête;forge;;False
+detect poison and disease;1;Divination;1 Action ;10 Minutes;Self;sphere 30 ft;none;True;True;none;True;True;True;(a yew leaf);Players Handbook;poison;earth;;;;;;;;;;;connaissance;forge;;;False
+detect thoughts;2;Divination;1 Action ;1 Minute;Self;none;WIS Save;False;True;none;True;True;True;(a copper piece);Players Handbook;psychic;earth;none;;;;;;;;;;connaissance;forge;;;True
+dimension door;4;Conjuration;1 Action ;Instantaneous;500 ft;none;none;False;False;none;True;False;False;none;Players Handbook;force;none;;;;;;;;;;;espace;;;;False
+disguise self;1;Illusion;1 Action ;1 Hour;Self;none;none;False;False;none;True;True;False;none;Players Handbook;none;;;;;;;;;;;;mensonge/fourberie;;;;False
+disintegrate;6;Transmutation;1 Action ;Instantaneous;60 ft;none;DEX Save;False;False;none;True;True;True;a lodestone and a pinch of dust);Players Handbook;force;earth;;;;;;;;;;;war;reality;;;False
+dispel evil and good;5;Abjuration;1 Action ;1 Minute;Self;none;CHA Save;False;True;none;True;True;True;holy water or powdered silver and iron);Players Handbook;necrotic;radiant;psychic;bludgeoning;slashing;none;;;;;;;Love;justice;forge;;True
+dispel magic;3;Abjuration;1 Action ;Instantaneous;120 ft;none;none;False;False;none;True;True;False;none;Players Handbook;none;;;;;;;;;;;;justice;;;;False
+divination;4;Divination;1 Action ;Instantaneous;Self;none;none;True;False;none;True;True;True;incense and a sacrificial offering appropriate to your religion, together worth at least 25 gp, which the spell consumes);Players Handbook;none;;;;;;;;;;;;connaissance;;;;False
+divine favor;1;Evocation;1 Bonus Action ;1 Minute;Self;none;none;False;True;none;True;True;False;none;Players Handbook;radiant;;;;;;;;;;;;war;lumière;;;False
+divine word;7;Evocation;1 Bonus Action ;Instantaneous;30 ft;none;CHA Save;False;False;none;True;False;False;none;Players Handbook;radiant;none;;;;;;;;;;;war;lumière;;;True
+dominate beast;4;Enchantment;1 Action ;1 Minute;60 ft;none;WIS Save;False;True;none;True;True;False;none;Players Handbook;psychic;earth;none;;;;;;;;;;Love;nature;;;False
+dominate monster;8;Enchantment;1 Action ;1 Hour;60 ft;none;WIS Save;False;True;none;True;True;False;none;Players Handbook;psychic;none;;;;;;;;;;;Love;;;;False
+dominate person;5;Enchantment;1 Action ;1 Minute;60 ft;none;WIS Save;False;True;none;True;True;False;none;Players Handbook;psychic;none;;;;;;;;;;;Love;;;;False
+dream;5;Illusion;1 Minute ;8 Hours;Self;none;WIS Save;False;False;none;True;True;True;a handful of sand, a dab of ink, and a writing quill plucked from a sleeping bird);Players Handbook;psychic;earth;piercing;none;;;;;;;;;mensonge/fourberie;rêve;;;True
+druidcraft;0;Transmutation;1 Action ;Instantaneous;30 ft;none;none;False;False;none;True;True;False;none;Players Handbook;cold;thunder;radiant;earth;bludgeoning;piercing;none;;;;;;tempête;lumière;reality;;False
+earthquake;8;Evocation;1 Action ;1 Minute;500 ft;none;DEX Save;False;True;none;True;True;True;a pinch of dirt, a piece of rock, and a lump of clay);Players Handbook;bludgeoning;earth;;;;;;;;;;;war;;;;False
+eldritch blast;0;Evocation;1 Action ;Instantaneous;120 ft;none;Ranged;False;False;none;True;True;False;none;Players Handbook;force;;;;;;;;;;;;war;;;;False
+enhance ability;2;Transmutation;1 Action ;1 Hour;Touch;none;none;False;True;none;True;True;True;(fur or a feather from a beast);Players Handbook;force;earth;;;;;;;;;;;nature;reality;;;False
+enlarge/reduce;2;Transmutation;1 Action ;1 Minute;30 ft;none;CON Save;False;True;none;True;True;True;a pinch of powdered iron);Players Handbook;slashing;none;;;;;;;;;;;forge;reality;;;False
+entangle;1;Conjuration;1 Action ;1 Minute;90 ft;square 20 ft;STR Save;False;True;none;True;True;False;none;Players Handbook;earth;bludgeoning;none;;;;;;;;;;nature;espace;;;False
+enthrall;2;Enchantment;1 Action ;1 Minute;60 ft;none;WIS Save;False;False;none;True;True;False;none;Players Handbook;psychic;none;;;;;;;;;;;Love;;;;False
+etherealness;7;Transmutation;1 Action ;8 Hours;Self;none;none;False;False;none;True;True;False;none;Players Handbook;force;none;;;;;;;;;;;reality;;;;True
+expeditious retreat;1;Transmutation;1 Bonus Action ;10 Minutes;Self;none;none;False;True;none;True;True;False;none;Players Handbook;none;;;;;;;;;;;;reality;;;;False
+eyebite;6;Necromancy;1 Action ;1 Minute;Self;none;WIS Save;False;True;none;True;True;False;none;Players Handbook;psychic;none;;;;;;;;;;;mort;;;;True
+fabricate;4;Transmutation;10 Minutes ;Instantaneous;120 ft;cube 10 ft;none;False;False;none;True;True;False;none;Players Handbook;earth;none;;;;;;;;;;;forge;reality;;;False
+faerie fire;1;Evocation;1 Action ;1 Minute;60 ft;cube 20 ft;DEX Save;False;True;none;True;False;False;none;Players Handbook;fire;radiant;none;;;;;;;;;;war;lumière;;;False
+faithful hound;4;Conjuration;1 Action ;8 Hours;30 ft;none;Melee;False;False;none;True;True;True;a tiny silver whistle, a piece of bone, and a thread);Basic Rules;piercing;;;;;;;;;;;;war;espace;;;False
+false life;1;Necromancy;1 Action ;1 Hour;Self;none;none;False;False;none;True;True;True;a small amount of alcohol or distilled spirits);Players Handbook;none;;;;;;;;;;;;vie;mort;;;False
+fear;3;Illusion;1 Action ;1 Minute;Self;cone 30 ft;WIS Save;False;True;none;True;True;True;a white feather or the heart of a hen);Players Handbook;psychic;none;;;;;;;;;;;mensonge/fourberie;rêve;;;False
+feather fall;1;Transmutation;1 Reaction *;1 Minute;60 ft;none;none;False;False;none;True;False;True;(a small feather or piece of down);Players Handbook;none;;;;;;;;;;;;reality;;;;True
+feeblemind;8;Enchantment;1 Action ;Instantaneous;150 ft;none;INT Save;False;False;none;True;True;True;a handful of clay, crystal, glass, or mineral spheres);Players Handbook;psychic;earth;;;;;;;;;;;war;Love;connaissance;tempête;False
+find familiar;1;Conjuration;1 Hour ;Instantaneous;10 ft;none;none;True;False;none;True;True;True;10 gp worth of charcoal, incense, and herbs that must be consumed by fire in a brass brazier);Players Handbook;fire;radiant;earth;none;;;;;;;;;nature;espace;;;False
+find steed;2;Conjuration;10 Minutes ;Instantaneous;30 ft;none;none;False;False;none;True;True;False;none;Players Handbook;radiant;none;;;;;;;;;;;espace;;;;False
+find the path;6;Divination;1 Minute ;1 Day;Self;none;none;False;True;none;True;True;True;a set of divinatory tools--such as bones, ivory sticks, cards, teeth, or carved runes--worth 100 gp and an object from the location you wish to find);Players Handbook;none;;;;;;;;;;;;connaissance;;;;False
+find traps;2;Divination;1 Action ;Instantaneous;120 ft;none;none;False;False;none;True;True;False;none;Players Handbook;earth;none;;;;;;;;;;;connaissance;;;;False
+finger of death;7;Necromancy;1 Action ;Instantaneous;60 ft;none;CON Save;False;False;none;True;True;False;none;Players Handbook;necrotic;;;;;;;;;;;;war;Love;mort;;False
+fire bolt;0;Evocation;1 Action ;Instantaneous;120 ft;none;Ranged;False;False;none;True;True;False;none;Players Handbook;fire;piercing;;;;;;;;;;;war;;;;False
+fire shield;4;Evocation;1 Action ;10 Minutes;Self;none;none;False;False;none;True;True;True;(a bit of phosphorus or a firefly);Players Handbook;fire;cold;radiant;;;;;;;;;;war;justice;lumière;;True
+fire storm;7;Evocation;1 Action ;Instantaneous;150 ft;none;DEX Save;False;False;none;True;True;False;none;Players Handbook;fire;lightning;earth;;;;;;;;;;war;nature;tempête;;False
+fireball;3;Evocation;1 Action ;Instantaneous;150 ft;sphere 20 ft;DEX Save;False;False;none;True;True;True;(a tiny ball of bat guano and sulfur);Players Handbook;fire;thunder;;;;;;;;;;;war;;;;False
+flame blade;2;Evocation;1 Bonus Action ;10 Minutes;Self;none;Melee;False;True;none;True;True;True;(leaf of sumac);Players Handbook;fire;radiant;earth;slashing;;;;;;;;;war;lumière;forge;;False
+flame strike;5;Evocation;1 Action ;Instantaneous;60 ft;cylinder 10 ft;DEX Save;False;False;none;True;True;True;pinch of sulfur);Players Handbook;fire;radiant;;;;;;;;;;;war;forge;;;True
+flaming sphere;2;Conjuration;1 Action ;1 Minute;60 ft;sphere 5 ft;DEX Save;False;True;none;True;True;True;a bit of tallow, a pinch of brimstone, and a dusting of powdered iron);Players Handbook;fire;radiant;slashing;;;;;;;;;;war;lumière;forge;espace;False
+flesh to stone;6;Transmutation;1 Action ;1 Minute;60 ft;none;CON Save;False;True;none;True;True;True;a pinch of lime, water, and earth);Players Handbook;earth;bludgeoning;none;;;;;;;;;;reality;;;;False
+fly;3;Transmutation;1 Action ;10 Minutes;Touch;none;none;False;True;none;True;True;True;a wing feather from any bird);Players Handbook;none;;;;;;;;;;;;espace;reality;;;False
+fog cloud;1;Conjuration;1 Action ;1 Hour;120 ft;sphere 20 ft;none;False;True;none;True;True;False;none;Players Handbook;piercing;none;;;;;;;;;;;tempête;espace;;;True
+forbiddance;6;Abjuration;10 Minutes ;1 Day;Touch;40,000 ft;none;True;False;none;True;True;True;a sprinkling of holy water, rare incense, and powdered ruby worth at least 1,000 gp);Players Handbook;radiant;necrotic;bludgeoning;;;;;;;;;;war;justice;espace;;True
+forcecage;7;Evocation;1 Action ;1 Hour;100 ft;cube 20 ft;CHA Save;False;False;none;True;True;True;ruby dust worth 1,500 gp);Players Handbook;force;earth;none;;;;;;;;;;war;;;;True
+foresight;9;Divination;1 Minute ;8 Hours;Touch;none;none;False;False;none;True;True;True;a hummingbird feather);Players Handbook;none;;;;;;;;;;;;connaissance;;;;True
+freedom of movement;4;Abjuration;1 Action ;1 Hour;Touch;none;none;False;False;none;True;True;True;(a leather strap, bound around the arm or a similar appendage);Players Handbook;earth;bludgeoning;none;;;;;;;;;;justice;reality;;;True
+freezing sphere;6;Evocation;1 Action ;Instantaneous;300 ft;sphere 60 ft;CON Save;False;False;none;True;True;True;a small crystal sphere);Basic Rules;cold;force;earth;bludgeoning;;;;;;;;;war;;;;False
+gaseous form;3;Transmutation;1 Action ;1 Hour;Touch;none;none;False;True;none;True;True;True;a bit of gauze and a wisp of smoke);Players Handbook;bludgeoning;piercing;none;;;;;;;;;;reality;;;;True
+gate;9;Conjuration;1 Action ;1 Minute;60 ft;none;none;False;True;none;True;True;True;a diamond worth at least 5,000 gp);Players Handbook;none;;;;;;;;;;;;espace;;;;True
+geas;5;Enchantment;1 Minute ;30 Days;60 ft;none;WIS Save;False;False;none;True;False;False;none;Players Handbook;necrotic;psychic;bludgeoning;none;;;;;;;;;Love;vie;;;False
+gentle repose;2;Necromancy;1 Action ;10 Days;Touch;none;none;True;False;none;True;True;True;a pinch of salt and one copper piece placed on each of the corpse's eyes, which must remain there for the duration);Players Handbook;necrotic;none;;;;;;;;;;;mort;;;;False
+giant insect;4;Transmutation;1 Action ;10 Minutes;30 ft;none;none;False;True;none;True;True;False;none;Players Handbook;earth;none;;;;;;;;;;;nature;reality;;;False
+glibness;8;Transmutation;1 Action ;1 Hour;Self;none;none;False;False;none;True;False;False;none;Players Handbook;none;;;;;;;;;;;;reality;;;;False
+globe of invulnerability;6;Abjuration;1 Action ;1 Minute;Self;sphere 10 ft;none;False;True;none;True;True;True;a glass or crystal bead that shatters when the spell ends);Players Handbook;none;;;;;;;;;;;;justice;;;;True
+glyph of warding;3;Abjuration;1 Hour ;Until Dispelled or Triggered;Touch;none;DEX Save;False;False;none;True;True;True;incense and powdered diamond worth at least 200 gp, which the spell consumes);Players Handbook;acid;cold;fire;lightning;thunder;;;;;;;;war;justice;tempête;;True
+goodberry;1;Transmutation;1 Action ;Instantaneous;Touch;none;none;False;False;none;True;True;True;a sprig of mistletoe);Players Handbook;bludgeoning;none;;;;;;;;;;;nature;vie;reality;;False
+grease;1;Conjuration;1 Action ;1 Minute;60 ft;square 10 ft;DEX Save;False;False;none;True;True;True;a bit of pork rind or butter);Players Handbook;earth;bludgeoning;none;;;;;;;;;;espace;;;;False
+greater invisibility;4;Illusion;1 Action ;1 Minute;Touch;none;none;False;True;none;True;True;False;none;Players Handbook;none;;;;;;;;;;;;mensonge/fourberie;;;;False
+greater restoration;5;Abjuration;1 Action ;Instantaneous;Touch;none;none;False;False;none;True;True;True;diamond dust worth at least 100 gp, which the spell consumes);Players Handbook;necrotic;psychic;earth;none;;;;;;;;;justice;vie;reality;;False
+guardian of faith;4;Conjuration;1 Action ;8 Hours;30 ft;none;DEX Save;False;False;none;True;False;False;none;Players Handbook;radiant;slashing;;;;;;;;;;;war;justice;espace;;False
+guards and wards;6;Abjuration;10 Minutes ;24 Hours;Touch;2,500 ft;none;False;False;none;True;True;True;burning incense, a small measure of brimstone and oil, a knotted string, a small amount of monster blood, and a small silver rod worth at least 10 gp);Players Handbook;piercing;none;;;;;;;;;;;Love;mensonge/fourberie;justice;nature;True
+guidance;0;Divination;1 Action ;1 Minute;Touch;none;none;False;True;none;True;True;False;none;Players Handbook;none;;;;;;;;;;;;connaissance;;;;False
+guiding bolt;1;Evocation;1 Action ;1 Round;120 ft;none;Ranged;False;False;none;True;True;False;none;Players Handbook;radiant;piercing;;;;;;;;;;;war;lumière;;;False
+gust of wind;2;Evocation;1 Action ;1 Minute;Self;none;STR Save;False;True;none;True;True;True;a legume seed);Players Handbook;piercing;none;;;;;;;;;;;war;tempête;;;False
+hallow;5;Evocation;24 Hours ;Until Dispelled;Touch;sphere 60 ft;CHA Save;False;False;none;True;True;True;herbs, oils, and incense worth at least 1,000 gp, which the spell consumes);Players Handbook;thunder;necrotic;radiant;psychic;bludgeoning;slashing;none;;;;;;war;Love;justice;connaissance;True
+hallucinatory terrain;4;Illusion;10 Minutes ;24 Hours;300 ft;cube 150 ft;none;False;False;none;True;True;True;a stone, a twig, and a bit of green plant);Players Handbook;thunder;earth;bludgeoning;none;;;;;;;;;mensonge/fourberie;nature;;;False
+harm;6;Necromancy;1 Action ;Instantaneous;60 ft;none;CON Save;False;False;none;True;True;False;none;Players Handbook;necrotic;;;;;;;;;;;;war;mort;reality;;False
+haste;3;Transmutation;1 Action ;1 Minute;30 ft;none;none;False;True;none;True;True;True;a shaving of licorice root);Players Handbook;earth;bludgeoning;none;;;;;;;;;;war;reality;;;False
+heal;6;Evocation;1 Action ;Instantaneous;60 ft;none;none;False;False;none;True;True;False;none;Players Handbook;necrotic;none;;;;;;;;;;;war;vie;;;True
+healing word;1;Evocation;1 Bonus Action ;Instantaneous;60 ft;none;none;False;False;none;True;False;False;none;Players Handbook;necrotic;none;;;;;;;;;;;war;vie;;;False
+heat metal;2;Transmutation;1 Action ;1 Minute;60 ft;none;none;False;True;none;True;True;True;a piece of iron and a flame);Players Handbook;fire;slashing;;;;;;;;;;;war;forge;reality;;False
+hellish rebuke;1;Evocation;1 Reaction *;Instantaneous;60 ft;none;DEX Save;False;False;none;True;True;False;which you take in response to being damaged by a creature within 60 feet of you that you can see;Players Handbook;fire;;;;;;;;;;;;war;;;;False
+heroes' feast;6;Conjuration;10 Minutes ;Instantaneous;30 ft;none;none;False;False;none;True;True;True;a gem-encrusted bowl worth at least 1,000 gp, which the spell consumes);Players Handbook;poison;psychic;none;;;;;;;;;;espace;;;;True
+heroism;1;Enchantment;1 Action ;1 Minute;Touch;none;none;False;True;none;True;True;False;none;Players Handbook;psychic;none;;;;;;;;;;;Love;;;;True
+hideous laughter;1;Enchantment;1 Action ;1 Minute;30 ft;none;WIS Save;False;True;none;True;True;True;tiny tarts and a feather that is waved in the air);Basic Rules;bludgeoning;piercing;none;;;;;;;;;;Love;rêve;;;True
+hold monster;5;Enchantment;1 Action ;1 Minute;90 ft;none;WIS Save;False;True;none;True;True;True;"a small, straight piece of iron)
+View Details Page";Players Handbook;necrotic;slashing;none;;;;;;;;;;Love;forge;;;False
+hold person;2;Enchantment;1 Action ;1 Minute;60 ft;none;WIS Save;False;True;none;True;True;True;a small, straight piece of iron);Players Handbook;slashing;none;;;;;;;;;;;Love;forge;;;False
+holy aura;8;Abjuration;1 Action ;1 Minute;Self;sphere 30 ft;CON Save;False;True;none;True;True;True;(a tiny reliquary worth at least 1,000 gp containing a sacred relic, such as a scrap of cloth from a saint's robe or a piece of parchment from a religious text);Players Handbook;necrotic;radiant;none;;;;;;;;;;justice;lumière;;;False
+hunter's mark;1;Divination;1 Bonus Action ;1 Hour;90 ft;none;none;False;True;none;True;False;False;none;Players Handbook;bludgeoning;;;;;;;;;;;;war;connaissance;;;True
+hypnotic pattern;3;Illusion;1 Action ;1 Minute;120 ft;cube 30 ft;WIS Save;False;True;none;False;True;True;a glowing stick of incense or a crystal vial filled with phosphorescent material);Players Handbook;psychic;piercing;none;;;;;;;;;;Love;mensonge/fourberie;;;False
+ice storm;4;Evocation;1 Action ;Instantaneous;300 ft;cylinder 20 ft;DEX Save;False;False;none;True;True;True;a pinch of dust and a few drops of water);Players Handbook;bludgeoning;cold;lightning;earth;;;;;;;;;war;tempête;;;True
+identify;1;Divination;1 Minute ;Instantaneous;Touch;none;none;True;False;none;True;True;True;a pearl worth at least 100 gp and an owl feather);Players Handbook;none;;;;;;;;;;;;connaissance;;;;False
+illusory script;1;Illusion;1 Minute ;10 Days;Touch;none;none;True;False;none;False;True;True;a lead-based ink worth at least 10 gp, which the spell consumes);Players Handbook;none;;;;;;;;;;;;mensonge/fourberie;;;;False
+imprisonment;9;Abjuration;1 Minute ;Until Dispelled;30 ft;none;WIS Save;False;False;none;True;True;True;a vellum depiction or a carved statuette in the likeness of the target, and a special component that varies according to the version of the spell you choose, worth at least 500 gp per Hit Die of the target);Players Handbook;radiant;force;earth;bludgeoning;slashing;none;;;;;;;justice;lumière;forge;espace;True
+incendiary cloud;8;Conjuration;1 Action ;1 Minute;150 ft;sphere 20 ft;DEX Save;False;True;none;True;True;False;none;Players Handbook;fire;piercing;;;;;;;;;;;war;tempête;espace;;False
+inflict wounds;1;Necromancy;1 Action ;Instantaneous;Touch;none;Melee;False;False;none;True;True;False;none;Players Handbook;necrotic;;;;;;;;;;;;war;mort;;;False
+insect plague;5;Conjuration;1 Action ;10 Minutes;300 ft;sphere 20 ft;CON Save;False;True;none;True;True;True;a few grains of sugar, some kernels of grain, and a smear of fat);Players Handbook;piercing;earth;bludgeoning;;;;;;;;;;war;nature;espace;;False
+instant summons;6;Conjuration;1 Minute ;Until Dispelled;Touch;none;none;True;False;none;True;True;True;a sapphire worth 1,000 gp);Basic Rules;bludgeoning;none;;;;;;;;;;;espace;;;;True
+invisibility;2;Illusion;1 Action ;1 Hour;Touch;none;none;False;True;none;True;True;True;an eyelash encased in gum arabic);Players Handbook;none;;;;;;;;;;;;mensonge/fourberie;;;;False
+jump;1;Transmutation;1 Action ;1 Minute;Touch;none;none;False;False;none;True;True;True;a grasshopper's hind leg);Players Handbook;none;;;;;;;;;;;;reality;;;;False
+knock;2;Transmutation;1 Action ;Instantaneous;60 ft;none;none;False;False;none;True;False;False;none;Players Handbook;none;;;;;;;;;;;;reality;;;;False
+legend lore;5;Divination;10 Minutes ;Instantaneous;Self;none;none;False;False;none;True;True;True;(incense worth at least 250 gp, which the spell consumes, and four ivory strips worth at least 50 gp each);Players Handbook;radiant;psychic;earth;slashing;none;;;;;;;;connaissance;;;;False
+lesser restoration;2;Abjuration;1 Action ;Instantaneous;Touch;none;none;False;False;none;True;True;False;none;Players Handbook;none;;;;;;;;;;;;justice;vie;;;False
+levitate;2;Transmutation;1 Action ;10 Minutes;60 ft;none;CON Save;False;True;none;True;True;True;either a small leather loop or a piece of golden wire bent into a cup shape with a long shank on one end);Players Handbook;earth;none;;;;;;;;;;;reality;;;;False
+light;0;Evocation;1 Action ;1 Hour;Touch;sphere 20 ft;DEX Save;False;False;none;True;False;True;a firefly or phosphorescent moss);Players Handbook;radiant;earth;none;;;;;;;;;;war;lumière;;;True
+lightning bolt;3;Evocation;1 Action ;Instantaneous;Self;line 100 ft;DEX Save;False;False;none;True;True;True;a bit of fur and a rod of amber, crystal, or glass);Players Handbook;lightning;piercing;;;;;;;;;;;war;tempête;;;False
+locate animals or plants;2;Divination;1 Action ;Instantaneous;Self;none;none;True;False;none;True;True;True;a bit of fur from a bloodhound);Players Handbook;earth;none;;;;;;;;;;;connaissance;nature;;;False
+locate creature;4;Divination;1 Action ;1 Hour;Self;none;none;False;True;none;True;True;True;a bit of fur from a bloodhound);Players Handbook;bludgeoning;none;;;;;;;;;;;connaissance;reality;;;False
+locate object;2;Divination;1 Action ;10 Minutes;Self;none;none;False;True;none;True;True;True;a forked twig);Players Handbook;none;;;;;;;;;;;;war;connaissance;;;False
+longstrider;1;Transmutation;1 Action ;1 Hour;Touch;none;none;False;False;none;True;True;True;a pinch of dirt);Players Handbook;none;;;;;;;;;;;;reality;;;;True
+mage armor;1;Abjuration;1 Action ;8 Hours;Touch;none;none;False;False;none;True;True;True;(a piece of cured leather);Players Handbook;force;none;;;;;;;;;;;justice;;;;True
+mage hand;0;Conjuration;1 Action ;1 Minute;30 ft;none;none;False;False;none;True;True;False;none;Players Handbook;none;;;;;;;;;;;;espace;;;;False
+magic circle;3;Abjuration;1 Minute ;1 Hour;10 ft;cylinder 10 ft;CHA Save;False;False;none;True;True;True;holy water or powdered silver and iron worth at least 100 gp, which the spell consumes);Players Handbook;necrotic;radiant;psychic;earth;bludgeoning;slashing;none;;;;;;justice;forge;;;True
+magic jar;6;Necromancy;1 Minute ;Until Dispelled;Self;none;CHA Save;False;False;none;True;True;True;(a gem, crystal, reliquary, or some other ornamental container worth at least 500 gp);Players Handbook;none;;;;;;;;;;;;justice;mort;;;False
+magic missile;1;Evocation;1 Action ;Instantaneous;120 ft;none;none;False;False;none;True;True;False;none;Players Handbook;force;;;;;;;;;;;;war;;;;False
+magic mouth;2;Illusion;1 Minute ;Until Dispelled;30 ft;none;none;True;False;none;True;True;True;a small bit of honeycomb and jade dust worth at least 10 gp, which the spell consumes);Players Handbook;earth;none;;;;;;;;;;;mensonge/fourberie;;;;False
+magic weapon;2;Transmutation;1 Bonus Action ;1 Hour;Touch;none;none;False;True;none;True;True;False;none;Players Handbook;bludgeoning;;;;;;;;;;;;war;reality;;;True
+magnificent mansion;7;Conjuration;1 Minute ;24 Hours;300 ft;cube 10 ft;none;False;False;none;True;True;True;a miniature portal carved from ivory, a small piece of polished marble, and a tiny silver spoon, each item worth at least 5 gp);Basic Rules;radiant;none;;;;;;;;;;;lumière;espace;;;True
+major image;3;Illusion;1 Action ;10 Minutes;120 ft;cube 20 ft;none;False;True;none;True;True;True;a bit of fleece);Players Handbook;cold;fire;thunder;earth;none;;;;;;;;mensonge/fourberie;tempête;;;False
+mass cure wounds;5;Evocation;1 Action ;Instantaneous;60 ft;sphere 30 ft;none;False;False;none;True;True;False;none;Players Handbook;necrotic;bludgeoning;none;;;;;;;;;;war;vie;;;False
+mass heal;9;Evocation;1 Action ;Instantaneous;60 ft;none;none;False;False;none;True;True;False;none;Players Handbook;necrotic;bludgeoning;none;;;;;;;;;;war;vie;;;True
+mass healing word;3;Evocation;1 Bonus Action ;Instantaneous;60 ft;none;none;False;False;none;True;False;False;none;Players Handbook;necrotic;none;;;;;;;;;;;war;vie;;;False
+mass suggestion;6;Enchantment;1 Action ;24 Hours;60 ft;none;WIS Save;False;False;none;True;False;True;a snake's tongue and either a bit of honeycomb or a drop of sweet oil);Players Handbook;thunder;psychic;piercing;none;;;;;;;;;Love;;;;True
+maze;8;Conjuration;1 Action ;10 Minutes;60 ft;none;none;False;True;none;True;True;False;none;Players Handbook;none;;;;;;;;;;;;espace;;;;True
+meld into stone;3;Transmutation;1 Action ;8 Hours;Touch;none;none;True;False;none;True;True;False;none;Players Handbook;earth;bludgeoning;none;;;;;;;;;;reality;;;;False
+mending;0;Transmutation;1 Minute ;Instantaneous;Touch;none;none;False;False;none;True;True;True;two lodestones);Players Handbook;none;;;;;;;;;;;;reality;;;;False
+message;0;Transmutation;1 Action ;1 Round;120 ft;none;none;False;False;none;True;True;True;a short piece of copper wire);Players Handbook;earth;none;;;;;;;;;;;forge;reality;;;True
+meteor swarm;9;Evocation;1 Action ;Instantaneous;1 mile;sphere 40 ft;DEX Save;False;False;none;True;True;False;none;Players Handbook;fire;earth;bludgeoning;;;;;;;;;;war;;;;True
+mind blank;8;Abjuration;1 Action ;24 Hours;Touch;none;none;False;False;none;True;True;False;none;Players Handbook;psychic;none;;;;;;;;;;;justice;;;;False
+minor illusion;0;Illusion;1 Action ;1 Minute;30 ft;cube 5 ft;none;False;False;none;False;True;True;a bit of fleece);Players Handbook;thunder;radiant;none;;;;;;;;;;mensonge/fourberie;lumière;;;False
+mirage arcane;7;Illusion;10 Minutes ;10 Days;Sight;square 1 mile;none;False;False;none;True;True;False;none;Players Handbook;thunder;earth;bludgeoning;none;;;;;;;;;mensonge/fourberie;;;;False
+mirror image;2;Illusion;1 Action ;1 Minute;Self;none;none;False;False;none;True;True;False;none;Players Handbook;none;;;;;;;;;;;;mensonge/fourberie;;;;True
+mislead;5;Illusion;1 Action ;1 Hour;Self;none;none;False;True;none;False;True;False;none;Players Handbook;none;;;;;;;;;;;;mensonge/fourberie;;;;False
+misty step;2;Conjuration;1 Bonus Action ;Instantaneous;Self;none;none;False;False;none;True;False;False;none;Players Handbook;bludgeoning;none;;;;;;;;;;;espace;;;;False
+modify memory;5;Enchantment;1 Action ;1 Minute;30 ft;none;WIS Save;False;True;none;True;True;False;none;Players Handbook;acid;necrotic;psychic;earth;none;;;;;;;;Love;vie;rêve;;False
+moonbeam;2;Evocation;1 Action ;1 Minute;120 ft;cylinder 5 ft;CON Save;False;True;none;True;True;True;several seeds of any moonseed plant and a piece of opalescent feldspar);Players Handbook;radiant;earth;;;;;;;;;;;war;nature;lumière;;False
+move earth;6;Transmutation;1 Action ;2 Hours;120 ft;none;none;False;True;none;True;True;True;an iron blade and a small bag containing a mixture of soils--clay, loam, and sand);Players Handbook;earth;bludgeoning;slashing;none;;;;;;;;;nature;forge;reality;;False
+nondetection;3;Abjuration;1 Action ;8 Hours;Touch;none;none;False;False;none;True;True;True;a pinch of diamond dust worth 25 gp sprinkled over the target, which the spell consumes);Players Handbook;earth;none;;;;;;;;;;;justice;;;;False
+pass without trace;2;Abjuration;1 Action ;1 Hour;Self;none;none;False;True;none;True;True;True;ashes from a burned leaf of mistletoe and a sprig of spruce);Players Handbook;earth;bludgeoning;none;;;;;;;;;;justice;espace;;;True
+passwall;5;Transmutation;1 Action ;1 Hour;30 ft;none;none;False;False;none;True;True;True;a pinch of sesame seeds);Players Handbook;earth;none;;;;;;;;;;;reality;;;;False
+phantasmal killer;4;Illusion;1 Action ;1 Minute;120 ft;none;WIS Save;False;True;none;True;True;False;none;Players Handbook;psychic;;;;;;;;;;;;war;mensonge/fourberie;rêve;;False
+phantom steed;3;Illusion;1 Minute ;1 Hour;30 ft;none;none;True;False;none;True;True;False;none;Players Handbook;earth;none;;;;;;;;;;;mensonge/fourberie;;;;False
+planar ally;6;Conjuration;10 Minutes ;Instantaneous;60 ft;none;none;False;False;none;True;True;False;none;Players Handbook;radiant;none;;;;;;;;;;;vie;espace;;;False
+planar binding;5;Abjuration;1 Hour ;24 Hours;60 ft;none;CHA Save;False;False;none;True;True;True;a jewel worth at least 1,000 gp, which the spell consumes);Players Handbook;radiant;none;;;;;;;;;;;Love;justice;;;False
+plane shift;7;Conjuration;1 Action ;Instantaneous;Touch;none;CHA Save;False;False;none;True;True;True;a forked, metal rod worth at least 250 gp, attuned to a particular plane of existence);Players Handbook;fire;slashing;none;;;;;;;;;;forge;espace;;;True
+plant growth;3;Transmutation;Special ;Instantaneous;150 ft;none;none;False;False;none;True;True;False;none;Players Handbook;earth;none;;;;;;;;;;;nature;reality;;;False
+poison spray;0;Conjuration;1 Action ;Instantaneous;10 ft;none;CON Save;False;False;none;True;True;False;none;Players Handbook;poison;bludgeoning;;;;;;;;;;;war;espace;;;False
+polymorph;4;Transmutation;1 Action ;1 Hour;60 ft;none;WIS Save;False;True;none;True;True;True;a caterpillar cocoon);Players Handbook;psychic;earth;none;;;;;;;;;;nature;reality;;;True
+power word kill;9;Enchantment;1 Action ;Instantaneous;60 ft;none;none;False;False;none;True;False;False;none;Players Handbook;none;;;;;;;;;;;;Love;;;;True
+power word stun;8;Enchantment;1 Action ;Instantaneous;60 ft;none;none;False;False;none;True;False;False;none;Players Handbook;psychic;none;;;;;;;;;;;Love;;;;False
+prayer of healing;2;Evocation;10 Minutes ;Instantaneous;30 ft;none;none;False;False;none;True;False;False;none;Players Handbook;necrotic;none;;;;;;;;;;;war;vie;;;False
+prestidigitation;0;Transmutation;1 Action ;1 Hour;10 ft;none;none;False;False;none;True;True;False;none;Players Handbook;cold;radiant;earth;piercing;none;;;;;;;;tempête;lumière;reality;;False
+prismatic spray;7;Evocation;1 Action ;Instantaneous;Self;cone 60 ft;DEX Save;False;False;none;True;True;False;none;Players Handbook;fire;acid;cold;lightning;poison;radiant;earth;bludgeoning;;;;;war;tempête;lumière;;True
+prismatic wall;9;Abjuration;1 Action ;10 Minutes;60 ft;none;CON Save;False;False;none;True;True;False;none;Players Handbook;fire;acid;cold;lightning;poison;radiant;force;earth;bludgeoning;piercing;;;war;justice;tempête;lumière;True
+private sanctum;4;Abjuration;10 Minutes ;24 Hours;120 ft;cube 100 ft;none;False;False;none;True;True;True;a thin sheet of lead, a piece of opaque glass, a wad of cotton or cloth, and powdered chrysolite);Basic Rules;thunder;none;;;;;;;;;;;justice;espace;;;False
+produce flame;0;Conjuration;1 Action ;10 Minutes;Self;none;Ranged;False;False;none;True;True;False;none;Players Handbook;fire;radiant;;;;;;;;;;;war;lumière;espace;;False
+programmed illusion;6;Illusion;1 Action ;Until Dispelled;120 ft;cube 30 ft;none;False;False;none;True;True;True;(a bit of fleece and jade dust worth at least 25 gp);Players Handbook;earth;none;;;;;;;;;;;mensonge/fourberie;;;;False
+project image;7;Illusion;1 Action ;1 Day;500 miles;none;none;False;True;none;True;True;True;a small replica of you made from materials worth at least 5 gp);Players Handbook;none;;;;;;;;;;;;mensonge/fourberie;;;;False
+protection from energy;3;Abjuration;1 Action ;1 Hour;Touch;none;none;False;True;none;True;True;False;none;Players Handbook;acid;cold;fire;lightning;thunder;none;;;;;;;justice;tempête;;;True
+protection from evil and good;1;Abjuration;1 Action ;10 Minutes;Touch;none;none;False;True;none;True;True;True;(holy water or powdered silver and iron, which the spell consumes);Players Handbook;necrotic;radiant;psychic;bludgeoning;slashing;none;;;;;;;justice;forge;;;True
+protection from poison;2;Abjuration;1 Action ;1 Hour;Touch;none;none;False;False;none;True;True;False;none;Players Handbook;poison;;;;;;;;;;;;justice;;;;True
+purify food and drink;1;Transmutation;1 Action ;Instantaneous;10 ft;sphere 5 ft;none;True;False;none;True;True;False;none;Players Handbook;poison;none;;;;;;;;;;;reality;;;;False
+raise dead;5;Necromancy;1 Hour ;Instantaneous;Touch;none;none;False;False;none;True;True;True;a diamond worth at least 500 gp, which the spell consumes);Players Handbook;necrotic;none;;;;;;;;;;;vie;mort;;;False
+ray of enfeeblement;2;Necromancy;1 Action ;1 Minute;60 ft;none;CON Save;False;True;none;True;True;False;none;Players Handbook;none;;;;;;;;;;;;war;mort;;;False
+ray of frost;0;Evocation;1 Action ;Instantaneous;60 ft;none;Ranged;False;False;none;True;True;False;none;Players Handbook;cold;radiant;;;;;;;;;;;war;lumière;;;False
+regenerate;7;Transmutation;1 Minute ;1 Hour;Touch;none;none;False;False;none;True;True;True;a prayer wheel and holy water);Players Handbook;radiant;earth;bludgeoning;none;;;;;;;;;vie;reality;;;False
+reincarnate;5;Transmutation;1 Hour ;Instantaneous;Touch;none;none;False;False;none;True;True;True;(rare oils and unguents worth at least 1,000 gp, which the spell consumes);Players Handbook;earth;none;;;;;;;;;;;vie;reality;;;False
+remove curse;3;Abjuration;1 Action ;Instantaneous;Touch;none;none;False;False;none;True;True;False;none;Players Handbook;necrotic;none;;;;;;;;;;;justice;;;;False
+resistance;0;Abjuration;1 Action ;1 Minute;Touch;none;none;False;True;none;True;True;True;a miniature cloak);Players Handbook;none;;;;;;;;;;;;justice;;;;False
+resurrection;7;Necromancy;1 Hour ;Instantaneous;Touch;none;none;False;False;none;True;True;True;a diamond worth at least 1,000 gp, which the spell consumes);Players Handbook;necrotic;none;;;;;;;;;;;vie;mort;;;False
+reverse gravity;7;Transmutation;1 Action ;1 Minute;100 ft;cylinder 50 ft;DEX Save;False;True;none;True;True;True;a lodestone and iron filings);Players Handbook;earth;slashing;none;;;;;;;;;;war;forge;reality;;False
+revivify;3;Necromancy;1 Action ;Instantaneous;Touch;none;none;False;False;none;True;True;True;diamonds worth 300 gp, which the spell consumes);Players Handbook;none;;;;;;;;;;;;vie;mort;;;False
+rope trick;2;Transmutation;1 Action ;1 Hour;Touch;none;none;False;False;none;True;True;True;powdered corn extract and a twisted loop of parchment);Players Handbook;earth;piercing;none;;;;;;;;;;reality;;;;False
+sacred flame;0;Evocation;1 Action ;Instantaneous;60 ft;none;DEX Save;False;False;none;True;True;False;none;Players Handbook;radiant;fire;;;;;;;;;;;war;lumière;;;False
+sanctuary;1;Abjuration;1 Bonus Action ;1 Minute;30 ft;none;WIS Save;False;False;none;True;True;True;a small silver mirror);Players Handbook;none;;;;;;;;;;;;justice;;;;True
+scorching ray;2;Evocation;1 Action ;Instantaneous;120 ft;none;Ranged;False;False;none;True;True;False;none;Players Handbook;fire;;;;;;;;;;;;war;;;;False
+scrying;5;Divination;10 Minutes ;10 Minutes;Self;none;WIS Save;False;True;none;True;True;True;a focus worth at least 1,000 gp, such as a crystal ball, a silver mirror, or a font filled with holy water);Players Handbook;radiant;bludgeoning;none;;;;;;;;;;connaissance;;;;False
+secret chest;4;Conjuration;1 Action ;Instantaneous;Touch;none;none;False;False;none;True;True;True;an exquisite chest, 3 feet by 2 feet by 2 feet, constructed from rare materials worth at least 5,000 gp, and a Tiny replica made from the same materials worth at least 50 gp);Basic Rules;earth;none;;;;;;;;;;;espace;;;;False
+see invisibility;2;Divination;1 Action ;1 Hour;Self;none;none;False;False;none;True;True;True;(a pinch of talc and a small sprinkling of powdered silver);Players Handbook;none;;;;;;;;;;;;mensonge/fourberie;connaissance;;;False
+seeming;5;Illusion;1 Action ;8 Hours;30 ft;none;CHA Save;False;False;none;True;True;False;none;Players Handbook;none;;;;;;;;;;;;mensonge/fourberie;;;;False
+sending;3;Evocation;1 Action ;1 Round;Unlimited;none;none;False;False;none;True;True;True;(a short piece of fine copper wire);Players Handbook;psychic;none;;;;;;;;;;;war;;;;False
+sequester;7;Transmutation;1 Action ;Until Dispelled;Touch;none;none;False;False;none;True;True;True;a powder composed of diamond, emerald, ruby, and sapphire dust worth at least 5,000 gp, which the spell consumes);Players Handbook;earth;none;;;;;;;;;;;reality;;;;False
+shapechange;9;Transmutation;1 Action ;1 Hour;Self;none;none;False;True;none;True;True;True;a jade circlet worth at least 1,500 gp, which you must place on your head before you cast the spell);Players Handbook;necrotic;earth;none;;;;;;;;;;reality;;;;False
+shatter;2;Evocation;1 Action ;Instantaneous;60 ft;sphere 10 ft;CON Save;False;False;none;True;True;True;a chip of mica);Players Handbook;thunder;earth;;;;;;;;;;;war;tempête;forge;;False
+shield;1;Abjuration;1 Reaction *;1 Round;Self;none;none;False;False;none;True;True;False;none;Players Handbook;force;none;;;;;;;;;;;war;justice;;;False
+shield of faith;1;Abjuration;1 Bonus Action ;10 Minutes;60 ft;none;none;False;True;none;True;True;True;a small parchment with a bit of holy text written on it);Players Handbook;radiant;none;;;;;;;;;;;justice;;;;True
+shillelagh;0;Transmutation;1 Bonus Action ;1 Minute;Touch;none;Melee;False;False;none;True;True;True;mistletoe, a shamrock leaf, and a club or quarterstaff);Players Handbook;bludgeoning;earth;;;;;;;;;;;war;reality;;;False
+shocking grasp;0;Evocation;1 Action ;Instantaneous;Touch;none;Melee;False;False;none;True;True;False;none;Players Handbook;lightning;;;;;;;;;;;;war;tempête;forge;;False
+silence;2;Illusion;1 Action ;10 Minutes;120 ft;sphere 20 ft;none;True;True;none;True;True;False;none;Players Handbook;thunder;none;;;;;;;;;;;mensonge/fourberie;tempête;;;False
+silent image;1;Illusion;1 Action ;10 Minutes;60 ft;cube 15 ft;none;False;True;none;True;True;True;a bit of fleece);Players Handbook;thunder;earth;none;;;;;;;;;;mensonge/fourberie;;;;False
+simulacrum;7;Illusion;12 Hours ;Until Dispelled;Touch;none;none;False;False;none;True;True;True;"snow or ice in quantities sufficient to made a life-size copy of the duplicated creature; some hair, fingernail clippings, or other piece of that creature's body placed inside the snow or ice; and powdered ruby worth 1,500 gp, sprinkled over the duplicate and consumed by the spell)";Players Handbook;cold;earth;none;;;;;;;;;;mensonge/fourberie;nature;;;True
+sleep;1;Enchantment;1 Action ;1 Minute;90 ft;sphere 20 ft;none;False;False;none;True;True;True;(a pinch of fine sand, rose petals, or a cricket);Players Handbook;necrotic;psychic;earth;none;;;;;;;;;Love;rêve;;;False
+sleet storm;3;Conjuration;1 Action ;1 Minute;150 ft;cylinder 40 ft;DEX Save;False;True;none;True;True;True;(a pinch of dust and a few drops of water);Players Handbook;cold;lightning;earth;bludgeoning;none;;;;;;;;tempête;espace;;;False
+slow;3;Transmutation;1 Action ;1 Minute;120 ft;cube 40 ft;WIS Save;False;True;none;True;True;True;a drop of molasses);Players Handbook;none;;;;;;;;;;;;espace;reality;;;True
+spare the dying;0;Necromancy;1 Action ;Instantaneous;Touch;none;none;False;False;none;True;True;False;none;Players Handbook;necrotic;none;;;;;;;;;;;vie;mort;;;False
+speak with animals;1;Divination;1 Action ;10 Minutes;Self;none;none;True;False;none;True;True;False;none;Players Handbook;earth;none;;;;;;;;;;;connaissance;nature;;;True
+speak with dead;3;Necromancy;1 Action ;10 Minutes;10 ft;none;none;False;False;none;True;True;True;burning incense);Players Handbook;necrotic;none;;;;;;;;;;;mort;;;;True
+speak with plants;3;Transmutation;1 Action ;10 Minutes;Self;none;none;False;False;none;True;True;False;none;Players Handbook;earth;bludgeoning;none;;;;;;;;;;nature;reality;;;True
+spider climb;2;Transmutation;1 Action ;1 Hour;Touch;none;none;False;True;none;True;True;True;(a drop of bitumen and a spider);Players Handbook;poison;;;;;;;;;;;;reality;;;;True
+spike growth;2;Transmutation;1 Action ;10 Minutes;150 ft;sphere 20 ft;none;False;True;none;True;True;True;none;Players Handbook;earth;bludgeoning;piercing;none;;;;;;;;;nature;reality;;;True
+spirit guardians;3;Conjuration;1 Action ;10 Minutes;Self;none;WIS Save;False;True;none;True;True;True;a holy symbol);Players Handbook;radiant;necrotic;;;;;;;;;;;war;espace;;;True
+spiritual weapon;2;Evocation;1 Bonus Action ;1 Minute;60 ft;none;Melee;True;False;none;True;True;False;none;Players Handbook;force;bludgeoning;;;;;;;;;;;war;;;;False
+stinking cloud;3;Conjuration;1 Action ;1 Minute;90 ft;sphere 20 ft;CON Save;False;True;none;True;True;True;a rotten egg or several skunk cabbage leaves);Players Handbook;poison;piercing;none;;;;;;;;;;tempête;espace;;;False
+stone shape;4;Transmutation;1 Action ;Instantaneous;Touch;none;none;False;False;none;True;True;True;soft clay, which must be worked into roughly the desired shape of the stone object);Players Handbook;earth;none;;;;;;;;;;;war;forge;reality;;False
+stoneskin;4;Abjuration;1 Action ;1 Hour;Touch;none;none;False;True;none;True;True;True;diamond dust worth 100 gp, which the spell consumes);Players Handbook;earth;bludgeoning;slashing;none;;;;;;;;;justice;;;;False
+storm of vengeance;9;Conjuration;1 Action ;1 Minute;Sight;none;CON Save;False;True;none;True;True;False;none;Players Handbook;thunder;acid;cold;lightning;earth;bludgeoning;piercing;;;;;;war;tempête;espace;;True
+suggestion;2;Enchantment;1 Action ;8 Hours;30 ft;none;WIS Save;False;True;none;True;False;True;a snake's tongue and either a bit of honeycomb or a drop of sweet oil);Players Handbook;thunder;psychic;piercing;none;;;;;;;;;Love;;;;True
+sunbeam;6;Evocation;1 Action ;1 Minute;Self (60 ft );line 60 ft;CON Save;False;True;none;True;True;True;(a magnifying glass);Players Handbook;radiant;necrotic;;;;;;;;;;;war;lumière;;;False
+sunburst;8;Evocation;1 Action ;Instantaneous;150 ft (60 ft );sphere 60 ft;CON Save;False;False;none;True;True;True;fire and a piece of sunstone);Players Handbook;radiant;fire;necrotic;;;;;;;;;;war;lumière;ténèbres;;False
+symbol;7;Abjuration;1 Minute ;Until Dispelled or Triggered;Touch (60 ft );sphere 60 ft;none;False;False;none;True;True;True;mercury, phosphorus, and powdered diamond and opal with a total value of at least 1,000 gp, which the spell consumes);Players Handbook;necrotic;radiant;psychic;;;;;;;;;;war;justice;lumière;rêve;False
+telekinesis;5;Transmutation;1 Action ;10 Minutes;60 ft;none;none;False;True;none;True;True;False;none;Players Handbook;force;bludgeoning;piercing;none;;;;;;;;;reality;;;;True
+telepathic bond;5;Divination;1 Action ;1 Hour;30 ft;none;none;True;False;none;True;True;True;pieces of eggshell from two different kinds of creatures);Basic Rules;psychic;none;;;;;;;;;;;connaissance;;;;False
+teleport;7;Conjuration;1 Action ;Instantaneous;10 ft;none;none;False;False;none;True;False;False;none;Players Handbook;force;piercing;none;;;;;;;;;;mensonge/fourberie;connaissance;tempête;espace;False
+teleportation circle;5;Conjuration;1 Minute ;1 Round;10 ft;none;none;False;False;none;True;False;True;rare chalks and inks infused with precious gems worth 50 gp, which the spell consumes);Players Handbook;earth;none;;;;;;;;;;;espace;;;;False
+thaumaturgy;0;Transmutation;1 Action ;1 Minute;30 ft;none;none;False;False;none;True;False;False;none;Players Handbook;thunder;earth;bludgeoning;none;;;;;;;;;tempête;espace;reality;;False
+thunderwave;1;Evocation;1 Action ;Instantaneous;Self;cube 15 ft;CON Save;False;False;none;True;True;False;none;Players Handbook;thunder;force;bludgeoning;;;;;;;;;;war;tempête;;;False
+time stop;9;Transmutation;1 Action ;Instantaneous;Self;none;none;False;False;none;True;False;False;none;Players Handbook;none;;;;;;;;;;;;reality;;;;False
+tiny hut;3;Evocation;1 Minute ;8 Hours;Self;sphere 10 ft;none;True;False;none;True;True;True;(a small crystal bead);Basic Rules;force;none;;;;;;;;;;;war;Love;;;False
+tongues;3;Divination;1 Action ;1 Hour;Touch;none;none;False;False;none;True;False;True;a small clay model of a ziggurat);Players Handbook;earth;none;;;;;;;;;;;connaissance;;;;True
+transport via plants;6;Conjuration;1 Action ;1 Round;10 ft;none;none;False;False;none;True;True;False;none;Players Handbook;earth;none;;;;;;;;;;;nature;espace;;;False
+tree stride;5;Conjuration;1 Action ;1 Minute;Self;none;none;False;True;none;True;True;False;none;Players Handbook;earth;none;;;;;;;;;;;espace;;;;True
+true polymorph;9;Transmutation;1 Action ;1 Hour;30 ft;none;WIS Save;False;True;none;True;True;True;a drop of mercury, a dollop of gum arabic, and a wisp of smoke);Players Handbook;psychic;earth;none;;;;;;;;;;reality;;;;True
+true resurrection;9;Necromancy;1 Hour ;Instantaneous;Touch;none;none;False;False;none;True;True;True;a sprinkle of holy water and diamonds worth at least 25,000 gp, which the spell consumes);Players Handbook;poison;necrotic;radiant;bludgeoning;none;;;;;;;;vie;mort;;;False
+true seeing;6;Divination;1 Action ;1 Hour;Touch;none;none;False;False;none;True;True;True;"an ointment for the eyes that costs 25 gp; is made from mushroom powder, saffron, and fat; and is consumed by the spell)";Players Handbook;none;;;;;;;;;;;;connaissance;;;;False
+true strike;0;Divination;1 Action ;1 Round;30 ft;none;none;False;True;none;False;True;False;none;Players Handbook;none;;;;;;;;;;;;war;connaissance;;;False
+unseen servant;1;Conjuration;1 Action ;1 Hour;60 ft;none;none;True;False;none;True;True;True;a bit of string and of wood);Players Handbook;force;earth;none;;;;;;;;;;Love;espace;;;False
+vampiric touch;3;Necromancy;1 Action ;1 Minute;Self;none;Melee;False;True;none;True;True;False;none;Players Handbook;necrotic;force;;;;;;;;;;;war;ténèbres;vie;mort;False
+vicious mockery;0;Enchantment;1 Action ;Instantaneous;60 ft;none;WIS Save;False;False;none;True;False;False;none;Players Handbook;psychic;;;;;;;;;;;;war;Love;;;False
+wall of fire;4;Evocation;1 Action ;1 Minute;120 ft;none;DEX Save;False;True;none;True;True;True;(a small piece of phosphorus);Players Handbook;fire;;;;;;;;;;;;war;;;;False
+wall of force;5;Evocation;1 Action ;10 Minutes;120 ft;none;none;False;True;none;True;True;True;(a pinch of powder made by crushing a clear gemstone);Players Handbook;force;;;;;;;;;;;;war;;;;True
+wall of ice;6;Evocation;1 Action ;10 Minutes;120 ft;none;DEX Save;False;True;none;True;True;True;a small piece of quartz);Players Handbook;cold;fire;piercing;;;;;;;;;;war;;;;True
+wall of stone;5;Evocation;1 Action ;10 Minutes;120 ft;none;none;False;True;none;True;True;True;a small block of granite);Players Handbook;earth;;;;;;;;;;;;war;forge;;;False
+wall of thorns;6;Conjuration;1 Action ;10 Minutes;120 ft;none;DEX Save;False;True;none;True;True;True;a handful of thorns);Players Handbook;piercing;slashing;;;;;;;;;;;war;espace;;;True
+warding bond;2;Abjuration;1 Action ;1 Hour;Touch;none;none;False;False;none;True;True;True;a pair of platinum rings worth at least 50 gp each, which you and the target must wear for the duration);Players Handbook;radiant;;;;;;;;;;;;justice;;;;True
+water breathing;3;Transmutation;1 Action ;24 Hours;30 ft;none;none;True;False;none;True;True;True;a short reed or piece of straw);Players Handbook;bludgeoning;none;;;;;;;;;;;reality;;;;False
+water walk;3;Transmutation;1 Action ;1 Hour;30 ft;none;none;True;False;none;True;True;True;(a piece of cork);Players Handbook;acid;cold;fire;earth;bludgeoning;none;;;;;;;espace;reality;;;False
+web;2;Conjuration;1 Action ;1 Hour;60 ft;cube 20 ft;DEX Save;False;True;none;True;True;True;a bit of spiderweb);Players Handbook;fire;earth;bludgeoning;none;;;;;;;;;nature;espace;;;False
+weird;9;Illusion;1 Action ;1 Minute;120 ft;sphere 30 ft;WIS Save;False;True;none;True;True;False;none;Players Handbook;psychic;;;;;;;;;;;;war;mensonge/fourberie;;;False
+wind walk;6;Transmutation;1 Minute ;8 Hours;30 ft;none;none;False;False;none;True;True;True;(fire and holy water);Players Handbook;fire;radiant;bludgeoning;piercing;none;;;;;;;;tempête;reality;;;True
+wind wall;3;Evocation;1 Action ;1 Minute;120 ft;none;STR Save;False;True;none;True;True;True;a tiny fan and a feather of exotic origin);Players Handbook;bludgeoning;earth;piercing;;;;;;;;;;war;tempête;espace;reality;False
+wish;9;Conjuration;1 Action ;Instantaneous;Self;none;none;False;False;none;True;False;False;none;Players Handbook;necrotic;radiant;force;earth;bludgeoning;none;;;;;;;lumière;vie;espace;;True
+word of recall;6;Conjuration;1 Action ;Instantaneous;5 ft;none;none;False;False;none;True;False;False;none;Players Handbook;none;;;;;;;;;;;;justice;espace;;;False
+zone of truth;2;Enchantment;1 Action ;10 Minutes;60 ft;sphere 15 ft;CHA Save;False;False;none;True;True;False;none;Players Handbook;none;;;;;;;;;;;;Love;;;;False
