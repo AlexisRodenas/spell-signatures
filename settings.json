@@ -1,0 +1,22 @@
+{
+  "spells_csv": "",
+  "attributes_csv": "",
+  "point_image_path": "",
+  "style": {
+    "point_radius": 0.12,
+    "triangle_radius": 0.18,
+    "triangle_angle_offset_deg": 0.0,
+    "lines_are_arcs": false,
+    "circles_linewidth": 1.5,
+    "diam_points": null,
+    "diam_tri_base": null,
+    "diam_outer": 3.5767441860465117,
+    "diam_lines": null,
+    "auto_adjust_triangles": false,
+    "auto_tri_touch_base": true,
+    "auto_adjust_circles": true,
+    "force_all_black": false,
+    "tag_font_scale": 2.6511627906976742,
+    "tag_font_path": ""
+  }
+}
