@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "template_name": "default",
+  "base": {
+    "mode": "legacy"
+  },
+  "layers": [
+    {
+      "id": "range",
+      "label": "Range",
+      "bind_attr": "range",
+      "enabled": true,
+      "blocks": [
+        {
+          "id": "range_arc",
+          "type": "arc",
+          "enabled": true,
+          "transform": {
+            "x": "-0.9189",
+            "y": "-1.3328",
+            "rotation": "0.901439",
+            "scale": "1.545329"
+          },
+          "geometry": {
+            "r": "ctx.r_lines",
+            "theta1": "0",
+            "theta2": "0.6 + idx*0.25"
+          },
+          "style": {
+            "color": "black",
+            "linewidth": 2.0,
+            "zorder": 40
+          },
+          "evolution": {
+            "enabled": true,
+            "mode": "auto"
+          }
+        }
+      ]
+    }
+  ]
+}
