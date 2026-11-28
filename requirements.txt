@@ -1,0 +1,6 @@
+# French phoneme extraction used by the Phonétique workshop.
+gruut[fr]==2.4.0
+phonemizer-fork==3.3.2
+espeakng-loader==0.2.4
+pyttsx3==2.99
+cairosvg==2.7.1

@@ -1,0 +1,9090 @@
+[
+  {
+    "name": "Acid Arrow",
+    "identifier": "acid-arrow",
+    "level": "2",
+    "range": {
+      "value": "90",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack",
+        "damage_parts": [
+          {
+            "number": "4",
+            "denomination": "4",
+            "types": [
+              "acid"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      },
+      {
+        "id": "dnd5eactivity200",
+        "type": "damage",
+        "damage_parts": [
+          {
+            "number": "2",
+            "denomination": "4",
+            "types": [],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "acid-arrow.yml"
+  },
+  {
+    "name": "Acid Splash",
+    "identifier": "acid-splash",
+    "level": "0",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "none",
+        "damage_parts": [
+          {
+            "number": "1",
+            "denomination": "6",
+            "types": [
+              "acid"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "acid-splash.yml"
+  },
+  {
+    "name": "Aid",
+    "identifier": "aid",
+    "level": "2",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "heal"
+      }
+    ],
+    "file": "aid.yml"
+  },
+  {
+    "name": "Alarm",
+    "identifier": "alarm",
+    "level": "1",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "alarm.yml"
+  },
+  {
+    "name": "Alter Self",
+    "identifier": "alter-self",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "alter-self.yml"
+  },
+  {
+    "name": "Animal Friendship",
+    "identifier": "animal-friendship",
+    "level": "1",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "24",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "none"
+      }
+    ],
+    "file": "animal-friendship.yml"
+  },
+  {
+    "name": "Animal Messenger",
+    "identifier": "animal-messenger",
+    "level": "2",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "24 + (@item.level - 2) * 48",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "animal-messenger.yml"
+  },
+  {
+    "name": "Animal Shapes",
+    "identifier": "animal-shapes",
+    "level": "8",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "24",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "animal-shapes.yml"
+  },
+  {
+    "name": "Animate Dead",
+    "identifier": "animate-dead",
+    "level": "3",
+    "range": {
+      "value": "10",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "object",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "animate-dead.yml"
+  },
+  {
+    "name": "Animate Objects",
+    "identifier": "animate-objects",
+    "level": "5",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "object",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "animate-objects.yml"
+  },
+  {
+    "name": "Antilife Shell",
+    "identifier": "antilife-shell",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "radius",
+      "size": "10",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "antilife-shell.yml"
+  },
+  {
+    "name": "Antimagic Field",
+    "identifier": "antimagic-field",
+    "level": "8",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "10",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "antimagic-field.yml"
+  },
+  {
+    "name": "Antipathy/Sympathy",
+    "identifier": "antipathy-sympathy",
+    "level": "8",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "day"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "antipathy-sympathy.yml"
+  },
+  {
+    "name": "Arcane Eye",
+    "identifier": "arcane-eye",
+    "level": "4",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "summon"
+      }
+    ],
+    "file": "arcane-eye.yml"
+  },
+  {
+    "name": "Arcane Hand",
+    "identifier": "arcane-hand",
+    "level": "5",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "summon"
+      }
+    ],
+    "file": "arcane-hand.yml"
+  },
+  {
+    "name": "Arcane Lock",
+    "identifier": "arcane-lock",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "disp"
+    },
+    "target": {
+      "type": "object",
+      "size": "",
+      "units": "spec"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "arcane-lock.yml"
+  },
+  {
+    "name": "Arcane Sword",
+    "identifier": "arcane-sword",
+    "level": "7",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "summon"
+      }
+    ],
+    "file": "arcane-sword.yml"
+  },
+  {
+    "name": "Arcanist's Magic Aura",
+    "identifier": "arcanists-magic-aura",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "24",
+      "units": "hour"
+    },
+    "target": {
+      "type": "object",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "arcanists-magic-aura.yml"
+  },
+  {
+    "name": "Astral Projection",
+    "identifier": "astral-projection",
+    "level": "9",
+    "range": {
+      "value": "10",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "spec"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "astral-projection.yml"
+  },
+  {
+    "name": "Augury",
+    "identifier": "augury",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "augury.yml"
+  },
+  {
+    "name": "Awaken",
+    "identifier": "awaken",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "awaken.yml"
+  },
+  {
+    "name": "Bane",
+    "identifier": "bane",
+    "level": "1",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "cha",
+        "onSave": "none"
+      }
+    ],
+    "file": "bane.yml"
+  },
+  {
+    "name": "Banishment",
+    "identifier": "banishment",
+    "level": "4",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "cha",
+        "onSave": "half"
+      }
+    ],
+    "file": "banishment.yml"
+  },
+  {
+    "name": "Barkskin",
+    "identifier": "barkskin",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "barkskin.yml"
+  },
+  {
+    "name": "Beacon of Hope",
+    "identifier": "beacon-of-hope",
+    "level": "3",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "beacon-of-hope.yml"
+  },
+  {
+    "name": "Bestow Curse",
+    "identifier": "bestow-curse",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "bestow-curse.yml"
+  },
+  {
+    "name": "Black Tentacles",
+    "identifier": "black-tentacles",
+    "level": "4",
+    "range": {
+      "value": "90",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "square",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "3",
+            "denomination": "6",
+            "types": [
+              "bludgeoning"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "black-tentacles.yml"
+  },
+  {
+    "name": "Blade Barrier",
+    "identifier": "blade-barrier",
+    "level": "6",
+    "range": {
+      "value": "90",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "wall",
+      "size": "100",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "6",
+            "denomination": "10",
+            "types": [
+              "slashing"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "blade-barrier.yml"
+  },
+  {
+    "name": "Bless",
+    "identifier": "bless",
+    "level": "1",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "bless.yml"
+  },
+  {
+    "name": "Blight",
+    "identifier": "blight",
+    "level": "4",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "8",
+            "denomination": "8",
+            "types": [
+              "necrotic"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "blight.yml"
+  },
+  {
+    "name": "Blindness/Deafness",
+    "identifier": "blindness-deafness",
+    "level": "2",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half"
+      }
+    ],
+    "file": "blindness-deafness.yml"
+  },
+  {
+    "name": "Blink",
+    "identifier": "blink",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "blink.yml"
+  },
+  {
+    "name": "Blur",
+    "identifier": "blur",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "blur.yml"
+  },
+  {
+    "name": "Branding Smite",
+    "identifier": "shining-smite",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "damage",
+        "damage_parts": [
+          {
+            "number": "2",
+            "denomination": "6",
+            "types": [
+              "radiant"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "branding-smite.yml"
+  },
+  {
+    "name": "Burning Hands",
+    "identifier": "burning-hands",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "",
+      "size": "15",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "3",
+            "denomination": "6",
+            "types": [
+              "fire"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "burning-hands.yml"
+  },
+  {
+    "name": "Call Lightning",
+    "identifier": "call-lightning",
+    "level": "3",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "cylinder",
+      "size": "60",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "3",
+            "denomination": "10",
+            "types": [
+              "lightning"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      },
+      {
+        "id": "dnd5eactivity200",
+        "type": "damage",
+        "damage_parts": [
+          {
+            "number": "4",
+            "denomination": "10",
+            "types": [],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "call-lightning.yml"
+  },
+  {
+    "name": "Calm Emotions",
+    "identifier": "calm-emotions",
+    "level": "2",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "cha",
+        "onSave": "half"
+      }
+    ],
+    "file": "calm-emotions.yml"
+  },
+  {
+    "name": "Chain Lightning",
+    "identifier": "chain-lightning",
+    "level": "6",
+    "range": {
+      "value": "150",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "10",
+            "denomination": "8",
+            "types": [
+              "lightning"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "chain-lightning.yml"
+  },
+  {
+    "name": "Charm Person",
+    "identifier": "charm-person",
+    "level": "1",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "none"
+      }
+    ],
+    "file": "charm-person.yml"
+  },
+  {
+    "name": "Chill Touch",
+    "identifier": "chill-touch",
+    "level": "0",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "round"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack",
+        "damage_parts": [
+          {
+            "number": "1",
+            "denomination": "8",
+            "types": [
+              "necrotic"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "chill-touch.yml"
+  },
+  {
+    "name": "Circle of Death",
+    "identifier": "circle-of-death",
+    "level": "6",
+    "range": {
+      "value": "150",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "60",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "8",
+            "denomination": "6",
+            "types": [
+              "necrotic"
+            ],
+            "scale_number": "2"
+          }
+        ]
+      }
+    ],
+    "file": "circle-of-death.yml"
+  },
+  {
+    "name": "Clairvoyance",
+    "identifier": "clairvoyance",
+    "level": "3",
+    "range": {
+      "value": "1",
+      "units": "mi"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "clairvoyance.yml"
+  },
+  {
+    "name": "Clone",
+    "identifier": "clone",
+    "level": "8",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "clone.yml"
+  },
+  {
+    "name": "Cloudkill",
+    "identifier": "cloudkill",
+    "level": "5",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "5",
+            "denomination": "8",
+            "types": [
+              "poison"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "cloudkill.yml"
+  },
+  {
+    "name": "Color Spray",
+    "identifier": "color-spray",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "round"
+    },
+    "target": {
+      "type": "",
+      "size": "15",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "xX5MvhvLpIkLVxdX",
+        "type": "utility"
+      }
+    ],
+    "file": "color-spray.yml"
+  },
+  {
+    "name": "Command",
+    "identifier": "command",
+    "level": "1",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "round"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "none"
+      }
+    ],
+    "file": "command.yml"
+  },
+  {
+    "name": "Commune with Nature",
+    "identifier": "commune-with-nature",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "commune-with-nature.yml"
+  },
+  {
+    "name": "Commune",
+    "identifier": "commune",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "commune.yml"
+  },
+  {
+    "name": "Comprehend Languages",
+    "identifier": "comprehend-languages",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "comprehend-languages.yml"
+  },
+  {
+    "name": "Compulsion",
+    "identifier": "compulsion",
+    "level": "4",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "compulsion.yml"
+  },
+  {
+    "name": "Cone of Cold",
+    "identifier": "cone-of-cold",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "cone",
+      "size": "60",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "8",
+            "denomination": "8",
+            "types": [
+              "cold"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "cone-of-cold.yml"
+  },
+  {
+    "name": "Confusion",
+    "identifier": "confusion",
+    "level": "4",
+    "range": {
+      "value": "90",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "10",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      },
+      {
+        "id": "dnd5eactivity300",
+        "type": "utility"
+      }
+    ],
+    "file": "confusion.yml"
+  },
+  {
+    "name": "Conjure Animals",
+    "identifier": "conjure-animals",
+    "level": "3",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "summon"
+      }
+    ],
+    "file": "conjure-animals.yml"
+  },
+  {
+    "name": "Conjure Celestial",
+    "identifier": "conjure-celestial",
+    "level": "7",
+    "range": {
+      "value": "90",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "summon"
+      }
+    ],
+    "file": "conjure-celestial.yml"
+  },
+  {
+    "name": "Conjure Elemental",
+    "identifier": "conjure-elemental",
+    "level": "5",
+    "range": {
+      "value": "90",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "summon"
+      }
+    ],
+    "file": "conjure-elemental.yml"
+  },
+  {
+    "name": "Conjure Fey",
+    "identifier": "conjure-fey",
+    "level": "6",
+    "range": {
+      "value": "90",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "summon"
+      }
+    ],
+    "file": "conjure-fey.yml"
+  },
+  {
+    "name": "Conjure Minor Elementals",
+    "identifier": "conjure-minor-elementals",
+    "level": "4",
+    "range": {
+      "value": "90",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "summon"
+      }
+    ],
+    "file": "conjure-minor-elementals.yml"
+  },
+  {
+    "name": "Conjure Woodland Beings",
+    "identifier": "conjure-woodland-beings",
+    "level": "4",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "summon"
+      }
+    ],
+    "file": "conjure-woodland-beings.yml"
+  },
+  {
+    "name": "Contact Other Plane",
+    "identifier": "contact-other-plane",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "int",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "6",
+            "denomination": "6",
+            "types": [
+              "psychic"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "contact-other-plane.yml"
+  },
+  {
+    "name": "Contagion",
+    "identifier": "contagion",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "7",
+      "units": "day"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack"
+      },
+      {
+        "id": "dnd5eactivity100",
+        "type": "save",
+        "save": "con",
+        "onSave": "half"
+      }
+    ],
+    "file": "contagion.yml"
+  },
+  {
+    "name": "Contingency",
+    "identifier": "contingency",
+    "level": "6",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "10",
+      "units": "day"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "contingency.yml"
+  },
+  {
+    "name": "Continual Flame",
+    "identifier": "continual-flame",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "disp"
+    },
+    "target": {
+      "type": "object",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "continual-flame.yml"
+  },
+  {
+    "name": "Control Water",
+    "identifier": "control-water",
+    "level": "4",
+    "range": {
+      "value": "300",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "cube",
+      "size": "100",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "str",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "2",
+            "denomination": "8",
+            "types": [
+              "bludgeoning"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "control-water.yml"
+  },
+  {
+    "name": "Control Weather",
+    "identifier": "control-weather",
+    "level": "8",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "radius",
+      "size": "5",
+      "units": "mi"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "control-weather.yml"
+  },
+  {
+    "name": "Counterspell",
+    "identifier": "counterspell",
+    "level": "3",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "counterspell.yml"
+  },
+  {
+    "name": "Create Food and Water",
+    "identifier": "create-food-and-water",
+    "level": "3",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "create-food-and-water.yml"
+  },
+  {
+    "name": "Create or Destroy Water",
+    "identifier": "create-or-destroy-water",
+    "level": "1",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "",
+      "size": "30 + (@scaling.increase * 5)",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "YLVe1YsiyNBUxjXx",
+        "type": "utility"
+      },
+      {
+        "id": "irIydyXyiUPVWhfg",
+        "type": "utility"
+      },
+      {
+        "id": "HOXAFi1SQnPzdJ6E",
+        "type": "utility"
+      }
+    ],
+    "file": "create-or-destroy-water.yml"
+  },
+  {
+    "name": "Create Undead",
+    "identifier": "create-undead",
+    "level": "6",
+    "range": {
+      "value": "10",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": "spec"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "summon"
+      }
+    ],
+    "file": "create-undead.yml"
+  },
+  {
+    "name": "Creation",
+    "identifier": "creation",
+    "level": "5",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "spec"
+    },
+    "target": {
+      "type": "cube",
+      "size": "5",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "creation.yml"
+  },
+  {
+    "name": "Cure Wounds",
+    "identifier": "cure-wounds",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "heal"
+      }
+    ],
+    "file": "cure-wounds.yml"
+  },
+  {
+    "name": "Dancing Lights",
+    "identifier": "dancing-lights",
+    "level": "0",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "summon"
+      }
+    ],
+    "file": "dancing-lights.yml"
+  },
+  {
+    "name": "Darkness",
+    "identifier": "darkness",
+    "level": "2",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "",
+      "size": "15",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "darkness.yml"
+  },
+  {
+    "name": "Darkvision",
+    "identifier": "darkvision",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "darkvision.yml"
+  },
+  {
+    "name": "Daylight",
+    "identifier": "daylight",
+    "level": "3",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "60",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "daylight.yml"
+  },
+  {
+    "name": "Death Ward",
+    "identifier": "death-ward",
+    "level": "4",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "death-ward.yml"
+  },
+  {
+    "name": "Delayed Blast Fireball",
+    "identifier": "delayed-blast-fireball",
+    "level": "7",
+    "range": {
+      "value": "150",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "12",
+            "denomination": "6",
+            "types": [
+              "fire"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      },
+      {
+        "id": "dnd5eactivity200",
+        "type": "damage",
+        "damage_parts": [
+          {
+            "number": "1",
+            "denomination": "6",
+            "types": [],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "delayed-blast-fireball.yml"
+  },
+  {
+    "name": "Demiplane",
+    "identifier": "demiplane",
+    "level": "8",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "demiplane.yml"
+  },
+  {
+    "name": "Detect Evil and Good",
+    "identifier": "detect-evil-and-good",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "",
+      "size": "30",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "detect-evil-and-good.yml"
+  },
+  {
+    "name": "Detect Magic",
+    "identifier": "detect-magic",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "",
+      "size": "30",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "detect-magic.yml"
+  },
+  {
+    "name": "Detect Poison and Disease",
+    "identifier": "detect-poison-and-disease",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "",
+      "size": "30",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "detect-poison-and-disease.yml"
+  },
+  {
+    "name": "Detect Thoughts",
+    "identifier": "detect-thoughts",
+    "level": "2",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "detect-thoughts.yml"
+  },
+  {
+    "name": "Dimension Door",
+    "identifier": "dimension-door",
+    "level": "4",
+    "range": {
+      "value": "500",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "damage",
+        "damage_parts": [
+          {
+            "number": "4",
+            "denomination": "6",
+            "types": [
+              "force"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "dimension-door.yml"
+  },
+  {
+    "name": "Disguise Self",
+    "identifier": "disguise-self",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      },
+      {
+        "id": "rCQqPBOppeksLx7t",
+        "type": "transform"
+      },
+      {
+        "id": "Hoxd25EbU2m3KI6U",
+        "type": "check"
+      }
+    ],
+    "file": "disguise-self.yml"
+  },
+  {
+    "name": "Disintegrate",
+    "identifier": "disintegrate",
+    "level": "6",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "10",
+            "denomination": "6",
+            "types": [
+              "force"
+            ],
+            "scale_number": "3"
+          }
+        ]
+      }
+    ],
+    "file": "disintegrate.yml"
+  },
+  {
+    "name": "Dispel Evil and Good",
+    "identifier": "dispel-evil-and-good",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack"
+      },
+      {
+        "id": "dnd5eactivity100",
+        "type": "save",
+        "save": "cha",
+        "onSave": "half"
+      }
+    ],
+    "file": "dispel-evil-and-good.yml"
+  },
+  {
+    "name": "Dispel Magic",
+    "identifier": "dispel-magic",
+    "level": "3",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "dispel-magic.yml"
+  },
+  {
+    "name": "Divination",
+    "identifier": "divination",
+    "level": "4",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "divination.yml"
+  },
+  {
+    "name": "Divine Favor",
+    "identifier": "divine-favor",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "6haTLhSgUrZEZzir",
+        "type": "utility"
+      }
+    ],
+    "file": "divine-favor.yml"
+  },
+  {
+    "name": "Divine Word",
+    "identifier": "divine-word",
+    "level": "7",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "cha",
+        "onSave": "half"
+      }
+    ],
+    "file": "divine-word.yml"
+  },
+  {
+    "name": "Dominate Beast",
+    "identifier": "dominate-beast",
+    "level": "4",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "dominate-beast.yml"
+  },
+  {
+    "name": "Dominate Monster",
+    "identifier": "dominate-monster",
+    "level": "8",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "dominate-monster.yml"
+  },
+  {
+    "name": "Dominate Person",
+    "identifier": "dominate-person",
+    "level": "5",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "dominate-person.yml"
+  },
+  {
+    "name": "Dream",
+    "identifier": "dream",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "3",
+            "denomination": "6",
+            "types": [
+              "psychic"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "dream.yml"
+  },
+  {
+    "name": "Druidcraft",
+    "identifier": "druidcraft",
+    "level": "0",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "druidcraft.yml"
+  },
+  {
+    "name": "Earthquake",
+    "identifier": "earthquake",
+    "level": "8",
+    "range": {
+      "value": "500",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "radius",
+      "size": "100",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half"
+      }
+    ],
+    "file": "earthquake.yml"
+  },
+  {
+    "name": "Eldritch Blast",
+    "identifier": "eldritch-blast",
+    "level": "0",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack"
+      }
+    ],
+    "file": "eldritch-blast.yml"
+  },
+  {
+    "name": "Enhance Ability",
+    "identifier": "enhance-ability",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "heal"
+      }
+    ],
+    "file": "enhance-ability.yml"
+  },
+  {
+    "name": "Enlarge/Reduce",
+    "identifier": "enlarge-reduce",
+    "level": "2",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half"
+      }
+    ],
+    "file": "enlarge-reduce.yml"
+  },
+  {
+    "name": "Entangle",
+    "identifier": "entangle",
+    "level": "1",
+    "range": {
+      "value": "90",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "str",
+        "onSave": "half"
+      },
+      {
+        "id": "rh7ciGbrgpnnZ3B2",
+        "type": "check",
+        "save": "str"
+      }
+    ],
+    "file": "entangle.yml"
+  },
+  {
+    "name": "Enthrall",
+    "identifier": "enthrall",
+    "level": "2",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "enthrall.yml"
+  },
+  {
+    "name": "Etherealness",
+    "identifier": "etherealness",
+    "level": "7",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "etherealness.yml"
+  },
+  {
+    "name": "Expeditious Retreat",
+    "identifier": "expeditious-retreat",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "expeditious-retreat.yml"
+  },
+  {
+    "name": "Eyebite",
+    "identifier": "eyebite",
+    "level": "6",
+    "range": {
+      "value": "",
+      "units": ""
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "eyebite.yml"
+  },
+  {
+    "name": "Fabricate",
+    "identifier": "fabricate",
+    "level": "4",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "cube",
+      "size": "10",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "fabricate.yml"
+  },
+  {
+    "name": "Faerie Fire",
+    "identifier": "faerie-fire",
+    "level": "1",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "none"
+      }
+    ],
+    "file": "faerie-fire.yml"
+  },
+  {
+    "name": "Faithful Hound",
+    "identifier": "faithful-hound",
+    "level": "4",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack",
+        "damage_parts": [
+          {
+            "number": "4",
+            "denomination": "8",
+            "types": [
+              "piercing"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "faithful-hound.yml"
+  },
+  {
+    "name": "False Life",
+    "identifier": "false-life",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "heal"
+      }
+    ],
+    "file": "false-life.yml"
+  },
+  {
+    "name": "Fear",
+    "identifier": "fear",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "cone",
+      "size": "30",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "fear.yml"
+  },
+  {
+    "name": "Feather Fall",
+    "identifier": "feather-fall",
+    "level": "1",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "feather-fall.yml"
+  },
+  {
+    "name": "Feeblemind",
+    "identifier": "befuddlement",
+    "level": "8",
+    "range": {
+      "value": "150",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "int",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "4",
+            "denomination": "6",
+            "types": [
+              "psychic"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "feeblemind.yml"
+  },
+  {
+    "name": "Find Familiar",
+    "identifier": "find-familiar",
+    "level": "1",
+    "range": {
+      "value": "10",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "summon"
+      }
+    ],
+    "file": "find-familiar.yml"
+  },
+  {
+    "name": "Find Steed",
+    "identifier": "find-steed",
+    "level": "2",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "summon"
+      }
+    ],
+    "file": "find-steed.yml"
+  },
+  {
+    "name": "Find the Path",
+    "identifier": "find-the-path",
+    "level": "6",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "day"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "find-the-path.yml"
+  },
+  {
+    "name": "Find Traps",
+    "identifier": "find-traps",
+    "level": "2",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "find-traps.yml"
+  },
+  {
+    "name": "Finger of Death",
+    "identifier": "finger-of-death",
+    "level": "7",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "7",
+            "denomination": "8",
+            "types": [
+              "necrotic"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "finger-of-death.yml"
+  },
+  {
+    "name": "Fire Bolt",
+    "identifier": "fire-bolt",
+    "level": "0",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack",
+        "damage_parts": [
+          {
+            "number": "1",
+            "denomination": "10",
+            "types": [
+              "fire"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "fire-bolt.yml"
+  },
+  {
+    "name": "Fire Shield",
+    "identifier": "fire-shield",
+    "level": "4",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "damage",
+        "damage_parts": [
+          {
+            "number": "2",
+            "denomination": "8",
+            "types": [
+              "fire"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "fire-shield.yml"
+  },
+  {
+    "name": "Fire Storm",
+    "identifier": "fire-storm",
+    "level": "7",
+    "range": {
+      "value": "150",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "cube",
+      "size": "10",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "7",
+            "denomination": "10",
+            "types": [
+              "fire"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "fire-storm.yml"
+  },
+  {
+    "name": "Fireball",
+    "identifier": "fireball",
+    "level": "3",
+    "range": {
+      "value": "150",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "8",
+            "denomination": "6",
+            "types": [
+              "fire"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "fireball.yml"
+  },
+  {
+    "name": "Flame Blade",
+    "identifier": "flame-blade",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack",
+        "damage_parts": [
+          {
+            "number": "null",
+            "denomination": "null",
+            "types": [
+              "fire"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "flame-blade.yml"
+  },
+  {
+    "name": "Flame Strike",
+    "identifier": "flame-strike",
+    "level": "5",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "cylinder",
+      "size": "10",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "4",
+            "denomination": "6",
+            "types": [
+              "radiant",
+              "fire"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "flame-strike.yml"
+  },
+  {
+    "name": "Flaming Sphere",
+    "identifier": "flaming-sphere",
+    "level": "2",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "5",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "2",
+            "denomination": "6",
+            "types": [
+              "fire"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "flaming-sphere.yml"
+  },
+  {
+    "name": "Flesh to Stone",
+    "identifier": "flesh-to-stone",
+    "level": "6",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half"
+      }
+    ],
+    "file": "flesh-to-stone.yml"
+  },
+  {
+    "name": "Floating Disk",
+    "identifier": "floating-disk",
+    "level": "1",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "floating-disk.yml"
+  },
+  {
+    "name": "Fly",
+    "identifier": "fly",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "fly.yml"
+  },
+  {
+    "name": "Fog Cloud",
+    "identifier": "fog-cloud",
+    "level": "1",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "fog-cloud.yml"
+  },
+  {
+    "name": "Forbiddance",
+    "identifier": "forbiddance",
+    "level": "6",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "day"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "forbiddance.yml"
+  },
+  {
+    "name": "Forcecage",
+    "identifier": "forcecage",
+    "level": "7",
+    "range": {
+      "value": "100",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "cube",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "cha",
+        "onSave": "half"
+      }
+    ],
+    "file": "forcecage.yml"
+  },
+  {
+    "name": "Foresight",
+    "identifier": "foresight",
+    "level": "9",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "foresight.yml"
+  },
+  {
+    "name": "Freedom of Movement",
+    "identifier": "freedom-of-movement",
+    "level": "4",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "freedom-of-movement.yml"
+  },
+  {
+    "name": "Freezing Sphere",
+    "identifier": "freezing-sphere",
+    "level": "6",
+    "range": {
+      "value": "300",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "60",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "10",
+            "denomination": "6",
+            "types": [
+              "cold"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "freezing-sphere.yml"
+  },
+  {
+    "name": "Gaseous Form",
+    "identifier": "gaseous-form",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "gaseous-form.yml"
+  },
+  {
+    "name": "Gate",
+    "identifier": "gate",
+    "level": "9",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "gate.yml"
+  },
+  {
+    "name": "Geas",
+    "identifier": "geas",
+    "level": "5",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "30",
+      "units": "day"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "5",
+            "denomination": "10",
+            "types": [
+              "psychic"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "geas.yml"
+  },
+  {
+    "name": "Gentle Repose",
+    "identifier": "gentle-repose",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "10",
+      "units": "day"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "gentle-repose.yml"
+  },
+  {
+    "name": "Giant Insect",
+    "identifier": "giant-insect",
+    "level": "4",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": "spec"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "summon"
+      }
+    ],
+    "file": "giant-insect.yml"
+  },
+  {
+    "name": "Glibness",
+    "identifier": "glibness",
+    "level": "8",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "glibness.yml"
+  },
+  {
+    "name": "Globe of Invulnerability",
+    "identifier": "globe-of-invulnerability",
+    "level": "6",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "",
+      "size": "10",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "globe-of-invulnerability.yml"
+  },
+  {
+    "name": "Glyph of Warding",
+    "identifier": "glyph-of-warding",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "dstr"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "5",
+            "denomination": "8",
+            "types": [],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "glyph-of-warding.yml"
+  },
+  {
+    "name": "Goodberry",
+    "identifier": "goodberry",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "heal"
+      }
+    ],
+    "file": "goodberry.yml"
+  },
+  {
+    "name": "Grease",
+    "identifier": "grease",
+    "level": "1",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "",
+      "size": "10",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "none"
+      },
+      {
+        "id": "OiCc4lVFXS0vkFhf",
+        "type": "save",
+        "save": "- dex",
+        "onSave": "none"
+      }
+    ],
+    "file": "grease.yml"
+  },
+  {
+    "name": "Greater Invisibility",
+    "identifier": "greater-invisibility",
+    "level": "4",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "greater-invisibility.yml"
+  },
+  {
+    "name": "Greater Restoration",
+    "identifier": "greater-restoration",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "greater-restoration.yml"
+  },
+  {
+    "name": "Guardian of Faith",
+    "identifier": "guardian-of-faith",
+    "level": "4",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "null",
+            "denomination": "null",
+            "types": [
+              "radiant"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "guardian-of-faith.yml"
+  },
+  {
+    "name": "Guards and Wards",
+    "identifier": "guards-and-wards",
+    "level": "6",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "24",
+      "units": "hour"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "guards-and-wards.yml"
+  },
+  {
+    "name": "Guidance",
+    "identifier": "guidance",
+    "level": "0",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "guidance.yml"
+  },
+  {
+    "name": "Guiding Bolt",
+    "identifier": "guiding-bolt",
+    "level": "1",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "round"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack",
+        "damage_parts": [
+          {
+            "number": "4",
+            "denomination": "6",
+            "types": [
+              "radiant"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "guiding-bolt.yml"
+  },
+  {
+    "name": "Gust of Wind",
+    "identifier": "gust-of-wind",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "",
+      "size": "60",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "str",
+        "onSave": "half"
+      }
+    ],
+    "file": "gust-of-wind.yml"
+  },
+  {
+    "name": "Hallow",
+    "identifier": "hallow",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "disp"
+    },
+    "target": {
+      "type": "radius",
+      "size": "60",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      },
+      {
+        "id": "dnd5eactivity100",
+        "type": "save",
+        "save": "cha",
+        "onSave": "half"
+      }
+    ],
+    "file": "hallow.yml"
+  },
+  {
+    "name": "Hallucinatory Terrain",
+    "identifier": "hallucinatory-terrain",
+    "level": "4",
+    "range": {
+      "value": "300",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "24",
+      "units": "hour"
+    },
+    "target": {
+      "type": "cube",
+      "size": "150",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "hallucinatory-terrain.yml"
+  },
+  {
+    "name": "Harm",
+    "identifier": "harm",
+    "level": "6",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "14",
+            "denomination": "6",
+            "types": [
+              "necrotic"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "harm.yml"
+  },
+  {
+    "name": "Haste",
+    "identifier": "haste",
+    "level": "3",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "haste.yml"
+  },
+  {
+    "name": "Heal",
+    "identifier": "heal",
+    "level": "6",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "heal"
+      }
+    ],
+    "file": "heal.yml"
+  },
+  {
+    "name": "Healing Word",
+    "identifier": "healing-word",
+    "level": "1",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "heal"
+      }
+    ],
+    "file": "healing-word.yml"
+  },
+  {
+    "name": "Heat Metal",
+    "identifier": "heat-metal",
+    "level": "2",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "object",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "2",
+            "denomination": "8",
+            "types": [
+              "fire"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "heat-metal.yml"
+  },
+  {
+    "name": "Hellish Rebuke",
+    "identifier": "hellish-rebuke",
+    "level": "1",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "2",
+            "denomination": "10",
+            "types": [
+              "fire"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "hellish-rebuke.yml"
+  },
+  {
+    "name": "Heroes' Feast",
+    "identifier": "heroes-feast",
+    "level": "6",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "heroes-feast.yml"
+  },
+  {
+    "name": "Heroism",
+    "identifier": "heroism",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "heal"
+      },
+      {
+        "id": "s8S50epEPffDG1NB",
+        "type": "utility"
+      }
+    ],
+    "file": "heroism.yml"
+  },
+  {
+    "name": "Hideous Laughter",
+    "identifier": "hideous-laughter",
+    "level": "1",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "none"
+      }
+    ],
+    "file": "hideous-laughter.yml"
+  },
+  {
+    "name": "Hold Monster",
+    "identifier": "hold-monster",
+    "level": "5",
+    "range": {
+      "value": "90",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "hold-monster.yml"
+  },
+  {
+    "name": "Hold Person",
+    "identifier": "hold-person",
+    "level": "2",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "hold-person.yml"
+  },
+  {
+    "name": "Holy Aura",
+    "identifier": "holy-aura",
+    "level": "8",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "radius",
+      "size": "30",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      },
+      {
+        "id": "dnd5eactivity100",
+        "type": "save",
+        "save": "con",
+        "onSave": "half"
+      }
+    ],
+    "file": "holy-aura.yml"
+  },
+  {
+    "name": "Hunter's Mark",
+    "identifier": "hunters-mark",
+    "level": "1",
+    "range": {
+      "value": "90",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "damage"
+      },
+      {
+        "id": "B3ZCe8XzV7wJ2YiL",
+        "type": "utility"
+      }
+    ],
+    "file": "hunters-mark.yml"
+  },
+  {
+    "name": "Hypnotic Pattern",
+    "identifier": "hypnotic-pattern",
+    "level": "3",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "cube",
+      "size": "30",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "hypnotic-pattern.yml"
+  },
+  {
+    "name": "Ice Storm",
+    "identifier": "ice-storm",
+    "level": "4",
+    "range": {
+      "value": "300",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "cylinder",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "2",
+            "denomination": "8",
+            "types": [
+              "bludgeoning",
+              "cold"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "ice-storm.yml"
+  },
+  {
+    "name": "Identify",
+    "identifier": "identify",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "object",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "identify.yml"
+  },
+  {
+    "name": "Illusory Script",
+    "identifier": "illusory-script",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "10",
+      "units": "day"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "illusory-script.yml"
+  },
+  {
+    "name": "Imprisonment",
+    "identifier": "imprisonment",
+    "level": "9",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "disp"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "imprisonment.yml"
+  },
+  {
+    "name": "Incendiary Cloud",
+    "identifier": "incendiary-cloud",
+    "level": "8",
+    "range": {
+      "value": "150",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "10",
+            "denomination": "8",
+            "types": [
+              "fire"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "incendiary-cloud.yml"
+  },
+  {
+    "name": "Inflict Wounds",
+    "identifier": "inflict-wounds",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack",
+        "damage_parts": [
+          {
+            "number": "3",
+            "denomination": "10",
+            "types": [
+              "necrotic"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "inflict-wounds.yml"
+  },
+  {
+    "name": "Insect Plague",
+    "identifier": "insect-plague",
+    "level": "5",
+    "range": {
+      "value": "300",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "4",
+            "denomination": "10",
+            "types": [
+              "piercing"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "insect-plague.yml"
+  },
+  {
+    "name": "Instant Summons",
+    "identifier": "instant-summons",
+    "level": "6",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "disp"
+    },
+    "target": {
+      "type": "object",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "instant-summons.yml"
+  },
+  {
+    "name": "Invisibility",
+    "identifier": "invisibility",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "invisibility.yml"
+  },
+  {
+    "name": "Irresistible Dance",
+    "identifier": "irresistible-dance",
+    "level": "6",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "irresistible-dance.yml"
+  },
+  {
+    "name": "Jump",
+    "identifier": "jump",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "jump.yml"
+  },
+  {
+    "name": "Knock",
+    "identifier": "knock",
+    "level": "2",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "object",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "knock.yml"
+  },
+  {
+    "name": "Legend Lore",
+    "identifier": "legend-lore",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "legend-lore.yml"
+  },
+  {
+    "name": "Lesser Restoration",
+    "identifier": "lesser-restoration",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "lesser-restoration.yml"
+  },
+  {
+    "name": "Levitate",
+    "identifier": "levitate",
+    "level": "2",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half"
+      }
+    ],
+    "file": "levitate.yml"
+  },
+  {
+    "name": "Light",
+    "identifier": "light",
+    "level": "0",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "object",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "A0r24ncbAuYRHrRX",
+        "type": "save",
+        "save": "- dex",
+        "onSave": "none"
+      },
+      {
+        "id": "x3oDVP0hPkb9fAa1",
+        "type": "utility"
+      }
+    ],
+    "file": "light.yml"
+  },
+  {
+    "name": "Lightning Bolt",
+    "identifier": "lightning-bolt",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "line",
+      "size": "100",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "8",
+            "denomination": "6",
+            "types": [
+              "lightning"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "lightning-bolt.yml"
+  },
+  {
+    "name": "Locate Animals or Plants",
+    "identifier": "locate-animals-or-plants",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "locate-animals-or-plants.yml"
+  },
+  {
+    "name": "Locate Creature",
+    "identifier": "locate-creature",
+    "level": "4",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "locate-creature.yml"
+  },
+  {
+    "name": "Locate Object",
+    "identifier": "locate-object",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "locate-object.yml"
+  },
+  {
+    "name": "Longstrider",
+    "identifier": "longstrider",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "longstrider.yml"
+  },
+  {
+    "name": "Mage Armor",
+    "identifier": "mage-armor",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "mage-armor.yml"
+  },
+  {
+    "name": "Mage Hand",
+    "identifier": "mage-hand",
+    "level": "0",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "summon"
+      },
+      {
+        "id": "EDuPcfsfb5cGEpiI",
+        "type": "utility"
+      }
+    ],
+    "file": "mage-hand.yml"
+  },
+  {
+    "name": "Magic Circle",
+    "identifier": "magic-circle",
+    "level": "3",
+    "range": {
+      "value": "10",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "@item.level - 2",
+      "units": "hour"
+    },
+    "target": {
+      "type": "cylinder",
+      "size": "10",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "cha",
+        "onSave": "half"
+      }
+    ],
+    "file": "magic-circle.yml"
+  },
+  {
+    "name": "Magic Jar",
+    "identifier": "magic-jar",
+    "level": "6",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "",
+      "units": "disp"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      },
+      {
+        "id": "dnd5eactivity100",
+        "type": "save",
+        "save": "cha",
+        "onSave": "half"
+      }
+    ],
+    "file": "magic-jar.yml"
+  },
+  {
+    "name": "Magic Missile",
+    "identifier": "magic-missile",
+    "level": "1",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "rttaq2XQZpjYRPc8",
+        "type": "damage"
+      }
+    ],
+    "file": "magic-missile.yml"
+  },
+  {
+    "name": "Magic Mouth",
+    "identifier": "magic-mouth",
+    "level": "2",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "disp"
+    },
+    "target": {
+      "type": "object",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "magic-mouth.yml"
+  },
+  {
+    "name": "Magic Weapon",
+    "identifier": "magic-weapon",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "enchant"
+      }
+    ],
+    "file": "magic-weapon.yml"
+  },
+  {
+    "name": "Magnificent Mansion",
+    "identifier": "magnificent-mansion",
+    "level": "7",
+    "range": {
+      "value": "300",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "24",
+      "units": "hour"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "magnificent-mansion.yml"
+  },
+  {
+    "name": "Major Image",
+    "identifier": "major-image",
+    "level": "3",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "cube",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "major-image.yml"
+  },
+  {
+    "name": "Mass Cure Wounds",
+    "identifier": "mass-cure-wounds",
+    "level": "5",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "30",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "heal"
+      }
+    ],
+    "file": "mass-cure-wounds.yml"
+  },
+  {
+    "name": "Mass Heal",
+    "identifier": "mass-heal",
+    "level": "9",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "heal"
+      }
+    ],
+    "file": "mass-heal.yml"
+  },
+  {
+    "name": "Mass Healing Word",
+    "identifier": "mass-healing-word",
+    "level": "3",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "heal"
+      }
+    ],
+    "file": "mass-healing-word.yml"
+  },
+  {
+    "name": "Mass Suggestion",
+    "identifier": "mass-suggestion",
+    "level": "6",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "24",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "mass-suggestion.yml"
+  },
+  {
+    "name": "Maze",
+    "identifier": "maze",
+    "level": "8",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "maze.yml"
+  },
+  {
+    "name": "Meld into Stone",
+    "identifier": "meld-into-stone",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "damage",
+        "damage_parts": [
+          {
+            "number": "6",
+            "denomination": "6",
+            "types": [
+              "bludgeoning"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      },
+      {
+        "id": "dnd5eactivity200",
+        "type": "damage",
+        "damage_parts": [
+          {
+            "number": "null",
+            "denomination": "null",
+            "types": [],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "meld-into-stone.yml"
+  },
+  {
+    "name": "Mending",
+    "identifier": "mending",
+    "level": "0",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "object",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "mending.yml"
+  },
+  {
+    "name": "Message",
+    "identifier": "message",
+    "level": "0",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "round"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "message.yml"
+  },
+  {
+    "name": "Meteor Swarm",
+    "identifier": "meteor-swarm",
+    "level": "9",
+    "range": {
+      "value": "1",
+      "units": "mi"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "40",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "20",
+            "denomination": "6",
+            "types": [
+              "bludgeoning",
+              "fire"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "meteor-swarm.yml"
+  },
+  {
+    "name": "Mind Blank",
+    "identifier": "mind-blank",
+    "level": "8",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "24",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "mind-blank.yml"
+  },
+  {
+    "name": "Minor Illusion",
+    "identifier": "minor-illusion",
+    "level": "0",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "",
+      "size": "5",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      },
+      {
+        "id": "LUDe0w9NK48MKaiG",
+        "type": "check"
+      }
+    ],
+    "file": "minor-illusion.yml"
+  },
+  {
+    "name": "Mirage Arcane",
+    "identifier": "mirage-arcane",
+    "level": "7",
+    "range": {
+      "value": "",
+      "units": "spec"
+    },
+    "duration": {
+      "value": "10",
+      "units": "day"
+    },
+    "target": {
+      "type": "square",
+      "size": "1",
+      "units": "mi"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "mirage-arcane.yml"
+  },
+  {
+    "name": "Mirror Image",
+    "identifier": "mirror-image",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "mirror-image.yml"
+  },
+  {
+    "name": "Mislead",
+    "identifier": "mislead",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "mislead.yml"
+  },
+  {
+    "name": "Misty Step",
+    "identifier": "misty-step",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "misty-step.yml"
+  },
+  {
+    "name": "Modify Memory",
+    "identifier": "modify-memory",
+    "level": "5",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "modify-memory.yml"
+  },
+  {
+    "name": "Moonbeam",
+    "identifier": "moonbeam",
+    "level": "2",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "cylinder",
+      "size": "5",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "2",
+            "denomination": "10",
+            "types": [
+              "radiant"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "moonbeam.yml"
+  },
+  {
+    "name": "Move Earth",
+    "identifier": "move-earth",
+    "level": "6",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "2",
+      "units": "hour"
+    },
+    "target": {
+      "type": "square",
+      "size": "40",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "move-earth.yml"
+  },
+  {
+    "name": "Nondetection",
+    "identifier": "nondetection",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "nondetection.yml"
+  },
+  {
+    "name": "Pass without Trace",
+    "identifier": "pass-without-trace",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "radius",
+      "size": "30",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "pass-without-trace.yml"
+  },
+  {
+    "name": "Passwall",
+    "identifier": "passwall",
+    "level": "5",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "passwall.yml"
+  },
+  {
+    "name": "Phantasmal Killer",
+    "identifier": "phantasmal-killer",
+    "level": "4",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "4",
+            "denomination": "10",
+            "types": [
+              "psychic"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "phantasmal-killer.yml"
+  },
+  {
+    "name": "Phantom Steed",
+    "identifier": "phantom-steed",
+    "level": "3",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "phantom-steed.yml"
+  },
+  {
+    "name": "Planar Ally",
+    "identifier": "planar-ally",
+    "level": "6",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "planar-ally.yml"
+  },
+  {
+    "name": "Planar Binding",
+    "identifier": "planar-binding",
+    "level": "5",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "24",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "cha",
+        "onSave": "half"
+      }
+    ],
+    "file": "planar-binding.yml"
+  },
+  {
+    "name": "Plane Shift",
+    "identifier": "plane-shift",
+    "level": "7",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack"
+      },
+      {
+        "id": "dnd5eactivity100",
+        "type": "save",
+        "save": "cha",
+        "onSave": "half"
+      }
+    ],
+    "file": "plane-shift.yml"
+  },
+  {
+    "name": "Plant Growth",
+    "identifier": "plant-growth",
+    "level": "3",
+    "range": {
+      "value": "150",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "radius",
+      "size": "100",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "plant-growth.yml"
+  },
+  {
+    "name": "Poison Spray",
+    "identifier": "poison-spray",
+    "level": "0",
+    "range": {
+      "value": "10",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "none",
+        "damage_parts": [
+          {
+            "number": "1",
+            "denomination": "12",
+            "types": [
+              "poison"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "poison-spray.yml"
+  },
+  {
+    "name": "Polymorph",
+    "identifier": "polymorph",
+    "level": "4",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "polymorph.yml"
+  },
+  {
+    "name": "Power Word Kill",
+    "identifier": "power-word-kill",
+    "level": "9",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "power-word-kill.yml"
+  },
+  {
+    "name": "Power Word Stun",
+    "identifier": "power-word-stun",
+    "level": "8",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half"
+      }
+    ],
+    "file": "power-word-stun.yml"
+  },
+  {
+    "name": "Prayer of Healing",
+    "identifier": "prayer-of-healing",
+    "level": "2",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "heal"
+      }
+    ],
+    "file": "prayer-of-healing.yml"
+  },
+  {
+    "name": "Prestidigitation",
+    "identifier": "prestidigitation",
+    "level": "0",
+    "range": {
+      "value": "10",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "prestidigitation.yml"
+  },
+  {
+    "name": "Prismatic Spray",
+    "identifier": "prismatic-spray",
+    "level": "7",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "cone",
+      "size": "60",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "10",
+            "denomination": "6",
+            "types": [],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "prismatic-spray.yml"
+  },
+  {
+    "name": "Prismatic Wall",
+    "identifier": "prismatic-wall",
+    "level": "9",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "wall",
+      "size": "90",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "10",
+            "denomination": "6",
+            "types": [],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "prismatic-wall.yml"
+  },
+  {
+    "name": "Private Sanctum",
+    "identifier": "private-sanctum",
+    "level": "4",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "24",
+      "units": "hour"
+    },
+    "target": {
+      "type": "cube",
+      "size": "100",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "private-sanctum.yml"
+  },
+  {
+    "name": "Produce Flame",
+    "identifier": "produce-flame",
+    "level": "0",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack",
+        "damage_parts": [
+          {
+            "number": "1",
+            "denomination": "8",
+            "types": [
+              "fire"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "produce-flame.yml"
+  },
+  {
+    "name": "Programmed Illusion",
+    "identifier": "programmed-illusion",
+    "level": "6",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "disp"
+    },
+    "target": {
+      "type": "cube",
+      "size": "30",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "programmed-illusion.yml"
+  },
+  {
+    "name": "Project Image",
+    "identifier": "project-image",
+    "level": "7",
+    "range": {
+      "value": "500",
+      "units": "mi"
+    },
+    "duration": {
+      "value": "1",
+      "units": "day"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "project-image.yml"
+  },
+  {
+    "name": "Protection from Energy",
+    "identifier": "protection-from-energy",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "protection-from-energy.yml"
+  },
+  {
+    "name": "Protection from Evil and Good",
+    "identifier": "protection-from-evil-and-good",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "protection-from-evil-and-good.yml"
+  },
+  {
+    "name": "Protection from Poison",
+    "identifier": "protection-from-poison",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "protection-from-poison.yml"
+  },
+  {
+    "name": "Purify Food and Drink",
+    "identifier": "purify-food-and-drink",
+    "level": "1",
+    "range": {
+      "value": "10",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "",
+      "size": "5",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "purify-food-and-drink.yml"
+  },
+  {
+    "name": "Raise Dead",
+    "identifier": "raise-dead",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": "spec"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "heal"
+      }
+    ],
+    "file": "raise-dead.yml"
+  },
+  {
+    "name": "Ray of Enfeeblement",
+    "identifier": "ray-of-enfeeblement",
+    "level": "2",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack"
+      },
+      {
+        "id": "dnd5eactivity100",
+        "type": "save",
+        "save": "con",
+        "onSave": "half"
+      }
+    ],
+    "file": "ray-of-enfeeblement.yml"
+  },
+  {
+    "name": "Ray of Frost",
+    "identifier": "ray-of-frost",
+    "level": "0",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack",
+        "damage_parts": [
+          {
+            "number": "1",
+            "denomination": "8",
+            "types": [
+              "cold"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "ray-of-frost.yml"
+  },
+  {
+    "name": "Regenerate",
+    "identifier": "regenerate",
+    "level": "7",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "heal"
+      },
+      {
+        "id": "dnd5eactivity200",
+        "type": "damage",
+        "damage_parts": [
+          {
+            "number": "null",
+            "denomination": "null",
+            "types": [],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "regenerate.yml"
+  },
+  {
+    "name": "Reincarnate",
+    "identifier": "reincarnate",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": "spec"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "reincarnate.yml"
+  },
+  {
+    "name": "Remove Curse",
+    "identifier": "remove-curse",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "remove-curse.yml"
+  },
+  {
+    "name": "Resilient Sphere",
+    "identifier": "resilient-sphere",
+    "level": "4",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half"
+      }
+    ],
+    "file": "resilient-sphere.yml"
+  },
+  {
+    "name": "Resistance",
+    "identifier": "resistance",
+    "level": "0",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "resistance.yml"
+  },
+  {
+    "name": "Resurrection",
+    "identifier": "resurrection",
+    "level": "7",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": "spec"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "resurrection.yml"
+  },
+  {
+    "name": "Reverse Gravity",
+    "identifier": "reverse-gravity",
+    "level": "7",
+    "range": {
+      "value": "100",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "cylinder",
+      "size": "50",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half"
+      }
+    ],
+    "file": "reverse-gravity.yml"
+  },
+  {
+    "name": "Revivify",
+    "identifier": "revivify",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "heal"
+      }
+    ],
+    "file": "revivify.yml"
+  },
+  {
+    "name": "Rope Trick",
+    "identifier": "rope-trick",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "object",
+      "size": "",
+      "units": "spec"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "rope-trick.yml"
+  },
+  {
+    "name": "Sacred Flame",
+    "identifier": "sacred-flame",
+    "level": "0",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "none",
+        "damage_parts": [
+          {
+            "number": "1",
+            "denomination": "8",
+            "types": [
+              "radiant"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "sacred-flame.yml"
+  },
+  {
+    "name": "Sanctuary",
+    "identifier": "sanctuary",
+    "level": "1",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "none"
+      },
+      {
+        "id": "zkVd0Ys2ky4ygeSY",
+        "type": "utility"
+      }
+    ],
+    "file": "sanctuary.yml"
+  },
+  {
+    "name": "Scorching Ray",
+    "identifier": "scorching-ray",
+    "level": "2",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack",
+        "damage_parts": [
+          {
+            "number": "2",
+            "denomination": "6",
+            "types": [
+              "fire"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "scorching-ray.yml"
+  },
+  {
+    "name": "Scrying",
+    "identifier": "scrying",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "scrying.yml"
+  },
+  {
+    "name": "Secret Chest",
+    "identifier": "secret-chest",
+    "level": "4",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "secret-chest.yml"
+  },
+  {
+    "name": "See Invisibility",
+    "identifier": "see-invisibility",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "see-invisibility.yml"
+  },
+  {
+    "name": "Seeming",
+    "identifier": "seeming",
+    "level": "5",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": "any"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "cha",
+        "onSave": "half"
+      }
+    ],
+    "file": "seeming.yml"
+  },
+  {
+    "name": "Sending",
+    "identifier": "sending",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "any"
+    },
+    "duration": {
+      "value": "1",
+      "units": "round"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "sending.yml"
+  },
+  {
+    "name": "Sequester",
+    "identifier": "sequester",
+    "level": "7",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "disp"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "sequester.yml"
+  },
+  {
+    "name": "Shapechange",
+    "identifier": "shapechange",
+    "level": "9",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "shapechange.yml"
+  },
+  {
+    "name": "Shatter",
+    "identifier": "shatter",
+    "level": "2",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "10",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "3",
+            "denomination": "8",
+            "types": [
+              "thunder"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "shatter.yml"
+  },
+  {
+    "name": "Shield of Faith",
+    "identifier": "shield-of-faith",
+    "level": "1",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "shield-of-faith.yml"
+  },
+  {
+    "name": "Shield",
+    "identifier": "shield",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "round"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "shield.yml"
+  },
+  {
+    "name": "Shillelagh",
+    "identifier": "shillelagh",
+    "level": "0",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "object",
+      "size": "",
+      "units": "spec"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "enchant"
+      },
+      {
+        "id": "ONVab5lmTqJwwMBC",
+        "type": "attack",
+        "save": "spellcasting"
+      }
+    ],
+    "file": "shillelagh.yml"
+  },
+  {
+    "name": "Shocking Grasp",
+    "identifier": "shocking-grasp",
+    "level": "0",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack",
+        "damage_parts": [
+          {
+            "number": "1",
+            "denomination": "8",
+            "types": [
+              "lightning"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "shocking-grasp.yml"
+  },
+  {
+    "name": "Silence",
+    "identifier": "silence",
+    "level": "2",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "silence.yml"
+  },
+  {
+    "name": "Silent Image",
+    "identifier": "silent-image",
+    "level": "1",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "",
+      "size": "15",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      },
+      {
+        "id": "Pc1AwWaBJEJi253E",
+        "type": "check"
+      }
+    ],
+    "file": "silent-image.yml"
+  },
+  {
+    "name": "Simulacrum",
+    "identifier": "simulacrum",
+    "level": "7",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "disp"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": "spec"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "simulacrum.yml"
+  },
+  {
+    "name": "Sleep",
+    "identifier": "sleep",
+    "level": "1",
+    "range": {
+      "value": "90",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "R4kjwJNQwDLhvlPw",
+        "type": "utility"
+      }
+    ],
+    "file": "sleep.yml"
+  },
+  {
+    "name": "Sleet Storm",
+    "identifier": "sleet-storm",
+    "level": "3",
+    "range": {
+      "value": "150",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "cylinder",
+      "size": "40",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half"
+      }
+    ],
+    "file": "sleet-storm.yml"
+  },
+  {
+    "name": "Slow",
+    "identifier": "slow",
+    "level": "3",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "cube",
+      "size": "40",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      },
+      {
+        "id": "dnd5eactivity300",
+        "type": "utility"
+      }
+    ],
+    "file": "slow.yml"
+  },
+  {
+    "name": "Spare the Dying",
+    "identifier": "spare-the-dying",
+    "level": "0",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "heal"
+      }
+    ],
+    "file": "spare-the-dying.yml"
+  },
+  {
+    "name": "Speak with Animals",
+    "identifier": "speak-with-animals",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "speak-with-animals.yml"
+  },
+  {
+    "name": "Speak with Dead",
+    "identifier": "speak-with-dead",
+    "level": "3",
+    "range": {
+      "value": "10",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "speak-with-dead.yml"
+  },
+  {
+    "name": "Speak with Plants",
+    "identifier": "speak-with-plants",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "radius",
+      "size": "30",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "speak-with-plants.yml"
+  },
+  {
+    "name": "Spider Climb",
+    "identifier": "spider-climb",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "spider-climb.yml"
+  },
+  {
+    "name": "Spike Growth",
+    "identifier": "spike-growth",
+    "level": "2",
+    "range": {
+      "value": "150",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "radius",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "damage",
+        "damage_parts": [
+          {
+            "number": "2",
+            "denomination": "4",
+            "types": [
+              "piercing"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "spike-growth.yml"
+  },
+  {
+    "name": "Spirit Guardians",
+    "identifier": "spirit-guardians",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "radius",
+      "size": "15",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "3",
+            "denomination": "8",
+            "types": [
+              "radiant"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "spirit-guardians.yml"
+  },
+  {
+    "name": "Spiritual Weapon",
+    "identifier": "spiritual-weapon",
+    "level": "2",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "square",
+      "size": "5",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack",
+        "damage_parts": [
+          {
+            "number": "null",
+            "denomination": "null",
+            "types": [
+              "force"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "spiritual-weapon.yml"
+  },
+  {
+    "name": "Stinking Cloud",
+    "identifier": "stinking-cloud",
+    "level": "3",
+    "range": {
+      "value": "90",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half"
+      }
+    ],
+    "file": "stinking-cloud.yml"
+  },
+  {
+    "name": "Stone Shape",
+    "identifier": "stone-shape",
+    "level": "4",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "object",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "stone-shape.yml"
+  },
+  {
+    "name": "Stoneskin",
+    "identifier": "stoneskin",
+    "level": "4",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "stoneskin.yml"
+  },
+  {
+    "name": "Storm of Vengeance",
+    "identifier": "storm-of-vengeance",
+    "level": "9",
+    "range": {
+      "value": "",
+      "units": "spec"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "radius",
+      "size": "360",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "2",
+            "denomination": "6",
+            "types": [
+              "thunder"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      },
+      {
+        "id": "dnd5eactivity300",
+        "type": "utility"
+      }
+    ],
+    "file": "storm-of-vengeance.yml"
+  },
+  {
+    "name": "Suggestion",
+    "identifier": "suggestion",
+    "level": "2",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "suggestion.yml"
+  },
+  {
+    "name": "Sunbeam",
+    "identifier": "sunbeam",
+    "level": "6",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "line",
+      "size": "60",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "6",
+            "denomination": "8",
+            "types": [
+              "radiant"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "sunbeam.yml"
+  },
+  {
+    "name": "Sunburst",
+    "identifier": "sunburst",
+    "level": "8",
+    "range": {
+      "value": "150",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "radius",
+      "size": "60",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "12",
+            "denomination": "6",
+            "types": [
+              "radiant"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "sunburst.yml"
+  },
+  {
+    "name": "Symbol",
+    "identifier": "symbol",
+    "level": "7",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "dstr"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "10",
+            "denomination": "10",
+            "types": [
+              "necrotic"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "symbol.yml"
+  },
+  {
+    "name": "Telekinesis",
+    "identifier": "telekinesis",
+    "level": "5",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "telekinesis.yml"
+  },
+  {
+    "name": "Telepathic Bond",
+    "identifier": "telepathic-bond",
+    "level": "5",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "telepathic-bond.yml"
+  },
+  {
+    "name": "Teleport",
+    "identifier": "teleport",
+    "level": "7",
+    "range": {
+      "value": "10",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "teleport.yml"
+  },
+  {
+    "name": "Teleportation Circle",
+    "identifier": "teleportation-circle",
+    "level": "5",
+    "range": {
+      "value": "10",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "round"
+    },
+    "target": {
+      "type": "radius",
+      "size": "5",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "teleportation-circle.yml"
+  },
+  {
+    "name": "Thaumaturgy",
+    "identifier": "thaumaturgy",
+    "level": "0",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "thaumaturgy.yml"
+  },
+  {
+    "name": "Thunderwave",
+    "identifier": "thunderwave",
+    "level": "1",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "",
+      "size": "15",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "con",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "2",
+            "denomination": "8",
+            "types": [
+              "thunder"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "thunderwave.yml"
+  },
+  {
+    "name": "Time Stop",
+    "identifier": "time-stop",
+    "level": "9",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "time-stop.yml"
+  },
+  {
+    "name": "Tiny Hut",
+    "identifier": "tiny-hut",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "",
+      "size": "10",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "tiny-hut.yml"
+  },
+  {
+    "name": "Tongues",
+    "identifier": "tongues",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "tongues.yml"
+  },
+  {
+    "name": "Transport via Plants",
+    "identifier": "transport-via-plants",
+    "level": "6",
+    "range": {
+      "value": "10",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "round"
+    },
+    "target": {
+      "type": "object",
+      "size": "",
+      "units": "spec"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "transport-via-plants.yml"
+  },
+  {
+    "name": "Tree Stride",
+    "identifier": "tree-stride",
+    "level": "5",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "tree-stride.yml"
+  },
+  {
+    "name": "True Polymorph",
+    "identifier": "true-polymorph",
+    "level": "9",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half"
+      }
+    ],
+    "file": "true-polymorph.yml"
+  },
+  {
+    "name": "True Resurrection",
+    "identifier": "true-resurrection",
+    "level": "9",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "true-resurrection.yml"
+  },
+  {
+    "name": "True Seeing",
+    "identifier": "true-seeing",
+    "level": "6",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "true-seeing.yml"
+  },
+  {
+    "name": "True Strike",
+    "identifier": "true-strike",
+    "level": "0",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "round"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "true-strike.yml"
+  },
+  {
+    "name": "Unseen Servant",
+    "identifier": "unseen-servant",
+    "level": "1",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "space",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "summon"
+      },
+      {
+        "id": "SlwRW3UBZCWl4WB4",
+        "type": "utility"
+      }
+    ],
+    "file": "unseen-servant.yml"
+  },
+  {
+    "name": "Vampiric Touch",
+    "identifier": "vampiric-touch",
+    "level": "3",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "attack",
+        "damage_parts": [
+          {
+            "number": "3",
+            "denomination": "6",
+            "types": [
+              "necrotic"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "vampiric-touch.yml"
+  },
+  {
+    "name": "Vicious Mockery",
+    "identifier": "vicious-mockery",
+    "level": "0",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "none",
+        "damage_parts": [
+          {
+            "number": "1",
+            "denomination": "4",
+            "types": [
+              "psychic"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "vicious-mockery.yml"
+  },
+  {
+    "name": "Wall of Fire",
+    "identifier": "wall-of-fire",
+    "level": "4",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "wall",
+      "size": "60",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "5",
+            "denomination": "8",
+            "types": [
+              "fire"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "wall-of-fire.yml"
+  },
+  {
+    "name": "Wall of Force",
+    "identifier": "wall-of-force",
+    "level": "5",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "wall",
+      "size": "100",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "wall-of-force.yml"
+  },
+  {
+    "name": "Wall of Ice",
+    "identifier": "wall-of-ice",
+    "level": "6",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "wall",
+      "size": "100",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "10",
+            "denomination": "6",
+            "types": [
+              "cold"
+            ],
+            "scale_number": "2"
+          }
+        ]
+      },
+      {
+        "id": "dnd5eactivity200",
+        "type": "damage",
+        "damage_parts": [
+          {
+            "number": "5",
+            "denomination": "6",
+            "types": [],
+            "scale_number": "2"
+          }
+        ]
+      }
+    ],
+    "file": "wall-of-ice.yml"
+  },
+  {
+    "name": "Wall of Stone",
+    "identifier": "wall-of-stone",
+    "level": "5",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "wall",
+      "size": "100",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half"
+      }
+    ],
+    "file": "wall-of-stone.yml"
+  },
+  {
+    "name": "Wall of Thorns",
+    "identifier": "wall-of-thorns",
+    "level": "6",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "wall",
+      "size": "60",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "7",
+            "denomination": "8",
+            "types": [
+              "piercing"
+            ],
+            "scale_number": "1"
+          }
+        ]
+      }
+    ],
+    "file": "wall-of-thorns.yml"
+  },
+  {
+    "name": "Warding Bond",
+    "identifier": "warding-bond",
+    "level": "2",
+    "range": {
+      "value": "",
+      "units": "touch"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "warding-bond.yml"
+  },
+  {
+    "name": "Water Breathing",
+    "identifier": "water-breathing",
+    "level": "3",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "24",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "water-breathing.yml"
+  },
+  {
+    "name": "Water Walk",
+    "identifier": "water-walk",
+    "level": "3",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "water-walk.yml"
+  },
+  {
+    "name": "Web",
+    "identifier": "web",
+    "level": "2",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour"
+    },
+    "target": {
+      "type": "cube",
+      "size": "20",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "dex",
+        "onSave": "half"
+      },
+      {
+        "id": "dnd5eactivity300",
+        "type": "utility"
+      }
+    ],
+    "file": "web.yml"
+  },
+  {
+    "name": "Weird",
+    "identifier": "weird",
+    "level": "9",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "30",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "wis",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "4",
+            "denomination": "10",
+            "types": [
+              "psychic"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "weird.yml"
+  },
+  {
+    "name": "Wind Walk",
+    "identifier": "wind-walk",
+    "level": "6",
+    "range": {
+      "value": "30",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "8",
+      "units": "hour"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "wind-walk.yml"
+  },
+  {
+    "name": "Wind Wall",
+    "identifier": "wind-wall",
+    "level": "3",
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute"
+    },
+    "target": {
+      "type": "wall",
+      "size": "50",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "str",
+        "onSave": "half",
+        "damage_parts": [
+          {
+            "number": "3",
+            "denomination": "8",
+            "types": [
+              "bludgeoning"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "wind-wall.yml"
+  },
+  {
+    "name": "Wish",
+    "identifier": "wish",
+    "level": "9",
+    "range": {
+      "value": "",
+      "units": "self"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "self",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "damage",
+        "damage_parts": [
+          {
+            "number": "1",
+            "denomination": "10",
+            "types": [
+              "necrotic"
+            ],
+            "scale_number": "null"
+          }
+        ]
+      }
+    ],
+    "file": "wish.yml"
+  },
+  {
+    "name": "Word of Recall",
+    "identifier": "word-of-recall",
+    "level": "6",
+    "range": {
+      "value": "5",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst"
+    },
+    "target": {
+      "type": "creature",
+      "size": "",
+      "units": ""
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "utility"
+      }
+    ],
+    "file": "word-of-recall.yml"
+  },
+  {
+    "name": "Zone of Truth",
+    "identifier": "zone-of-truth",
+    "level": "2",
+    "range": {
+      "value": "60",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute"
+    },
+    "target": {
+      "type": "sphere",
+      "size": "15",
+      "units": "ft"
+    },
+    "activities": [
+      {
+        "id": "dnd5eactivity000",
+        "type": "save",
+        "save": "cha",
+        "onSave": "half"
+      }
+    ],
+    "file": "zone-of-truth.yml"
+  }
+]

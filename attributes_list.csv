@@ -1,0 +1,42 @@
+﻿id;level;school;range;area;attack;type;tag;concentration;duration;tag_name
+1;0;Abjuration;Self;none;none;acid;war;False;Instantaneous;borhan
+2;1;Conjuration;Self (5 ft);2,500 ft;Melee;bludgeoning;Love;True;1 Round;eprea
+3;2;Divination;Self (15 ft);40,000 ft;Ranged;cold;mensonge;;6 Rounds;khepale
+4;3;Enchantment;Self (30 ft);line 30 ft;CHA Save;earth;justice;;1 Minute;yubreavys
+5;4;Evocation;Self (60 ft );line 60 ft;CON Save;fire;connaissance;;10 Minutes;nioshae
+6;5;Illusion;Touch;line 100 ft;DEX Save;force;nature;;1 Hour;priqoth
+7;6;Necromancy;Touch (60 ft );square 5 ft;INT Save;lightning;tempête;;2 Hours;oimyhr
+8;7;Transmutation;5 ft;square 10 ft;STR Save;necrotic;lumière;;8 Hours;iughon
+9;8;;10 ft;square 20 ft;WIS Save;none;ténèbres;;24 Hours;nithal
+10;9;;20 ft;square 1 mile;;piercing;vie;;1 Day;ipale
+11;;;30 ft;cube *;;poison;mort;;7 Days;siphis
+12;;;60 ft;cube 1 ft;;psychic;forge;;10 Days;slocyn
+13;;;90 ft;cube 5 ft;;radiant;espace;;30 Days;ullenos
+14;;;100 ft;cube 10 ft;;slashing;reve;;Special;vesol
+15;;;120 ft;cube 15 ft;;thunder;reality;;Until Dispelled;ourial
+16;;;120 ft (20 ft );cube 20 ft;;;;;Until Dispelled or Triggered;
+17;;;150 ft;cube 30 ft;;;;;;
+18;;;150 ft (60 ft );cube 40 ft;;;;;;
+19;;;300 ft;cube 60 ft;;;;;;
+20;;;500 ft;cube 100 ft;;;;;;
+21;;;1,000 ft;cube 150 ft;;;;;;
+22;;;1 mile;cube 200 ft;;;;;;
+23;;;500 miles;cone 15 ft;;;;;;
+24;;;Sight;cone 30 ft;;;;;;
+25;;;Unlimited;cone 60 ft;;;;;;
+26;;;;cylinder 5 ft;;;;;;
+27;;;;cylinder 10 ft;;;;;;
+28;;;;cylinder 20 ft;;;;;;
+29;;;;cylinder 30 ft;;;;;;
+30;;;;cylinder 40 ft;;;;;;
+31;;;;cylinder 50 ft;;;;;;
+32;;;;cylinder 60 ft;;;;;;
+33;;;;sphere 5 ft;;;;;;
+34;;;;sphere 10 ft;;;;;;
+35;;;;sphere 15 ft;;;;;;
+36;;;;sphere 20 ft;;;;;;
+37;;;;sphere 30 ft;;;;;;
+38;;;;sphere 40 ft;;;;;;
+39;;;;sphere 60 ft;;;;;;
+40;;;;sphere 5 miles;;;;;;
+41;;;;;;;;;;

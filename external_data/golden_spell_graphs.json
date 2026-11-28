@@ -1,0 +1,424 @@
+{
+  "acid arrow": {
+    "veins": [
+      {
+        "id": "attack",
+        "role": "body_marker",
+        "organs": ["ranged"]
+      },
+      {
+        "id": "target",
+        "role": "target",
+        "organs": ["90ft"]
+      },
+      {
+        "id": "damage",
+        "role": "damage",
+        "organs": ["4d4", "acid"]
+      },
+      {
+        "id": "delayed_damage",
+        "role": "damage",
+        "parent": "target",
+        "organs": ["6time", "2d4", "acid"]
+      }
+    ],
+    "arteries": [
+      {
+        "source": "target",
+        "operator": "fail_half",
+        "target": "damage"
+      },
+      {
+        "source": "target",
+        "operator": "success",
+        "target": "delayed_damage"
+      }
+    ]
+  },
+  "hold person": {
+    "veins": [
+      {
+        "id": "target",
+        "role": "target",
+        "organs": ["HUM", "vision60ft"]
+      },
+      {
+        "id": "save",
+        "role": "save",
+        "organs": ["WISSV", "6timecercle"]
+      },
+      {
+        "id": "effect",
+        "role": "effect",
+        "organs": ["paralyze"]
+      },
+      {
+        "id": "duration",
+        "role": "duration",
+        "organs": ["60time"]
+      }
+    ],
+    "arteries": [
+      {
+        "source": "save",
+        "operator": "fail",
+        "target": "effect"
+      }
+    ]
+  },
+  "chromatic orb": {
+    "veins": [
+      {
+        "id": "attack",
+        "role": "body_marker",
+        "organs": ["ranged"]
+      },
+      {
+        "id": "target",
+        "role": "target",
+        "organs": ["CRE", "vision90ft"]
+      },
+      {
+        "id": "damage",
+        "role": "damage",
+        "organs": ["3d8", "PT"]
+      },
+      {
+        "id": "choice",
+        "role": "choice",
+        "parent": "damage",
+        "organs": ["1", "acid", "cold", "fire", "lightning", "poison", "thunder"]
+      }
+    ],
+    "arteries": [
+      {
+        "source": "damage",
+        "operator": "branch",
+        "target": "choice"
+      }
+    ]
+  },
+  "barkskin": {
+    "veins": [
+      {
+        "id": "target",
+        "role": "target",
+        "organs": ["WILCRE", "0ft"]
+      },
+      {
+        "id": "effect",
+        "role": "effect",
+        "organs": ["AC>=16"]
+      },
+      {
+        "id": "duration",
+        "role": "duration",
+        "organs": ["3600time"]
+      }
+    ],
+    "arteries": []
+  },
+  "blindness/deafness": {
+    "veins": [
+      {
+        "id": "target",
+        "role": "target",
+        "organs": ["CRE", "vision30ft"]
+      },
+      {
+        "id": "save",
+        "role": "save",
+        "organs": ["CONSV", "6timecercle"]
+      },
+      {
+        "id": "effect",
+        "role": "effect",
+        "organs": ["INVVIS", "INVHEAR"]
+      },
+      {
+        "id": "duration",
+        "role": "duration",
+        "organs": ["60time"]
+      }
+    ],
+    "arteries": [
+      {
+        "source": "save",
+        "operator": "fail_choose_one",
+        "target": "effect"
+      }
+    ]
+  },
+  "fireball": {
+    "veins": [
+      {
+        "id": "zone",
+        "role": "target_area",
+        "organs": ["PT", "150ft"]
+      },
+      {
+        "id": "save",
+        "role": "save",
+        "organs": ["sph20ft", "CRE", "DEXSV"]
+      },
+      {
+        "id": "damage",
+        "role": "damage",
+        "organs": ["8d6", "fire"]
+      }
+    ],
+    "arteries": [
+      {
+        "source": "zone",
+        "operator": "apply",
+        "target": "save"
+      },
+      {
+        "source": "save",
+        "operator": "success_half",
+        "target": "damage"
+      }
+    ]
+  },
+  "cure wounds": {
+    "veins": [
+      {
+        "id": "target",
+        "role": "target",
+        "organs": ["CRE", "removeUNDCST", "0ft"]
+      },
+      {
+        "id": "heal",
+        "role": "heal",
+        "organs": ["1d8+self"]
+      }
+    ],
+    "arteries": []
+  },
+  "counterspell": {
+    "veins": [
+      {
+        "id": "target",
+        "role": "target",
+        "organs": ["CRE", "Magic", "60ft"]
+      },
+      {
+        "id": "effect",
+        "role": "effect",
+        "organs": ["remove", "Magic"]
+      },
+      {
+        "id": "check",
+        "role": "check",
+        "parent": "target",
+        "organs": ["MagicCHK", "F<=10+Magic"]
+      },
+      {
+        "id": "detail",
+        "role": "effect",
+        "parent": "effect",
+        "organs": ["FAIL"]
+      }
+    ],
+    "arteries": [
+      {
+        "source": "target",
+        "operator": "magic_lte_3",
+        "target": "effect"
+      },
+      {
+        "source": "target",
+        "operator": "magic_gt_3",
+        "target": "check"
+      },
+      {
+        "source": "check",
+        "operator": "success",
+        "target": "effect"
+      }
+    ]
+  },
+  "magic missile": {
+    "veins": [
+      {
+        "id": "target_count",
+        "role": "body_marker",
+        "organs": ["3"]
+      },
+      {
+        "id": "target",
+        "role": "target",
+        "organs": ["CRE", "vision120ft"]
+      },
+      {
+        "id": "damage",
+        "role": "damage",
+        "organs": ["1d4+1", "force"]
+      }
+    ],
+    "arteries": []
+  },
+  "thunderwave": {
+    "veins": [
+      {
+        "id": "zone",
+        "role": "target_area",
+        "organs": ["SELF", "cube15ft"]
+      },
+      {
+        "id": "save",
+        "role": "save",
+        "organs": ["CRE", "CONSV"]
+      },
+      {
+        "id": "damage",
+        "role": "damage",
+        "organs": ["2d8", "thunder"]
+      },
+      {
+        "id": "movement",
+        "role": "movement",
+        "parent": "save",
+        "organs": ["SELFCRE", "force10ft"]
+      },
+      {
+        "id": "detail",
+        "role": "effect",
+        "parent": "damage",
+        "organs": ["300ft"]
+      }
+    ],
+    "arteries": [
+      {
+        "source": "save",
+        "operator": "success_half",
+        "target": "damage"
+      },
+      {
+        "source": "save",
+        "operator": "fail",
+        "target": "movement"
+      },
+      {
+        "source": "movement",
+        "operator": "apply",
+        "target": "damage"
+      }
+    ]
+  },
+  "shield": {
+    "veins": [
+      {
+        "id": "target",
+        "role": "target",
+        "organs": ["rangedmelee", "MagicMissile", "SELF"]
+      },
+      {
+        "id": "effect",
+        "role": "effect",
+        "organs": ["AC+5", "BAR", "CR:BAR", "removeMagicMissileSELF"]
+      },
+      {
+        "id": "duration",
+        "role": "duration",
+        "organs": ["6time"]
+      }
+    ],
+    "arteries": []
+  },
+  "bless": {
+    "veins": [
+      {
+        "id": "target_count",
+        "role": "body_marker",
+        "organs": ["3"]
+      },
+      {
+        "id": "target",
+        "role": "target",
+        "organs": ["CRE", "30ft"]
+      },
+      {
+        "id": "effect",
+        "role": "effect",
+        "organs": ["rangedmeleeSV", "+1d4"]
+      },
+      {
+        "id": "duration",
+        "role": "duration",
+        "organs": ["60time"]
+      }
+    ],
+    "arteries": []
+  },
+  "web": {
+    "veins": [
+      {
+        "id": "zone",
+        "role": "target_area",
+        "organs": ["PT", "60ft", "cube20ft"]
+      },
+      {
+        "id": "molecule",
+        "role": "molecule",
+        "organs": ["POL MA.P3 LI.F3 2RE.T1 / BRA LI.I3"]
+      },
+      {
+        "id": "save",
+        "role": "save",
+        "organs": ["CRE", "DEXSV", "6timecercle"]
+      },
+      {
+        "id": "status",
+        "role": "status",
+        "organs": ["RST"]
+      },
+      {
+        "id": "detail",
+        "role": "effect",
+        "parent": "molecule",
+        "organs": ["DT", "LOBSC", "WEB"]
+      },
+      {
+        "id": "check",
+        "role": "check",
+        "parent": "status",
+        "organs": ["STRCHK"]
+      },
+      {
+        "id": "detail2",
+        "role": "effect",
+        "parent": "molecule",
+        "organs": ["ACT:CHK+SV+USE", "2d4", "5ft"]
+      },
+      {
+        "id": "duration",
+        "role": "duration",
+        "organs": ["3600time"]
+      }
+    ],
+    "arteries": [
+      {
+        "source": "zone",
+        "operator": "create",
+        "target": "molecule"
+      },
+      {
+        "source": "molecule",
+        "operator": "apply",
+        "target": "save"
+      },
+      {
+        "source": "save",
+        "operator": "fail",
+        "target": "status"
+      },
+      {
+        "source": "check",
+        "operator": "remove",
+        "target": "status"
+      }
+    ]
+  }
+}

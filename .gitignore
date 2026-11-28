@@ -1,0 +1,30 @@
+# Whitelist: only the files below are published. Everything else in this folder
+# (personal spell lists, settings, generated reports, experiments) stays local.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/attributes_list.csv
+!/d20_geometry.py
+!/machimi_v2.py
+!/phonetic_glyphs.py
+!/signatures_wizard_V6.py
+!/spell.py
+!/spell_external_logic.py
+!/spell_logic_graph.py
+!/spell_symbols.py
+!/tools_*.py
+
+!/data/
+!/docs/
+!/Skin/
+!/external_data/
+/external_data/*
+!/external_data/dnd5eapi_spells_2014.json
+!/external_data/foundry_dnd5e_spells_parsed.json
+!/external_data/golden_spell_graphs.json
+
+_cache_*/
+__pycache__/
+*.pyc
