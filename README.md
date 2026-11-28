@@ -2,6 +2,8 @@
 
 **A generative visual language for tabletop RPG spells · Un langage visuel génératif pour les sorts de JDR**
 
+**▶ Try it online / Essayer en ligne : [Star](https://alexisrodenas.github.io/spell-signatures/Star/) · [Sceau](https://alexisrodenas.github.io/spell-signatures/sceau/)**
+
 ![Fireball, Cure Wounds, Shield, Counterspell](docs/signatures.png)
 
 🇬🇧 [English](#english) · 🇫🇷 [Français](#français)
@@ -10,7 +12,11 @@
 
 ## English
 
-Spell Signatures turns the rules of a spell into a drawn glyph that players can learn to read at the table. Every visual element encodes a game mechanic, so two spells that work alike look alike. Personal research project in Python (Tkinter + Matplotlib), work in progress.
+Spell Signatures turns the rules of a spell into a drawn glyph that players can learn to read at the table. Every visual element encodes a game mechanic, so two spells that work alike look alike. Personal research project, work in progress, in three parts:
+
+- **Spell Signature V6** (`spell.py`): the original workshop in Python (Tkinter + Matplotlib);
+- **[Sceau](sceau/)**: the language rebuilt from scratch as a web app in vanilla JavaScript: the spell text is compiled into a program of nested blocks, drawn as an SVG figure, and the figure can be read back and identified;
+- **[Star](Star/)**: the Sceau's logic with the V6 look (core, body, eye, veins and arteries).
 
 ### How a signature is built
 
@@ -25,7 +31,17 @@ Spell Signatures turns the rules of a spell into a drawn glyph that players can 
 - Browse and search spells, preview and export their signature as PNG or SVG.
 - Create your own spells and see their signature update live.
 - Settings for line widths, sizes, colours and glyph models.
-- Audit scripts (`tools_audit_*.py`) check that every spell can be drawn and that the logic graph covers its text; unit tests (`tools_test_*.py`) cover the geometry, the glyphs and Machimi.
+- Audit scripts (`tools_audit_*.py`) check that every spell can be drawn and that the logic graph covers its text; unit tests (`tools_test_*.py`) cover the geometry, the glyphs, Machimi and the test spells.
+
+### Star and Sceau (web apps)
+
+![Star](docs/star.png)
+
+Open `Star/index.html` or `sceau/index.html` in a browser, or use the online versions above. Each app has its own README: [Star](Star/README.md), [Sceau](sceau/README.md). On the published spells, both reach **0 overlapping glyph** and **0 figure shared by two different spells**, and a browser self-test drives each app like a user (32/32 and 21/21).
+
+### Test spells
+
+`data/test_spells.json` holds **16 original spells, one per mechanic**: cantrip with level scaling, ranged and melee spell attacks, every save, sphere / cone / line / cube / wall, conditions, ritual, concentration, reaction with a trigger, bonus action, teleportation, summoning with its own stat block, a choice of damage types, a 9th-level spell with a consumed material… They are shared by the three parts and checked by `tools_test_test_spells.py` (V6) and `node Star/tools/test_spells.js` / `node sceau/tools/test_spells.js` (each must be understood without fallback, have no overlap and a figure that no other spell shares). In V6, load `data/spells_test.csv` from the settings to browse them.
 
 ### Run it
 
@@ -40,11 +56,13 @@ Optional extras for the phonetic workshop and SVG skins are listed in `requireme
 python tools_test_d20_geometry.py
 python tools_test_phonetic_glyphs.py
 python tools_test_machimi_v2.py
+python tools_test_test_spells.py
+node Star/tools/test_spells.js && node sceau/tools/test_spells.js
 ```
 
 ### Data
 
-The repository ships the 315 spells of the **SRD 5.1** (`data/spells_srd.csv`, `external_data/`). If you own the books, you can put your own fuller list next to `spell.py` as `spells_with_descriptions.csv` (same columns); it is used automatically and never committed.
+The repository ships the 315 spells of the **SRD 5.1** (`data/spells_srd.csv`, `external_data/`, and `data/spells.js` in Star and the Sceau) plus the 16 test spells. If you own the books, you can put your own fuller list next to `spell.py` as `spells_with_descriptions.csv` (same columns); it is used automatically and never committed.
 
 This work includes material taken from the System Reference Document 5.1 ("SRD 5.1") by Wizards of the Coast LLC, available at <https://dnd.wizards.com/resources/systems-reference-document>. The SRD 5.1 is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/legalcode). Spell types and tags are my own classification.
 
@@ -52,7 +70,11 @@ This work includes material taken from the System Reference Document 5.1 ("SRD 5
 
 ## Français
 
-Spell Signatures transforme les règles d'un sort en un glyphe dessiné que les joueurs peuvent apprendre à lire à la table. Chaque élément visuel code une mécanique de jeu : deux sorts qui fonctionnent pareil se ressemblent. Projet de recherche personnel en Python (Tkinter + Matplotlib), en cours.
+Spell Signatures transforme les règles d'un sort en un glyphe dessiné que les joueurs peuvent apprendre à lire à la table. Chaque élément visuel code une mécanique de jeu : deux sorts qui fonctionnent pareil se ressemblent. Projet de recherche personnel, en cours, en trois parties :
+
+- **Spell Signature V6** (`spell.py`) : l'atelier d'origine en Python (Tkinter + Matplotlib) ;
+- **[Sceau](sceau/)** : le langage refait de zéro en application web, en JavaScript natif : le texte du sort est compilé en un programme de blocs emboîtés, dessiné en figure SVG, et la figure peut être relue et identifiée ;
+- **[Star](Star/)** : la logique du Sceau avec le visuel du V6 (cœur, corps, œil, veines et artères).
 
 ### Comment une signature est construite
 
@@ -67,7 +89,15 @@ Spell Signatures transforme les règles d'un sort en un glyphe dessiné que les 
 - Parcourir et rechercher les sorts, afficher et exporter leur signature en PNG ou SVG.
 - Créer ses propres sorts et voir leur signature se mettre à jour en direct.
 - Réglages des épaisseurs, tailles, couleurs et modèles de glyphes.
-- Des scripts d'audit (`tools_audit_*.py`) vérifient que chaque sort peut être dessiné et que le graphe logique couvre son texte ; des tests unitaires (`tools_test_*.py`) couvrent la géométrie, les glyphes et Machimi.
+- Des scripts d'audit (`tools_audit_*.py`) vérifient que chaque sort peut être dessiné et que le graphe logique couvre son texte ; des tests unitaires (`tools_test_*.py`) couvrent la géométrie, les glyphes, Machimi et les sorts de test.
+
+### Star et Sceau (applications web)
+
+Ouvrir `Star/index.html` ou `sceau/index.html` dans un navigateur, ou utiliser les versions en ligne ci-dessus. Chaque application a son README : [Star](Star/README.md), [Sceau](sceau/README.md). Sur les sorts publiés, les deux atteignent **0 glyphe qui se chevauche** et **0 figure partagée par deux sorts différents**, et un test navigateur pilote chaque application comme un utilisateur (32/32 et 21/21).
+
+### Sorts de test
+
+`data/test_spells.json` contient **16 sorts originaux, un par mécanique** : tour de magie qui monte avec le niveau, attaques de sort à distance et au corps à corps, chaque sauvegarde, sphère / cône / ligne / cube / mur, états, rituel, concentration, réaction avec déclencheur, action bonus, téléportation, invocation avec sa propre fiche, choix du type de dégâts, sort de niveau 9 avec composante consommée… Ils servent aux trois parties et sont vérifiés par `tools_test_test_spells.py` (V6) et `node Star/tools/test_spells.js` / `node sceau/tools/test_spells.js` (chacun doit être compris sans repli, sans chevauchement, avec une figure qu'aucun autre sort ne partage). Dans le V6, chargez `data/spells_test.csv` depuis les paramètres pour les parcourir.
 
 ### Lancer l'application
 
@@ -82,11 +112,13 @@ Les dépendances optionnelles (atelier phonétique, skins SVG) sont listées dan
 python tools_test_d20_geometry.py
 python tools_test_phonetic_glyphs.py
 python tools_test_machimi_v2.py
+python tools_test_test_spells.py
+node Star/tools/test_spells.js && node sceau/tools/test_spells.js
 ```
 
 ### Données
 
-Le dépôt contient les 315 sorts du **SRD 5.1** (`data/spells_srd.csv`, `external_data/`). Si vous possédez les livres, vous pouvez placer votre propre liste plus complète à côté de `spell.py` sous le nom `spells_with_descriptions.csv` (mêmes colonnes) : elle est utilisée automatiquement et n'est jamais publiée.
+Le dépôt contient les 315 sorts du **SRD 5.1** (`data/spells_srd.csv`, `external_data/`, et `data/spells.js` dans Star et le Sceau) ainsi que les 16 sorts de test. Si vous possédez les livres, vous pouvez placer votre propre liste plus complète à côté de `spell.py` sous le nom `spells_with_descriptions.csv` (mêmes colonnes) : elle est utilisée automatiquement et n'est jamais publiée.
 
 Ce travail inclut des éléments du System Reference Document 5.1 (« SRD 5.1 ») de Wizards of the Coast LLC, disponible sur <https://dnd.wizards.com/resources/systems-reference-document>, sous licence [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/legalcode). Les types et tags des sorts sont ma propre classification.
 

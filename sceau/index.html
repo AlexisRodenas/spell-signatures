@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sceau — langage des sorts</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="brand-mark" id="brandMark"></span>
+      <div>
+        <h1>Sceau</h1>
+        <p>un langage graphique qui décrit l’effet d’un sort</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <div class="seg" role="group" aria-label="Chiffres">
+        <button data-num="cistercian" class="on" title="Chiffres cisterciens (un seul glyphe par nombre)">Chiffres runiques</button>
+        <button data-num="arabic" title="Chiffres arabes">0-9</button>
+      </div>
+      <button id="btnTheme" class="ghost" title="Thème clair / sombre">◐</button>
+      <button id="btnGuide" class="primary">Guide & lexique</button>
+    </div>
+  </header>
+
+  <main class="cols">
+    <!-- ================= GAUCHE : liste des sorts ================= -->
+    <aside id="left" class="panel">
+      <div class="search">
+        <input id="q" type="search" placeholder="Rechercher un sort…" autocomplete="off">
+        <div class="filters">
+          <select id="fLevel" aria-label="Niveau">
+            <option value="">Tous niveaux</option>
+            <option value="0">Mineurs (0)</option>
+            <option value="1">Niveau 1</option><option value="2">Niveau 2</option><option value="3">Niveau 3</option>
+            <option value="4">Niveau 4</option><option value="5">Niveau 5</option><option value="6">Niveau 6</option>
+            <option value="7">Niveau 7</option><option value="8">Niveau 8</option><option value="9">Niveau 9</option>
+          </select>
+          <select id="fSchool" aria-label="École"><option value="">Toutes écoles</option></select>
+        </div>
+        <div class="filters">
+          <button id="btnNew" class="small">+ Figure vierge</button>
+          <button id="btnImport" class="small">+ Sort depuis un texte</button>
+        </div>
+      </div>
+      <div id="count" class="count"></div>
+      <ul id="list" class="list"></ul>
+    </aside>
+
+    <!-- ================= MILIEU : la figure ================= -->
+    <section id="mid" class="panel">
+      <div class="toolbar">
+        <div class="title">
+          <span id="figKind" class="chip"></span>
+          <h2 id="figName">—</h2>
+        </div>
+        <div class="tools">
+          <button id="btnZoomOut" class="small" hidden>⤢ Vue entière</button>
+          <button id="btnEdit" class="small">✎ Éditer</button>
+          <button id="btnReset" class="small" hidden>↺ Revenir au sort</button>
+          <button id="btnSave" class="small">Enregistrer</button>
+          <button id="btnDelete" class="small danger" hidden>Supprimer</button>
+          <div class="menu">
+            <button class="small" id="btnExport">Exporter ▾</button>
+            <div class="menu-list" id="exportMenu" hidden>
+              <button data-export="svg">Image SVG</button>
+              <button data-export="png">Image PNG</button>
+              <button data-export="json">Figure (JSON)</button>
+              <button data-export="all">Tous mes sorts (JSON)</button>
+              <label class="as-button">Importer des sorts (JSON)<input type="file" id="fileImport" accept=".json" hidden></label>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="versions" class="versions" hidden></div>
+      <div class="stage">
+        <div id="figure" class="figure"></div>
+      </div>
+      <div id="editor" class="editor" hidden></div>
+    </section>
+
+    <!-- ================= DROITE : lecture & comparaison ================= -->
+    <aside id="right" class="panel">
+      <section class="card">
+        <h3>Ce que dit la figure</h3>
+        <div id="reading"></div>
+      </section>
+      <section class="card">
+        <h3>Identification</h3>
+        <p class="hint">Les sorts connus dont la figure ressemble le plus à celle-ci.</p>
+        <ol id="matches" class="matches"></ol>
+      </section>
+      <section class="card" id="refCard" hidden>
+        <h3>Le sort D&amp;D (pour comparer)</h3>
+        <div id="diffs"></div>
+        <div id="reference"></div>
+      </section>
+    </aside>
+  </main>
+
+  <!-- ================= Guide & lexique ================= -->
+  <div id="guide" class="modal" hidden>
+    <div class="modal-box wide">
+      <div class="modal-head">
+        <h2>Guide de lecture & lexique</h2>
+        <button class="ghost" data-close>✕</button>
+      </div>
+      <div class="modal-body" id="guideBody"></div>
+    </div>
+  </div>
+
+  <!-- ================= Import d'un sort par son texte ================= -->
+  <div id="importBox" class="modal" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2>Nouveau sort depuis son texte</h2>
+        <button class="ghost" data-close>✕</button>
+      </div>
+      <form class="modal-body form" id="importForm">
+        <p class="hint">Pour un sort maison ou publié plus tard : remplis la fiche comme dans un livre (en anglais pour le texte, comme les sorts fournis). La figure est générée par les mêmes règles que pour tous les autres sorts, puis tu peux la corriger dans l’éditeur.</p>
+        <label>Nom <input name="name" required></label>
+        <div class="row">
+          <label>Niveau <input name="level" type="number" min="0" max="9" value="1"></label>
+          <label>École <select name="school"></select></label>
+        </div>
+        <div class="row">
+          <label>Temps d’incantation <input name="castingTime" value="1 Action" placeholder="1 Action, 1 Bonus Action, 10 Minutes…"></label>
+          <label>Portée <input name="range" value="60 ft" placeholder="Self, Touch, 60 ft, 1 mile, Sight…"></label>
+        </div>
+        <div class="row">
+          <label>Durée <input name="duration" value="Instantaneous" placeholder="Instantaneous, 1 Minute, Until Dispelled…"></label>
+          <label>Zone (facultatif) <input name="area" placeholder="sphere 20 ft, cone 15 ft…"></label>
+        </div>
+        <div class="row checks">
+          <label><input type="checkbox" name="v" checked> V</label>
+          <label><input type="checkbox" name="s" checked> S</label>
+          <label><input type="checkbox" name="m"> M</label>
+          <label><input type="checkbox" name="concentration"> Concentration</label>
+          <label><input type="checkbox" name="ritual"> Rituel</label>
+        </div>
+        <label>Composante matérielle <input name="material" placeholder="a diamond worth 300 gp, which the spell consumes"></label>
+        <div class="row">
+          <label>Jet de sauvegarde <select name="save"><option value="">—</option><option>STR</option><option>DEX</option><option>CON</option><option>INT</option><option>WIS</option><option>CHA</option></select></label>
+          <label>Attaque de sort <select name="attack"><option value="">—</option><option>Melee</option><option>Ranged</option></select></label>
+        </div>
+        <label>Description (avec « At Higher Levels. » si besoin)
+          <textarea name="description" rows="7" required placeholder="Each creature in a 20-foot-radius sphere must make a Dexterity saving throw. A target takes 6d6 cold damage on a failed save, or half as much damage on a successful one."></textarea>
+        </label>
+        <div class="row end"><button type="submit" class="primary">Générer la figure</button></div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="js/core.js"></script>
+  <script src="data/skins.js"></script>
+  <script src="js/lexicon.js"></script>
+  <script src="js/glyphs.js"></script>
+  <script src="js/model.js"></script>
+  <script src="data/statblocks.js"></script>
+  <script src="data/statblocks.full.js"></script>
+  <script src="js/entities.js"></script>
+  <script src="js/versions.js"></script>
+  <script src="js/program.js"></script>
+  <script src="js/encoder.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/describe.js"></script>
+  <script src="js/match.js"></script>
+  <script src="data/spells.js"></script>
+  <script src="data/spells.full.js"></script>
+  <script src="js/editor.js"></script>
+  <script src="js/guide.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

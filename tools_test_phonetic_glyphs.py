@@ -148,7 +148,8 @@ class PhoneticGlyphTests(unittest.TestCase):
         import csv
         import matplotlib.pyplot as plt
 
-        wanted = {"chromatic orb", "magic missile", "minor illusion"}
+        # Spells of the SRD 5.1, so the test also runs on the published data
+        wanted = {"fire bolt", "magic missile", "minor illusion"}
         rows = {}
         with open(renderer.spells_csv, newline="", encoding="utf-8-sig") as handle:
             for row in csv.DictReader(handle, delimiter=";"):

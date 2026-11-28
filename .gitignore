@@ -4,6 +4,7 @@
 !/.gitignore
 !/README.md
 !/LICENSE
+!/.github/
 !/requirements.txt
 !/attributes_list.csv
 !/d20_geometry.py
@@ -19,6 +20,8 @@
 !/data/
 !/docs/
 !/Skin/
+!/Star/
+!/sceau/
 !/external_data/
 /external_data/*
 !/external_data/dnd5eapi_spells_2014.json
@@ -26,5 +29,7 @@
 !/external_data/golden_spell_graphs.json
 
 _cache_*/
+# Local data taken from the books (full spell list, Tasha's stat blocks): never published
+*.full.js
 __pycache__/
 *.pyc

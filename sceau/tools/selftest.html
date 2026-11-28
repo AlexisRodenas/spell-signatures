@@ -1,0 +1,91 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Sceau — test d'interaction</title></head>
+<body><pre id="out">en cours…</pre>
+<iframe id="f" src="../index.html#spell=fireball&theme=light" style="width:1400px;height:900px"></iframe>
+<script>
+// Pilote l'application comme un utilisateur et écrit le résultat dans #out.
+// Lancer : msedge --headless=new --allow-file-access-from-files --virtual-time-budget=15000 --dump-dom tools/selftest.html
+const log = [];
+const ok = (name, cond, extra) => log.push((cond ? 'OK   ' : 'ÉCHEC ') + name + (extra ? ' — ' + extra : ''));
+const f = document.getElementById('f');
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+const change = (el, v) => { el.value = v; el.dispatchEvent(new Event('change', { bubbles: true })); };
+f.onload = async () => {
+  await wait(1500);
+  try {
+    const d = f.contentDocument, w = f.contentWindow;
+    const cells = () => d.querySelectorAll('#figure circle.cell').length;
+    const reading = () => d.querySelector('#reading').textContent;
+    const q = (s) => d.querySelector(s);
+    ok('figure initiale (Fireball) : portée → jet → deux issues', cells() === 4 && /8d6 dégâts de feu/.test(reading()) && /la moitié de 8d6/.test(reading()), cells() + ' cercles');
+    ok('pas d’école dans la lecture', !/École/.test(reading()));
+    // zoom
+    q('#figure [data-ref="p.0.w0.obj"]').dispatchEvent(new MouseEvent('click', { bubbles: true }));
+    await wait(400);
+    const vb = q('#figure svg').getAttribute('viewBox');
+    ok('zoom sur un cercle', !q('#btnZoomOut').hidden && vb !== '-500 -500 1000 1000', vb);
+    q('#btnZoomOut').click();
+    await wait(400);
+    ok('retour à la vue entière', q('#btnZoomOut').hidden);
+    // éditeur de blocs
+    q('#btnEdit').click();
+    ok('éditeur de blocs ouvert', !!q('#ed-p') && !!q('#ed-p-0') && !!q('#ed-p-0-w0'));
+    q('[data-act=delitem][data-n="p.0.w0"][data-f="objects"]').click();
+    q('[data-act=pick][data-n="p.0.w0"][data-f="objects"]').click();
+    q('[data-act=additem][data-n="p.0.w0"][data-f="objects"][data-id=cold]').click();
+    ok('objet remplacé par froid', /8d6 dégâts de froid/.test(reading()));
+    ok('figure marquée modifiée', /modifiée/.test(q('#figKind').textContent));
+    q('[data-act=add][data-n="p"][data-list="children"][data-t="effect"]').click();
+    ok('bloc effet ajouté dans la portée', cells() === 5 && !!q('#ed-p-1'));
+    change(q('[data-act=wrap][data-n="p.1"]'), 'when');
+    ok('bloc enveloppé dans « quand… »', !!q('#ed-p-1-0') && /Au début de chacun de ses tours/.test(reading()));
+    q('[data-act=add][data-n="p.0"][data-list="lose"][data-t="test"]').click();
+    ok('condition imbriquée dans une branche', !!q('#ed-p-0-l1') && (reading().match(/Jet de sauvegarde/g) || []).length === 2);
+    q('[data-h=level][data-val="0"]').click();
+    ok('niveau 0', /Sort mineur/.test(reading()));
+    change(q('[data-h="range.n"]'), '300');
+    ok('portée 300', /Portée : 300 pieds/.test(reading()));
+    q('[data-n="p"][data-f="bind.except"][data-item=undead]').click();
+    ok('exclusion des morts-vivants', /sauf : morts-vivants/.test(reading()));
+    await wait(400);
+    const m = q('#matches').textContent;
+    ok('identification mise à jour', /Aucun sort connu|plus proches/.test(m), m.slice(0, 60));
+    q('#btnReset').click();
+    ok('retour au sort', /8d6 dégâts de feu/.test(reading()) && cells() === 4);
+    // versions
+    // Sorts du livre si la liste complète locale est chargée, sinon un équivalent publié (SRD ou sort de test)
+    const has = (id) => (w.SCEAU_SPELLS || []).some((r) => r.id === id);
+    const orb = has('chromatic-orb');
+    w.location.hash = orb ? 'spell=chromatic-orb' : 'spell=elemental-lash';
+    await wait(400);
+    ok('une version par type de dégâts', d.querySelectorAll('#versions .vchip').length === (orb ? 6 : 4));
+    d.querySelectorAll('#versions .vchip')[3].click();
+    ok('changement de version', /dégâts de foudre/.test(reading()));
+    // invocation avec fiche
+    const fiend = has('summon-fiend');
+    w.location.hash = fiend ? 'spell=summon-fiend' : 'spell=call-lantern-wisp';
+    await wait(400);
+    ok('fiche de l’entité', fiend
+      ? /CA 12 \+ niveau du sort/.test(reading()) && d.querySelectorAll('#versions .vchip').length === 3
+      : /CA 13 \+ niveau du sort/.test(reading()));
+    ok('éditeur de fiche', !!q('[data-n="p.0"][data-f="entity.ac.n"]'));
+    // sort maison avec un choix
+    q('#btnImport').click();
+    const fm = q('#importForm');
+    fm.name.value = 'Pluie de givre';
+    fm.level.value = '2';
+    fm.school.value = 'evocation';
+    fm.area.value = 'sphere 10 ft';
+    fm.save.value = 'CON';
+    fm.description.value = 'Each creature in a 10-foot-radius sphere centered on a point you choose must make a Constitution saving throw. A creature takes 4d6 cold or 4d6 thunder damage (your choice) on a failed save, or half as much damage on a successful one.';
+    fm.requestSubmit();
+    await wait(300);
+    ok('sort importé, une version par choix', q('#figName').textContent === 'Pluie de givre' && d.querySelectorAll('#versions .vchip').length === 2);
+    ok('rangé dans Mes sorts', /Mes sorts/.test(q('#list').textContent));
+    try { w.localStorage.removeItem('sceau.custom.v1'); w.localStorage.removeItem('sceau.prefs.v1'); } catch (e) {}
+    document.getElementById('out').textContent = log.join('\n');
+  } catch (e) {
+    document.getElementById('out').textContent = log.join('\n') + '\nERREUR ' + e.stack;
+  }
+};
+</script></body></html>

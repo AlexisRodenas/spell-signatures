@@ -1,0 +1,450 @@
+[
+  {
+    "name": "Static Spark",
+    "level": 0,
+    "school": "evocation",
+    "castingTime": "1 Action",
+    "trigger": "",
+    "range": "120 ft",
+    "area": "",
+    "duration": "Instantaneous",
+    "concentration": false,
+    "ritual": false,
+    "components": {
+      "v": true,
+      "s": true,
+      "m": false
+    },
+    "material": "",
+    "attack": "Ranged",
+    "save": "",
+    "category": "Lightning",
+    "description": "You flick a crackling spark at a creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 lightning damage.\n\nThis spell's damage increases by 1d10 when you reach 5th level (2d10), 11th level (3d10), and 17th level (4d10).",
+    "tests": "cantrip, ranged spell attack, damage scaling with character level",
+    "v6": {
+      "type": "lightning",
+      "tag": "damage",
+      "multiple": false
+    }
+  },
+  {
+    "name": "Mending Light",
+    "level": 1,
+    "school": "evocation",
+    "castingTime": "1 Action",
+    "trigger": "",
+    "range": "30 ft",
+    "area": "",
+    "duration": "Instantaneous",
+    "concentration": false,
+    "ritual": false,
+    "components": {
+      "v": true,
+      "s": true,
+      "m": false
+    },
+    "material": "",
+    "attack": "",
+    "save": "",
+    "category": "Healing",
+    "description": "Soft light flows from your hand to a creature you can see within range, and it regains hit points equal to 2d4 + your spellcasting ability modifier. This spell has no effect on undead or constructs.\n\nAt Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the healing increases by 2d4 for each slot level above 1st.",
+    "tests": "healing at range, higher-level scaling",
+    "v6": {
+      "type": "none",
+      "tag": "healing",
+      "multiple": false
+    }
+  },
+  {
+    "name": "Ember Burst",
+    "level": 3,
+    "school": "evocation",
+    "castingTime": "1 Action",
+    "trigger": "",
+    "range": "120 ft",
+    "area": "sphere 15 ft",
+    "duration": "Instantaneous",
+    "concentration": false,
+    "ritual": false,
+    "components": {
+      "v": true,
+      "s": true,
+      "m": true
+    },
+    "material": "a pinch of warm ash",
+    "attack": "",
+    "save": "DEX",
+    "category": "Fire",
+    "description": "A seed of glowing embers flies to a point you choose within range and bursts. Each creature in a 15-foot-radius sphere centered on that point must make a Dexterity saving throw. A creature takes 6d8 fire damage on a failed save, or half as much damage on a successful one.\n\nAt Higher Levels. When you cast this spell using a spell slot of 4th level or higher, the damage increases by 1d8 for each slot level above 3rd.",
+    "tests": "sphere area, Dexterity save, half damage on success, material component",
+    "v6": {
+      "type": "fire",
+      "tag": "damage",
+      "multiple": false
+    }
+  },
+  {
+    "name": "Frost Breath",
+    "level": 2,
+    "school": "evocation",
+    "castingTime": "1 Action",
+    "trigger": "",
+    "range": "Self (15-foot cone)",
+    "area": "cone 15 ft",
+    "duration": "Instantaneous",
+    "concentration": false,
+    "ritual": false,
+    "components": {
+      "v": true,
+      "s": false,
+      "m": false
+    },
+    "material": "",
+    "attack": "",
+    "save": "CON",
+    "category": "Cold",
+    "description": "You exhale a blast of freezing air. Each creature in a 15-foot cone must make a Constitution saving throw. On a failed save, a creature takes 3d8 cold damage and its speed is halved until the start of your next turn. On a successful save, it takes half as much damage and its speed isn't reduced.",
+    "tests": "cone from self, Constitution save, secondary effect on speed, verbal only",
+    "v6": {
+      "type": "cold",
+      "tag": "damage",
+      "multiple": false
+    }
+  },
+  {
+    "name": "Stone Lance",
+    "level": 2,
+    "school": "transmutation",
+    "castingTime": "1 Action",
+    "trigger": "",
+    "range": "Self (60-foot line)",
+    "area": "line 60 ft",
+    "duration": "Instantaneous",
+    "concentration": false,
+    "ritual": false,
+    "components": {
+      "v": true,
+      "s": true,
+      "m": false
+    },
+    "material": "",
+    "attack": "",
+    "save": "STR",
+    "category": "Bludgeoning",
+    "description": "A line of jagged stone 60 feet long and 5 feet wide bursts from the ground in a direction you choose. Each creature in the line must make a Strength saving throw. On a failed save, a creature takes 3d6 bludgeoning damage and is knocked prone. On a successful save, it takes half as much damage and isn't knocked prone.",
+    "tests": "line area, Strength save, prone condition",
+    "v6": {
+      "type": "bludgeoning",
+      "tag": "damage",
+      "multiple": false
+    }
+  },
+  {
+    "name": "Binding Word",
+    "level": 2,
+    "school": "enchantment",
+    "castingTime": "1 Action",
+    "trigger": "",
+    "range": "60 ft",
+    "area": "",
+    "duration": "1 Minute",
+    "concentration": true,
+    "ritual": false,
+    "components": {
+      "v": true,
+      "s": false,
+      "m": false
+    },
+    "material": "",
+    "attack": "",
+    "save": "WIS",
+    "category": "Paralyzed",
+    "description": "You speak a word of command at a humanoid that you can see within range. The target must succeed on a Wisdom saving throw or be paralyzed for the duration. At the end of each of its turns, the target can make another Wisdom saving throw. On a success, the spell ends on the target.",
+    "tests": "concentration, Wisdom save, paralyzed, repeated save each turn",
+    "v6": {
+      "type": "none",
+      "tag": "paralyzed",
+      "multiple": false
+    }
+  },
+  {
+    "name": "Quiet Alarm",
+    "level": 1,
+    "school": "abjuration",
+    "castingTime": "1 Minute",
+    "trigger": "",
+    "range": "30 ft",
+    "area": "cube 20 ft",
+    "duration": "8 Hours",
+    "concentration": false,
+    "ritual": true,
+    "components": {
+      "v": true,
+      "s": true,
+      "m": true
+    },
+    "material": "a tiny silver bell",
+    "attack": "",
+    "save": "",
+    "category": "Detection",
+    "description": "You set a ward on a door, a window, or an area within range that is no larger than a 20-foot cube. Until the spell ends, you are alerted whenever a creature touches or enters the warded area. When you cast the spell, you can choose creatures that won't set off the ward. The alert is silent and mental: it wakes you if you are sleeping.",
+    "tests": "ritual, long casting time, cube area, 8-hour duration",
+    "v6": {
+      "type": "none",
+      "tag": "detection",
+      "multiple": false
+    }
+  },
+  {
+    "name": "Shadow Step",
+    "level": 2,
+    "school": "conjuration",
+    "castingTime": "1 Bonus Action",
+    "trigger": "",
+    "range": "Self",
+    "area": "",
+    "duration": "Instantaneous",
+    "concentration": false,
+    "ritual": false,
+    "components": {
+      "v": false,
+      "s": true,
+      "m": false
+    },
+    "material": "",
+    "attack": "",
+    "save": "",
+    "category": "Teleportation",
+    "description": "Wrapped in shadow for an instant, you teleport up to 60 feet to an unoccupied space that you can see.",
+    "tests": "bonus action, somatic only, teleportation of the caster",
+    "v6": {
+      "type": "none",
+      "tag": "teleportation",
+      "multiple": false
+    }
+  },
+  {
+    "name": "Thorn Riposte",
+    "level": 1,
+    "school": "abjuration",
+    "castingTime": "1 Reaction",
+    "trigger": "which you take when a creature within 5 feet of you hits you with a melee attack",
+    "range": "Self",
+    "area": "",
+    "duration": "Instantaneous",
+    "concentration": false,
+    "ritual": false,
+    "components": {
+      "v": true,
+      "s": true,
+      "m": false
+    },
+    "material": "",
+    "attack": "",
+    "save": "",
+    "category": "Piercing",
+    "description": "Thorny bark covers your skin for a moment. The attacker takes 2d6 piercing damage.\n\nAt Higher Levels. When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d6 for each slot level above 1st.",
+    "tests": "reaction with a trigger, damage to the attacker",
+    "v6": {
+      "type": "piercing",
+      "tag": "warding",
+      "multiple": false
+    }
+  },
+  {
+    "name": "Veil of Mist",
+    "level": 2,
+    "school": "illusion",
+    "castingTime": "1 Action",
+    "trigger": "",
+    "range": "Touch",
+    "area": "",
+    "duration": "1 Hour",
+    "concentration": true,
+    "ritual": false,
+    "components": {
+      "v": true,
+      "s": true,
+      "m": false
+    },
+    "material": "",
+    "attack": "",
+    "save": "",
+    "category": "Invisible",
+    "description": "Mist gathers around a willing creature you touch, and it becomes invisible until the spell ends. The spell ends early if the target makes an attack or casts a spell.",
+    "tests": "willing target, invisible condition, end condition",
+    "v6": {
+      "type": "none",
+      "tag": "buff",
+      "multiple": false
+    }
+  },
+  {
+    "name": "Call Lantern Wisp",
+    "level": 3,
+    "school": "conjuration",
+    "castingTime": "1 Action",
+    "trigger": "",
+    "range": "60 ft",
+    "area": "",
+    "duration": "1 Hour",
+    "concentration": true,
+    "ritual": false,
+    "components": {
+      "v": true,
+      "s": true,
+      "m": true
+    },
+    "material": "a candle stub",
+    "attack": "",
+    "save": "",
+    "category": "Summoning",
+    "description": "You call a lantern wisp, a small floating spirit of light, which appears in an unoccupied space that you can see within range. This spirit uses the Lantern Wisp stat block. It obeys your verbal commands and acts right after you in the initiative order. The wisp disappears when it drops to 0 hit points or when the spell ends.\n\nAt Higher Levels. When you cast this spell using a spell slot of 4th level or higher, use the higher level wherever the spell's level appears in the stat block.",
+    "tests": "summoning with a stat block (data/statblocks.js), concentration",
+    "v6": {
+      "type": "none",
+      "tag": "summoning",
+      "multiple": false
+    }
+  },
+  {
+    "name": "Elemental Lash",
+    "level": 1,
+    "school": "evocation",
+    "castingTime": "1 Action",
+    "trigger": "",
+    "range": "15 ft",
+    "area": "",
+    "duration": "Instantaneous",
+    "concentration": false,
+    "ritual": false,
+    "components": {
+      "v": true,
+      "s": true,
+      "m": false
+    },
+    "material": "",
+    "attack": "Melee",
+    "save": "",
+    "category": "Force",
+    "description": "A whip of raw energy lashes out at a creature within range. When you cast the spell, choose acid, cold, fire, or lightning for the type of energy. Make a melee spell attack against the target. On a hit, the target takes 2d8 damage of the chosen type.",
+    "tests": "choice between several damage types (one version per choice), melee spell attack",
+    "v6": {
+      "type": "force",
+      "tag": "damage",
+      "multiple": true
+    }
+  },
+  {
+    "name": "Clear Mind",
+    "level": 3,
+    "school": "abjuration",
+    "castingTime": "1 Action",
+    "trigger": "",
+    "range": "30 ft",
+    "area": "",
+    "duration": "Instantaneous",
+    "concentration": false,
+    "ritual": false,
+    "components": {
+      "v": true,
+      "s": true,
+      "m": false
+    },
+    "material": "",
+    "attack": "",
+    "save": "",
+    "category": "Healing",
+    "description": "You choose a creature you can see within range and end one condition affecting it. The condition can be charmed, frightened, or stunned.",
+    "tests": "removing a condition chosen from a list, at range",
+    "v6": {
+      "type": "none",
+      "tag": "healing",
+      "multiple": true
+    }
+  },
+  {
+    "name": "Wall of Brambles",
+    "level": 4,
+    "school": "conjuration",
+    "castingTime": "1 Action",
+    "trigger": "",
+    "range": "120 ft",
+    "area": "",
+    "duration": "10 Minutes",
+    "concentration": true,
+    "ritual": false,
+    "components": {
+      "v": true,
+      "s": true,
+      "m": true
+    },
+    "material": "a dried briar twig",
+    "attack": "",
+    "save": "DEX",
+    "category": "Piercing",
+    "description": "You create a wall of tangled brambles on a solid surface within range. The wall is up to 60 feet long, 10 feet high, and 5 feet thick, and it blocks line of sight. When the wall appears, each creature in its area must make a Dexterity saving throw. A creature takes 5d8 piercing damage on a failed save, or half as much damage on a successful one. The wall's space is difficult terrain.",
+    "tests": "wall shape, concentration, save when the effect appears, difficult terrain",
+    "v6": {
+      "type": "piercing",
+      "tag": "control",
+      "multiple": false
+    }
+  },
+  {
+    "name": "Sense the Hidden",
+    "level": 1,
+    "school": "divination",
+    "castingTime": "1 Action",
+    "trigger": "",
+    "range": "Self",
+    "area": "sphere 30 ft",
+    "duration": "10 Minutes",
+    "concentration": true,
+    "ritual": true,
+    "components": {
+      "v": true,
+      "s": true,
+      "m": false
+    },
+    "material": "",
+    "attack": "",
+    "save": "",
+    "category": "Detection",
+    "description": "For the duration, you sense the presence of invisible creatures within 30 feet of you. You learn the location of each one, but not what it is.",
+    "tests": "ritual and concentration together, detection around the caster",
+    "v6": {
+      "type": "none",
+      "tag": "detection",
+      "multiple": false
+    }
+  },
+  {
+    "name": "Starfall Gate",
+    "level": 9,
+    "school": "conjuration",
+    "castingTime": "1 Minute",
+    "trigger": "",
+    "range": "500 ft",
+    "area": "sphere 40 ft",
+    "duration": "1 Hour",
+    "concentration": true,
+    "ritual": false,
+    "components": {
+      "v": true,
+      "s": true,
+      "m": true
+    },
+    "material": "a key of star metal worth at least 5,000 gp, which the spell consumes",
+    "attack": "",
+    "save": "CHA",
+    "category": "Radiant",
+    "description": "You open a gate to the night sky at a point you choose within range. Each creature within 40 feet of that point must make a Charisma saving throw. On a failed save, a creature takes 10d10 radiant damage and is blinded until the end of its next turn. On a successful save, it takes half as much damage and isn't blinded.\n\nUntil the spell ends, you can use a bonus action on each of your turns to call down a falling star at a point within 120 feet of the gate. Each creature within 10 feet of that point must make a Dexterity saving throw, taking 4d10 radiant damage on a failed save, or half as much damage on a successful one.",
+    "tests": "9th level, costly consumed material, two saves, repeated bonus-action effect",
+    "v6": {
+      "type": "radiant",
+      "tag": "damage",
+      "multiple": false
+    }
+  }
+]
