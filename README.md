@@ -1,5 +1,7 @@
 # Spell Signatures
 
+[![Tests](https://github.com/AlexisRodenas/spell-signatures/actions/workflows/tests.yml/badge.svg)](https://github.com/AlexisRodenas/spell-signatures/actions/workflows/tests.yml)
+
 **A generative visual language for tabletop RPG spells · Un langage visuel génératif pour les sorts de JDR**
 
 **▶ Try it online / Essayer en ligne : [Star](https://alexisrodenas.github.io/spell-signatures/Star/) · [Sceau](https://alexisrodenas.github.io/spell-signatures/sceau/)**
