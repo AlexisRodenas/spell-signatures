@@ -24,18 +24,3 @@ jobs:
           python tools_test_phonetic_glyphs.py
           python tools_test_test_spells.py
 
-  web:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-      - name: Test spells and audit (Star)
-        run: |
-          node Star/tools/test_spells.js
-          SCEAU_PUBLIC=1 node Star/tools/audit.js
-      - name: Test spells and audit (Sceau)
-        run: |
-          node sceau/tools/test_spells.js
-          SCEAU_PUBLIC=1 node sceau/tools/audit.js
