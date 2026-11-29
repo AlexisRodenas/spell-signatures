@@ -29,4 +29,3 @@
 _cache_*/
 __pycache__/
 *.pyc
-# Star/ and sceau/ are their own repositories (spell-star, spell-sceau), ignored here by the whitelist

@@ -12,13 +12,7 @@
 
 ## English
 
-Spell Signatures turns the rules of a spell into a drawn glyph that players can learn to read at the table. Every visual element encodes a game mechanic, so two spells that work alike look alike. It is a personal research project, still in progress, split into three repositories:
-
-| Repository | What it is | Stack |
-| --- | --- | --- |
-| **Spell Signatures** (this one) | The desktop workshop where the language is designed: renderer, logic graph, phonetic glyphs, audits | Python, Tkinter, Matplotlib |
-| [**Sceau**](https://github.com/AlexisRodenas/spell-sceau) · [demo](https://alexisrodenas.github.io/spell-sceau/) | The language rebuilt as a web app: the spell text is compiled into a program of nested blocks, drawn as SVG, then read back and identified | JavaScript, SVG |
-| [**Star**](https://github.com/AlexisRodenas/spell-star) · [demo](https://alexisrodenas.github.io/spell-star/) | The Sceau's logic drawn with this workshop's look | JavaScript, SVG |
+Spell Signatures turns the rules of a spell into a drawn glyph that players can learn to read at the table. Every visual element encodes a game mechanic, so two spells that work alike look alike. It is a personal research project, still in progress: a desktop workshop in Python where the visual language is designed, drawn and audited.
 
 ### How a signature is built
 
@@ -74,10 +68,7 @@ They run on GitHub Actions at every push.
 
 ### Test spells
 
-`data/test_spells.json` holds **16 original spells, one per mechanic**: a cantrip that scales with level, ranged and melee spell attacks, every saving throw, sphere, cone, line, cube and wall, conditions, ritual, concentration, a reaction with a trigger, a bonus action, teleportation, a summoning with its own stat block, a choice of damage types, a 9th-level spell with a consumed material… The three repositories share them (Star and the Sceau keep a copy):
-
-- here, `tools_test_test_spells.py` checks that each one draws a signature; in the workshop, pick `data/spells_test.csv` as the spell file in the settings to browse them;
-- in Star and the Sceau, `node tools/test_spells.js` checks that each one is understood without fallback, has no overlapping glyph and a figure that no other spell shares.
+`data/test_spells.json` holds **16 original spells, one per mechanic**: a cantrip that scales with level, ranged and melee spell attacks, every saving throw, sphere, cone, line, cube and wall, conditions, ritual, concentration, a reaction with a trigger, a bonus action, teleportation, a summoning with its own stat block, a choice of damage types, a 9th-level spell with a consumed material… `tools_test_test_spells.py` checks that each one draws a signature; in the workshop, pick `data/spells_test.csv` as the spell file in the settings to browse them.
 
 ### Versions
 
@@ -103,13 +94,7 @@ This work includes material taken from the System Reference Document 5.1 ("SRD 5
 
 ## Français
 
-Spell Signatures transforme les règles d'un sort en un glyphe dessiné que les joueurs peuvent apprendre à lire à la table. Chaque élément visuel code une mécanique de jeu : deux sorts qui fonctionnent pareil se ressemblent. C'est un projet de recherche personnel, toujours en cours, réparti en trois dépôts :
-
-| Dépôt | Ce que c'est | Technologies |
-| --- | --- | --- |
-| **Spell Signatures** (celui-ci) | L'atelier de bureau où le langage est conçu : rendu, graphe logique, glyphes phonétiques, audits | Python, Tkinter, Matplotlib |
-| [**Sceau**](https://github.com/AlexisRodenas/spell-sceau) · [démo](https://alexisrodenas.github.io/spell-sceau/) | Le langage refait en application web : le texte du sort est compilé en un programme de blocs emboîtés, dessiné en SVG, puis relu et identifié | JavaScript, SVG |
-| [**Star**](https://github.com/AlexisRodenas/spell-star) · [démo](https://alexisrodenas.github.io/spell-star/) | La logique du Sceau, dessinée avec le visuel de cet atelier | JavaScript, SVG |
+Spell Signatures transforme les règles d'un sort en un glyphe dessiné que les joueurs peuvent apprendre à lire à la table. Chaque élément visuel code une mécanique de jeu : deux sorts qui fonctionnent pareil se ressemblent. C'est un projet de recherche personnel, toujours en cours : un atelier de bureau en Python où le langage visuel est conçu, dessiné et audité.
 
 ### Comment une signature est construite
 
@@ -165,10 +150,7 @@ Ils tournent sur GitHub Actions à chaque push.
 
 ### Sorts de test
 
-`data/test_spells.json` contient **16 sorts originaux, un par mécanique** : un tour de magie qui monte avec le niveau, des attaques de sort à distance et au corps à corps, chaque jet de sauvegarde, sphère, cône, ligne, cube et mur, des états, un rituel, la concentration, une réaction avec déclencheur, une action bonus, une téléportation, une invocation avec sa propre fiche, un choix du type de dégâts, un sort de niveau 9 avec composante consommée… Les trois dépôts les partagent (Star et le Sceau en gardent une copie) :
-
-- ici, `tools_test_test_spells.py` vérifie que chacun dessine une signature ; dans l'atelier, choisissez `data/spells_test.csv` comme fichier des sorts dans les paramètres pour les parcourir ;
-- dans Star et le Sceau, `node tools/test_spells.js` vérifie que chacun est compris sans repli, sans glyphe qui se chevauche, avec une figure qu'aucun autre sort ne partage.
+`data/test_spells.json` contient **16 sorts originaux, un par mécanique** : un tour de magie qui monte avec le niveau, des attaques de sort à distance et au corps à corps, chaque jet de sauvegarde, sphère, cône, ligne, cube et mur, des états, un rituel, la concentration, une réaction avec déclencheur, une action bonus, une téléportation, une invocation avec sa propre fiche, un choix du type de dégâts, un sort de niveau 9 avec composante consommée… `tools_test_test_spells.py` vérifie que chacun dessine une signature ; dans l'atelier, choisissez `data/spells_test.csv` comme fichier des sorts dans les paramètres pour les parcourir.
 
 ### Versions
 
@@ -191,6 +173,10 @@ Le dépôt contient les 315 sorts du **SRD 5.1** (`data/spells_srd.csv`, `extern
 Ce travail inclut des éléments du System Reference Document 5.1 (« SRD 5.1 ») de Wizards of the Coast LLC, disponible sur <https://dnd.wizards.com/resources/systems-reference-document>, sous licence [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/legalcode). Les types et tags des sorts sont ma propre classification.
 
 ---
+
+## Related projects · Projets liés
+
+The same ideas were later rebuilt as web apps, each in its own repository: [Sceau](https://github.com/AlexisRodenas/spell-sceau) (a compiler from the spell text to an SVG seal) and [Star](https://github.com/AlexisRodenas/spell-star). · Les mêmes idées ont ensuite été refaites en applications web, chacune dans son dépôt : [Sceau](https://github.com/AlexisRodenas/spell-sceau) (un compilateur du texte du sort vers un sceau SVG) et [Star](https://github.com/AlexisRodenas/spell-star).
 
 ## License · Licence
 
