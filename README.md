@@ -16,11 +16,11 @@ Spell Signatures turns the rules of a spell into a drawn glyph that players can 
 
 ### How a signature is built
 
-- **Core**: a rosette shows the spell level; casting time and the verbal, somatic and material components sit at fixed "hours" around it.
-- **Body**: a larger circle carries the **Eye** (a ring for a ritual, a dot for concentration), with the range just after the Eye and the duration just before.
-- **Veins, arteries and nerves**: the effects of the spell (damage, saving throw, conditions, healing, area…) are parsed into a semantic **logic graph**, then drawn as satellites linked to the body. The graph and the renderer are separate modules, so the drawing can change without changing the meaning.
-- **Phonetic glyphs**: the spell name can be written in a constructed script built from its French pronunciation, with a decoder that reads it back.
-- **Machimi**: an alchemy system that describes materials by power and form, used to design new spells and components.
+- Core: a rosette shows the spell level; casting time and the verbal, somatic and material components sit at fixed "hours" around it.
+- Body: a larger circle carries the **Eye** (a ring for a ritual, a dot for concentration), with the range just after the Eye and the duration just before.
+- Veins, arteries and nerves: the effects of the spell (damage, saving throw, conditions, healing, area…) are parsed into a semantic **logic graph**, then drawn as satellites linked to the body. The graph and the renderer are separate modules, so the drawing can change without changing the meaning.
+- Phonetic glyphs: the spell name can be written in a constructed script built from its French pronunciation, with a decoder that reads it back.
+- Machimi: an alchemy system that describes materials by power and form, used to design new spells and components.
 
 ### The workshop (`spell.py`)
 
@@ -98,11 +98,11 @@ Spell Signatures transforme les règles d'un sort en un glyphe dessiné que les 
 
 ### Comment une signature est construite
 
-- **Cœur** : une rosace indique le niveau du sort ; le temps d'incantation et les composantes verbale, somatique et matérielle occupent des « heures » fixes autour.
-- **Corps** : un cercle plus grand porte l'**Œil** (un anneau pour un rituel, un point pour la concentration), avec la portée juste après l'Œil et la durée juste avant.
-- **Veines, artères et nerfs** : les effets du sort (dégâts, jet de sauvegarde, états, soins, zone…) sont analysés en un **graphe logique** sémantique, puis dessinés en satellites reliés au corps. Le graphe et le rendu sont des modules séparés : le dessin peut changer sans toucher au sens.
-- **Glyphes phonétiques** : le nom du sort peut s'écrire dans une écriture inventée construite à partir de sa prononciation française, avec un décodeur qui la relit.
-- **Machimi** : un système d'alchimie qui décrit les matériaux par leur puissance et leur forme, pour concevoir de nouveaux sorts et composantes.
+- Cœur : une rosace indique le niveau du sort ; le temps d'incantation et les composantes verbale, somatique et matérielle occupent des « heures » fixes autour.
+- Corps : un cercle plus grand porte l'**Œil** (un anneau pour un rituel, un point pour la concentration), avec la portée juste après l'Œil et la durée juste avant.
+- Veines, artères et nerfs : les effets du sort (dégâts, jet de sauvegarde, états, soins, zone…) sont analysés en un **graphe logique** sémantique, puis dessinés en satellites reliés au corps. Le graphe et le rendu sont des modules séparés : le dessin peut changer sans toucher au sens.
+- Glyphes phonétiques : le nom du sort peut s'écrire dans une écriture inventée construite à partir de sa prononciation française, avec un décodeur qui la relit.
+- Machimi : un système d'alchimie qui décrit les matériaux par leur puissance et leur forme, pour concevoir de nouveaux sorts et composantes.
 
 ### L'atelier (`spell.py`)
 
